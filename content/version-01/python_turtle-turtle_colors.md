@@ -109,7 +109,7 @@ Contoh code dalam materi turtle colors di W3Schools
   turtle.done()
   
 ### code snipet 3  
-- Warna hex: Menggambar garis berwarna biru di W3Schools
+- Warna hex: Menggambar garis berwarna biru 
 
   import turtle  
 
@@ -153,7 +153,7 @@ Modul turtle masuk ke dalam bagian dari pustaka standar python dan menggunakan t
 
 ## Spesifications  
 
-| **Nama Item** | **Keterangan** |
+| **Nama Item** | **Keterangan** | 
 |---|---|   
 | Warna pena | pencolor() |  
 | Warna latar belakang | turtle.bgcolor() |  
@@ -161,7 +161,11 @@ Modul turtle masuk ke dalam bagian dari pustaka standar python dan menggunakan t
 
 ## Compability  
 
-Grafis turtle memerlukan modul opsional. Installer python.org untuk Windows dan macOS sudah menyertainya, tapi beberapa Distribusi Linux dan platform lain dapat mengemasnya secara terpisah.  
+| **Sistem Operasi** | **Dukungan** | **Catatan** | 
+|---|---|---|
+| Windows | Mendukung | Tkinter disertakan pada installer python.org |
+| MacOS | Mendukung | Tkinter disertakan pada installer pythom.org | 
+| Linux | Mendukung | Beberapa distribusi lain mengemas tkinter secara terpisah |   
 
 ## Reference  
 
