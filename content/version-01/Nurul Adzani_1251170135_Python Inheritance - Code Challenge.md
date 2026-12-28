@@ -156,6 +156,6 @@ Rex
 
 ## Reference
 
-- W3Schools. (1999). *Python inheritance code challenge*. Diakses 27 Desember 2026, dari https://www.w3schools.com/python/python_challenges_inheritance.asp
-- W3Schools. (1999). *Python inheritance*. Diakses 27 Desember 2026, dari https://www.w3schools.com/python/python_inheritance.asp
-- Python Software Foundation. (2001). *9. Classes*. Python 3 documentation. Diakses 27 Desember 2026, dari https://docs.python.org/3/tutorial/classes.html
+- W3Schools. (2026). *Python inheritance code challenge*. Diakses 27 Desember 2026, dari https://www.w3schools.com/python/python_challenges_inheritance.asp
+- W3Schools. (2026). *Python inheritance*. Diakses 27 Desember 2026, dari https://www.w3schools.com/python/python_inheritance.asp
+- Python Software Foundation. (2026). *9. Classes*. Python 3 documentation. Diakses 27 Desember 2026, dari https://docs.python.org/3/tutorial/classes.html
