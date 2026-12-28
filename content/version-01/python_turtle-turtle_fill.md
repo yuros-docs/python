@@ -1,5 +1,5 @@
 ---  
-date: 2026-12-28   
+date: 2026-12-28  09:50:00 +0700 
 title: turtle fill   
 group: python turtle
 sorts: 7  
@@ -173,7 +173,11 @@ Untuk mengisi bentuk dengan warna, pagil begin_fill() sebelum mulai menggambar d
 
 ## Compability  
 
-Grafis turtle memerlukan modul opsional. Installer python.org untuk Windows dan macOS sudah menyertainya, tapi beberapa Distribusi Linux dan platform lain dapat mengemasnya secara terpisah.  
+| **Sistem Operasi** | **Dukungan** | **Catatan** | 
+|---|---|---|
+| Windows | Mendukung | Tkinter disertakan pada installer python.org |
+| MacOS | Mendukung | Tkinter disertakan pada installer pythom.org | 
+| Linux | Mendukung | Beberapa distribusi lain mengemas tkinter secara terpisah |   
 
 ## Reference  
 
