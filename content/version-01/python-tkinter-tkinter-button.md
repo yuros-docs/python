@@ -5,7 +5,7 @@ group: python
 sorts: 3
 terms: programing
 owner: Nadiya Noviana Lestari
-description: 
+description: Membuat tombol yang dapat diklik
 ---
 
 ## General
