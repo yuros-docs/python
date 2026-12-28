@@ -26,25 +26,25 @@ Contoh code dalam materi turtle fill di W3Schools
 
    import turtle
 
-   t = turtle.Turtle()
-   t.begin_fill()
-   for i in range(4):
-     t.forward(100)
-     t.left(90)
-   t.end_fill()
+   t = turtle.Turtle()  
+   t.begin_fill()  
+   for i in range(4):  
+     t.forward(100)  
+     t.left(90)  
+   t.end_fill()  
 
-   turtle.done
+   turtle.done  
 
 2. Warna isi: Isi kotak dengan kuning
 
    import turtle   
    t = turtle.Turtle()  
    t.begin_fill()  
-   for i in range(4):
+   for i in range(4):  
      t.forward(100)  
-     t.left(90)
+     t.left(90)  
 
-   turtle.done()
+   turtle.done()  
 
 3. Warna pena dan warna isi: Menggambar segitiga dengan garis tepi merah dan isi kuning
 
@@ -63,3 +63,22 @@ Contoh code dalam materi turtle fill di W3Schools
 4. Warna pena dan warna isi: Menggambar lingkaran oranye
 
    import turtle
+
+   t = turtle.Turtle()  
+   t.color("orange")  
+   t.begin_fill()  
+   t.circle(50)  
+   t.end_fill()
+
+   turtle.done()
+
+5. Gambar titik: Menggambar titik merah
+
+   import turtle  
+
+   t = turtle.Turtle()    
+   t.dot(50, "red")  
+
+   turtlr.done()
+
+## 
