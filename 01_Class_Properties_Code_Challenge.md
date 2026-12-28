@@ -4,7 +4,7 @@ title: "Class Properties – Code Challenge"
 group: Python
 sorts: 1
 terms: "programming, Python, Class Properties"
-owner: "Nadine Aryani Sastra"
+owner: "Nadine Aryani Sastra_1251170121_3B"
 description: "Materi ini membahas properti (data/atribut) yang disimpan pada objek Python. Tantangan menggunakan class `Student` dengan properti `name` dan `grade`, lalu membaca serta mengubah nilai `grade`."
 ---
 
