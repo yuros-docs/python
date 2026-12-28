@@ -206,6 +206,6 @@ Nemo
 
 ## Reference
 
-- W3Schools. (1999). *Python polymorphism*. Diakses 27 Desember 2026, dari https://www.w3schools.com/python/python_polymorphism.asp
-- W3Schools. (1999). *Python inheritance*. Diakses 27 Desember 2026, dari https://www.w3schools.com/python/python_inheritance.asp
+- W3Schools. (2026). *Python polymorphism*. Diakses 27 Desember 2026, dari https://www.w3schools.com/python/python_polymorphism.asp
+- W3Schools. (2026). *Python inheritance*. Diakses 27 Desember 2026, dari https://www.w3schools.com/python/python_inheritance.asp
 - Python Software Foundation. (2001). *9. Classes*. Python 3 documentation. Diakses 27 Desember 2026, dari https://docs.python.org/3/tutorial/classes.html
