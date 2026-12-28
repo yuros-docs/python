@@ -37,8 +37,10 @@ Contoh code dalam materi turtle fill di W3Schools
 
 2. Warna isi: Isi kotak dengan kuning
 
-   import turtle   
+   import turtle
+      
    t = turtle.Turtle()  
+   t.fillcolor("yellow")  
    t.begin_fill()  
    for i in range(4):  
      t.forward(100)  
@@ -46,7 +48,7 @@ Contoh code dalam materi turtle fill di W3Schools
 
    turtle.done()  
 
-3. Warna pena dan warna isi: Menggambar segitiga dengan garis tepi merah dan isi kuning
+4. Warna pena dan warna isi: Menggambar segitiga dengan garis tepi merah dan isi kuning
 
    import turtle  
 
@@ -60,7 +62,7 @@ Contoh code dalam materi turtle fill di W3Schools
 
    turtle.done()  
 
-4. Warna pena dan warna isi: Menggambar lingkaran oranye
+5. Warna pena dan warna isi: Menggambar lingkaran oranye
 
    import turtle
 
@@ -72,7 +74,7 @@ Contoh code dalam materi turtle fill di W3Schools
 
    turtle.done()
 
-5. Gambar titik: Menggambar titik merah
+6. Gambar titik: Menggambar titik merah
 
    import turtle  
 
@@ -82,3 +84,98 @@ Contoh code dalam materi turtle fill di W3Schools
    turtlr.done()
 
 ## Example
+
+### code snipet 1
+- Isi bentuk: Menggambar segitiga yang diisi  
+
+  import turtle  
+
+  t = turtle.Turtle()  
+  t.begin_fill()  
+  for i in range(3):  
+     t.forward(50)  
+     t.left(120)  
+  t.end_fill()  
+
+  turtle.done  
+  
+### code snipet 2
+- Warna isi: Isi kotak dengan Hijau
+
+  import turtle  
+
+  t = turtle.Turtle()  
+  t.fillcolor("green")  
+  t.begin_fill()  
+  for i in range(3):  
+     t.forward(50)  
+     t.left(120)  
+  t.end_fill()  
+
+  turtle.done
+  
+### code snipet 3
+- Warna pena dan warna isi: Menggambar kotak dengan garis tepi hijau dan isi abu-abu
+
+  import turtle  
+
+  t = turtle.Turtle()  
+  t.color("green", "gray")  
+  t.begin_fill()  
+  for i in range(4):  
+     t.forward(50)  
+     t.left(90)  
+  t.end_fill()  
+
+  turtle.done
+  
+### code snipet 4
+- Warna pena dan warna isi: Menggambar kotak ungu
+
+  import turtle  
+
+  t = turtle.Turtle()  
+  t.color("purple")  
+  t.begin_fill()  
+  for i in range(4):  
+     t.forward(50)  
+     t.left(90)  
+  t.end_fill()  
+
+  turtle.done
+  
+### code snipet 5  
+- Gambar titik: Menggambar titik ungu
+
+  import turtle
+
+  t = turtle.Turtle()  
+  t.dot(50, "purple")  
+
+  turtlr.done()    
+
+## Security and Privacy  
+
+Menggambar bentuk dengan turtle tidak memerlukan akses jaringan, sehingga ada keamanan dan privasi khusus.
+
+## Technical Summary  
+
+Untuk mengisi bentuk dengan warna, pagil begin_fill() sebelum mulai menggambar dan end_fill() sesudahnya. warna isinya diatur oleh fillcolor() atau color(). Warna isian default adalah hitam.  
+
+## Spesifications  
+
+| **Nama Item** | **Keterangan** |
+|---|---| 
+| Memulai | t.begin_fill() | 
+| Mengakhiri | t.end_fill() | 
+| Warna isi | t.fillcolor("yellow") |
+| Warna pena dan isi | t.color("red", "yellow") |  
+
+## Compability  
+
+Grafis turtle memerlukan modul opsional. Installer python.org untuk Windows dan macOS sudah menyertainya, tapi beberapa Distribusi Linux dan platform lain dapat mengemasnya secara terpisah.  
+
+## Reference  
+
+1. Python Turtle Fill. (t.t.). W3Schools. Diambil 28 Desember 2026, dari https://www.w3schools.com/python/python_turtle_fill.asp
+2. turtle—Turtle graphics. (t.t.). Python documentation. Diambil 27 Desember 2026, dari https://docs.python.org/3/library/turtle.html  
