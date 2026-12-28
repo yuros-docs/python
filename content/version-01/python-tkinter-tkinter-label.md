@@ -10,10 +10,48 @@ description: Menampilkan teks di jendela
 
 ## General
 
-1. 
+1. Tampilan Teks Dengan Label  
+Sebuah label akan menampilkan teks di jendela. 
+- tk.Label() untuk membuat label. Argumen pertama, window, menjadi tempat label tersebut. text untuk teks yang akan ditampilkan. 
+- pack() untuk menempatkan label di jendela, di atas dan di tengah. Tanpa pack(), label akan dibuat tapi tidak akan bisa dilihat. 
+- Pada bab selanjutnya akan lebih banyak belajar cara menempatkan widget di bab Layout Tkinter.
+2. Font  
+Gunakan font untuk memilih font dan ukuran. Font akan ditulis sebagai tuple dengan nama font dan ukurannya.
+3. Warna  
+gunakan fg untuk menentukan warna teks, dan bg untuk menentukan warna latar belakang. fg ini adalah singkatan dari foreground. Untuk nama  warna bisa menggunakan seperti "red" dan "yellow", atau warna hex seperti "#04AA6D".
+4. Padding  
+GUnakan padx dan pady untuk menambahkan ruangan di sekitar teks, pada dalam label. padx digunakan untuk menambahkan ruang di bagian kiri dan kanan, sedangkan pady untuk menambahkan ruang di atas dan bawah.
+5. Label Dari Satu Tabel  
+Setiap pack() dapat menempatkan widget di bawah yang sebelumnya. Saat membuat lebih dari satu label, berikan masing-masing nama variabel yang berbeda, seperti label1 dan label2.
 
 ## Attribute
-Contain attribute of documentation
+Contoh code dalam materi turtle shapes di W3Schools 
+
+1. Tampilan teks dengan label: Menampilkan beberapa teks
+
+import tkinter as tk
+
+window = tk.TK()  
+window.geometry("300x200")  
+
+label = tk.Label(window, text="Hello!")  
+label.pack()  
+
+window.mainloop() 
+
+2. Font: Menampilkan teks dengan ukuran font besar
+
+import tkinter as tk  
+
+window = tk.TK()  
+window.geometry("300x200")  
+
+label = tk.Label(window, text="Hello!",
+                font=("Arial", 24))  
+label.pack()  
+
+window.mainloop()
+
 ## Example
 
 Conain of example of code
