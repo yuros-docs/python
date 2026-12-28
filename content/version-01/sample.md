@@ -1,53 +1,35 @@
----
-date: 2026-12-24T09:00:00+07:00
-title: "title"
-group: ""
-sorts: 1
-terms: "programing"
-owner: your name
-description: "content description"
----
+# Iterators – Latihan Kode
 
-## General
-Contain  general explanation
+**Ingat:** *iterator* itu objek yang ngasih data satu per satu. `iter()` buat bikin iterator, `next()` buat ambil item berikutnya. Kalau datanya habis, muncul `StopIteration`.
 
-## Attribute
-Contain attribute of documentation
-## Example
+## Soal 1
+Ambil dua buah pertama dari tuple pakai iterator.
 
-Conain of example of code
+```python
+buah = ("apel", "mangga", "jeruk")
+it = iter(buah)
+print(next(it))  # apel
+print(next(it))  # mangga
+```
 
-###  code snipet 1
+## Soal 2
+Buat iterator yang menghitung dari 1 sampai 3.
 
-###  code snipet 2
+```python
+class Hitung:
+    def __iter__(self):
+        self.angka = 1
+        return self
 
-###  code snipet 3
+    def __next__(self):
+        if self.angka > 3:
+            raise StopIteration  # tanda sudah selesai
+        nilai = self.angka
+        self.angka += 1
+        return nilai
 
-###  code snipet 4
-
-###  code snipet 5
-
-## Security and Privacy
-
-Contain of information about security and privacy
-
-## Technical Summary
-Contain of information about tecnical things
-
-
-## Spesifications
-
-Contain of information about technology spesification
-
-## Compability
-
-Contain of compability of subject to another technology, using table for this kind of informtion.
-
-## Reference
-
-list of reference for documentation compilation, Use APA Style of citation
-- ref 1
-- ref 2
-
+for x in Hitung():
+    print(x)  # 1, 2, 3
+```
 
 
