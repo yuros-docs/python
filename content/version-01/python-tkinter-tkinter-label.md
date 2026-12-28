@@ -52,31 +52,144 @@ label.pack()
 
 window.mainloop()
 
+3. Warna: Teks putih pada latar belakang hijau
+
+import tkinter as tk  
+
+window = tk.TK()  
+window.geometry("300x200")  
+
+label = tk.Label(window, text="Hello!",
+                fg="white",
+                bg="#04AA6D")  
+label.pack()  
+
+window.mainloop() 
+
+4. Padding: Menambahkan ruangan di sekitar teks
+
+import tkinter as tk  
+
+window = tk.TK()  
+window.geometry("300x200")  
+
+labell = tk.Label(window, text="Hello!",
+                bg="yellow",
+                padx=20, pady=10)  
+label.pack()  
+
+window.mainloop() 
+
+5. Lebih dari satu tabel: Menampilkan dua label
+
+import tkinter as tk
+
+window = tk.TK()  
+window.geometry("300x200")  
+
+label1 = tk.Lanel(window, text="First")  
+label1.pack()  
+
+label2 = tk.Label(window, text="Second")  
+label2.pack()  
+
+window.mainloop()  
+
 ## Example
 
-Conain of example of code
-
 ###  code snipet 1
+- Tampilan teks dengan label: Menampilkan beberapa teks
+
+import tkinter as tk
+
+window = tk.TK()  
+window.geometry("300x200")  
+
+label = tk.Label(window, text="Passward Berhasil")  
+label.pack()  
+
+window.mainloop() 
 
 ###  code snipet 2
+- Font: Menampilkan teks dengan ukuran font kecil
+
+import tkinter as tk  
+
+window = tk.TK()  
+window.geometry("300x200")  
+
+label = tk.Label(window, text="Password Berhasil",
+                font=("Arial", 5))  
+label.pack()  
+
+window.mainloop()
 
 ###  code snipet 3
+- Warna: Teks hitam pada latar belakang biru
+
+import tkinter as tk  
+
+window = tk.TK()  
+window.geometry("300x200")  
+
+label = tk.Label(window, text="Password Berhasil",
+                fg="black",
+                bg="#041aaa")  
+label.pack()  
+
+window.mainloop() 
 
 ###  code snipet 4
+- Padding: Menambahkan ruangan di sekitar teks
+
+import tkinter as tk  
+
+window = tk.TK()  
+window.geometry("300x200")  
+
+labell = tk.Label(window, text="Password Berhasil",
+                bg="yellow",
+                padx=30, pady=20)  
+label.pack()  
+
+window.mainloop() 
 
 ###  code snipet 5
+- Lebih dari satu tabel: Menampilkan tiga label
+
+import tkinter as tk
+
+window = tk.TK()  
+window.geometry("300x200")  
+
+label1 = tk.Lanel(window, text="First")  
+label1.pack()  
+
+label2 = tk.Label(window, text="Second")  
+label2.pack()  
+
+label3 = tk.Label(window, text="third")  
+label3.pack()  
+
+window.mainloop()  
 
 ## Security and Privacy
 
-Contain of information about security and privacy
+Label ini akan menampilkan teks yang dapat dilihat siapa saja, sehingga hindari menampilkan kata sandi ataupun data pribadi.  
 
 ## Technical Summary
-Contain of information about tecnical things
 
+Label adalah bagian dari kelas widget pada modul tkinter. Label dibuat di dalam jendela induk, diatur oleh opsi, lalu ditempatkan dengan pack(). 
 
 ## Spesifications
 
-Contain of information about technology spesification
+| **Nama Item** | **Keterangan** |
+|---|---|   
+| Membuat label | tk.Label() |  
+| Menempatkan label di jendela | pack() |  
+| Menentukan warna teks | fg |
+| Menentukan warna latar belakang | bg |
+| Menambah ruang | padx dan pady |
 
 ## Compability
 
@@ -84,10 +197,9 @@ Contain of information about technology spesification
 |---|---|---|
 | Windows | Mendukung | Tkinter disertakan pada installer python.org |
 | MacOS | Mendukung | Tkinter disertakan pada installer pythom.org | 
-| Linux | Mendukung | Beberapa distribusi lain mengemas tkinter secara terpisah |   
+| Linux | Mendukung | Beberapa distribusi lain mengemas tkinter secara terpisah |
 
 ## Reference
 
-list of reference for documentation compilation, Use APA Style of citation
-- ref 1
-- ref 2
+1. Python Tkinter Label. (t.t.). W3Schools. Diambil 28 Desember 2026, dari https://www.w3schools.com/python/python_tkinter_label.asp
+2. tkinter—Python interface to Tcl/Tk. (t.t.). Python Documentation. Diambil 28 Desember 2026, dari https://docs.python.org/3/library/tkinter.html  
