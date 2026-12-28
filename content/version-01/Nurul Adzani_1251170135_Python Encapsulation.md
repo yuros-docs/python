@@ -206,4 +206,4 @@ Angka tidak valid
 ## Reference
 
 - W3Schools. (2026). *Python encapsulation*. Diakses 27 Desember 2026, dari https://www.w3schools.com/python/python_encapsulation.asp
-- Python Software Foundation. (2026). *9. Classes*. Python 3 documentation. Diakses 27 Desember 2026, dari https://docs.python.org/3/tutorial/classes.html
+- Python Software Foundation. (2001). *9. Classes*. Python 3 documentation. Diakses 27 Desember 2026, dari https://docs.python.org/3/tutorial/classes.html
