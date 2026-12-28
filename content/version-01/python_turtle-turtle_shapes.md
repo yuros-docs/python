@@ -1,5 +1,5 @@
 ---  
-date: 2026-12-27  
+date: 2026-12-28 09:30:00 +0700
 title: turtle shapes    
 group: python turtle
 sorts: 6  
@@ -182,7 +182,11 @@ Bentuk digambar dengan menggabungkan gerak dan putar. Poligon secara beraturan d
 
 ## Compability  
 
-Grafis turtle memerlukan modul opsional. Installer python.org untuk Windows dan macOS sudah menyertainya, tapi beberapa Distribusi Linux dan platform lain dapat mengemasnya secara terpisah.  
+| **Sistem Operasi** | **Dukungan** | **Catatan** | 
+|---|---|---|
+| Windows | Mendukung | Tkinter disertakan pada installer python.org |
+| MacOS | Mendukung | Tkinter disertakan pada installer pythom.org | 
+| Linux | Mendukung | Beberapa distribusi lain mengemas tkinter secara terpisah |   
 
 ## Reference  
 
