@@ -1,9 +1,9 @@
 ---
-date: 2026-12-28 21.10 WIB
+date: 2026-12-26T09:03:00+07:00
 title: "python string formatting"
 group: "python"
 sorts: 132
-terms: "documentating"
+terms: "programing"
 owner: fauzan fajri
 description: "this is documentation from the w3schools website about string formatting in the python programming language"
 ---
