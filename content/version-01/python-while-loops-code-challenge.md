@@ -1,11 +1,11 @@
 ---
-date: 2026-12-28 22:37:00 +0700
-title: "Python While Loops Code Challenge"
-group: ""
+date: 2026-12-28T22:37:00 +07:00
+title: "python while loops code challenge"
+group: "python"
 sorts: 76
 terms: "programing"
-owner: Harsya Firmansyah
-description: "Questions that are basic challenges"
+owner: harsya firmansyah
+description: "questions that are basic challenges"
 ---
 
 ## General
