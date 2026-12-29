@@ -1,5 +1,5 @@
 ---
-date: 2026-12-27 06.30 WIB
+date: 2026-12-26T05:40:00+07:00
 title: "python none"
 group: "1"
 sorts: 134
