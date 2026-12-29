@@ -3,7 +3,7 @@ date: 2026-12-28T22:20:00+07:00
 title: "python dsa - bubble sort"
 group: "python dsa"
 sorts: 247
-terms: "bubble sort"
+terms: "programing"
 owner: muhammad fathir fauzan
 description: "documentation about python dsa - bubble sort on w3schools website."
 ---
