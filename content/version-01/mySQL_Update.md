@@ -1,7 +1,7 @@
 ---
 date: 2026-12-27T16:00:00+07:00
 title: "Python – MySQL Update Table"
-group: ""
+group: "Python"
 sorts: 1
 terms: "programing"
 owner: Aulia Rahmawaty
