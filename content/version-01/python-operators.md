@@ -1,88 +1,112 @@
-## Python Operators
-|                |                                      |
-|----------------|--------------------------------------|
-| date           | 2026-12-29 08:43:00 +0700            |
-| title          | Python Booleans code challenge       |
-| group          |                                      |
-| sorts          | 1                                    |
-| terms          | Python, Booleans                     |
-| owner          | Eka Resha Agustine                   |
-| description    | Python Booleans code challenge       |
+---
+date : 2026-12-29T23:00:21+07:00
+title: python-operators
+group: python-operators
+sorts: 1
+terms: Documentation
+owner: Eka Resha Agustine
+description:  Dokumentasi Python Arithmetic Operators yang membahas penggunaan operator aritmatika untuk melakukan operasi matematika, seperti penjumlahan, pengurangan, perkalian, pembagian, modulo, perpangkatan, dan pembagian bulat melalui contoh kode.
+---
 
-### General
-Python Operators (Operator Python)
-Operator digunakan untuk melakukan operasi pada variabel dan nilai.
-Pada contoh di bawah ini, kita menggunakan +operator untuk menjumlahkan dua nilai
-Meskipun +operator ini sering digunakan untuk menjumlahkan dua nilai, seperti pada contoh di atas, operator ini juga dapat digunakan untuk menjumlahkan variabel dan nilai, atau dua variabel
+## General 
+Arithmetic Operators (Operator Aritmatika)
+Operator aritmatika digunakan dengan nilai numerik untuk melakukan operasi matematika umum
+| Operator | Nama                  | Contoh  |
+| :------- | :-------------------- | :------ |
+| +        | Penjumlahan            | x + y   |
+| -        | Pengurangan            | x - y   |
+| *        | Perkalian              | x * y   |
+| /        | Pembagian              | x / y   |
+| %        | Modulo (Sisa Bagi)     | x % y   |
+| **       | Perpangkatan           | x ** y  |
+| //       | Pembagian Bulat        | x // y  |
+Pembagian dalam Python
+Python memiliki dua operator pembagian:
 
-### Attribute
-null
+/ - Pembagian (mengembalikan nilai float)
+// - Pembagian lantai (mengembalikan bilangan bulat)
 
-### Example
-**Contoh / Solusi**
+## Attribute
+Arithmetic Operators (`+`, `-`, `*`, `/`)
+Modulo Operator (`%`)
+Exponentiation Operator (`**`)
+Floor Division Operator (`//`)
+Numeric Values
+Mathematical Operations
 
-**Code Snippet 1**
-print(10 + 5)
-   hasil : 15
+## Example
+Contoh penggunaan Arithmetic Operators dalam Python meliputi operasi penjumlahan, pengurangan, perkalian, pembagian, modulo, perpangkatan, dan pembagian bulat menggunakan nilai numerik dan variabel.
 
-**Code Snippet 2**
-print(25 - 5)
-   hasil : 20
+### Code Snipet 1
+
+`` x = 5
+   y = 3
+   print(x + y)
+   hasil : 8``
 
 
-**Code Snippet 3**
-sum1 = 20 + 30       # 50 (20 + 30)
-   sum2 = sum1 + 40     # 90 (50 + 40)
-   sum3 = sum2 + sum2   # 180 (90 + 90)
+### Code Snipet 2
+``x = 5
+   y = 2
+   print(x % y)
+   hasil : 1``
 
-   print(sum1)
-   print(sum2)
-   print(sum3)
+### Code Snipet 3
+``x = 15
+   y = 4
+   print(x + y)
+   print(x - y)
+   print(x * y)
+   print(x / y)
+   print(x % y)
+   print(x ** y)
+   print(x // y)
+   hasil : 
+   19
+   11
+   60
+   3.75
+   3
+   50625
+   3``
 
-   hasil :
-   500
-   90
-   180
+### Code Snipet 4
+``x = 12
+   y = 5
+   print(x / y)
+   hasil : 2.4``
 
-**Code Snippet 4**
-sum1 = 10 + 15       # 25 (10 + 15)
-   sum2 = sum1 + 25     # 50 (25 + 25)
-   sum3 = sum2 + sum2   # 100 (50 + 50)
+### Code Snipet 5
+``x = 12
+   y = 5
+   print(x // y)
+   hasil : 2``
 
-   print(sum1)
-   print(sum2)
-   print(sum3)
+## Security and Privacy
+Contoh kode tidak menggunakan data pribadi atau informasi sensitif.
 
-   hasil :
-   25
-   50
-   100
+## Technical Summary
+Arithmetic Operators digunakan untuk melakukan operasi matematika pada nilai numerik, seperti penjumlahan, pengurangan, perkalian, pembagian, modulo, perpangkatan, dan pembagian bulat.
 
-**Code Snippet 5**
-sum1 = 40 + 60       # 100 (40 + 60)
-   sum2 = sum1 + 100    # 200 (100 + 100)
-   sum3 = sum2 + sum2   # 400 (200 + 200)
+## Spesifications
+Menggunakan operator aritmatika (`+`, `-`, `*`, `/`, `%`, `**`, dan `//`), nilai numerik, variabel, serta fungsi `print()` untuk menampilkan hasil operasi matematika.
 
-   print(sum1)
-   print(sum2)
-   print(sum3)
+## Compability
+| Komponen | Keterangan |
+|---|---|
+| Bahasa Pemrograman | Python |
+| Versi | Python 3.x |
+| Jenis Operator | Arithmetic Operators |
+| Penjumlahan | `+` |
+| Pengurangan | `-` |
+| Perkalian | `*` |
+| Pembagian | `/` |
+| Modulo | `%` |
+| Perpangkatan | `**` |
+| Pembagian Bulat | `//` |
+| Fungsi | `print()` |
+| Editor | IDLE, VS Code, PyCharm, dan editor Python lainnya |
 
-   hasil :
-   100
-   200
-   400
+## Reference
+W3Schools. (n.d.). *Python operators*. https://www.w3schools.com/python/python_operators.asp
 
-### Security and Privacy
-null
-
-### Technical Summary
-null
-
-### Specifications
-null
-
-### Compatibility
-null
-
-### Reference
-null
