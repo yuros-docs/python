@@ -1,11 +1,11 @@
 ---
-date: 2026-12-27 22:29:00 +0700
-title: "Python Logical Operators"
-group: ""
+date: 2026-12-27T22:29:00+07:00
+title: "python logical operators"
+group: "python"
 sorts: 69
 terms: "programing"
-owner: Harsya Firmansyah
-description: "Details on Python Logical Operators"
+owner: harsya firmansyah
+description: "details on python logical operators"
 ---
 
 ## General
