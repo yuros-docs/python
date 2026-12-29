@@ -2,7 +2,7 @@
 date: 2026-12-27T14:00:00+07:00
 title: "Python Write/Create Files"
 group: "Python"
-sorts: 9
+sorts: 160
 terms: "Programing"
 owner: Nurul Adzani
 description: "Menulis dan membuat file di Python: mode append, write, dan create dengan open()."
