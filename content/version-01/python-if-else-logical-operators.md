@@ -1,5 +1,5 @@
 ---
-date: 2026-12-27
+date: 2026-12-27 22:29:00 +0700
 title: "Python Logical Operators"
 group: ""
 sorts: 69
