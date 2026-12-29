@@ -2,7 +2,7 @@
 date: 2026-12-27T14:00:00+07:00
 title: "Python Inheritance – Code Challenge"
 group: "Python"
-sorts: 1
+sorts: 152
 terms: "Programing"
 owner: Nurul Adzani
 description: "Tantangan kode inheritance (pewarisan) di Python: membuat class induk Animal dan class anak Dog"
