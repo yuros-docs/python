@@ -1,9 +1,9 @@
 ---
-date: 2026-12-28 14.12 WIB
+date: 2026-12-26T12:00:00+07:00
 title: "python __init__ method"
-group: "1"
+group: "python"
 sorts: 141
-terms: "documentating"
+terms: "programing"
 owner: fauzan fajri
 description: "this is documentation from the w3schools website about the __init__ method in the python programming language"
 ---
