@@ -1,5 +1,5 @@
 ---
-date: 2026-12-27
+date: 2026-12-27 22:20:00 +0700
 title: "Python Else Statement"
 group: ""
 sorts: 67
