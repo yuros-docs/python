@@ -1,13 +1,12 @@
-| | |
-|---|---|
-| Date | 2026-12-28 |
-| Title | Python SQLite - Create Table |
-| Group | Python |
-| Sorts | 2 |
-| Terms | Documentating |
-| Owner | Muhammad Fathir Fauzan |
-| Description | Documentation about Python SQLite - Create Table on W3Schools website page. |
-
+---
+date: 2026-12-28T22:20:00+07:00
+title: "python sqlite - create table"
+group: "python sqlite"
+sorts: 255
+terms: "programing"
+owner: muhammad fathir fauzan
+description: "documentation about python sqlite - create table on w3schools website."
+---
 ## General
 Tabel digunakan untuk menyimpan data dalam bentuk baris dan kolom, seperti spreadsheet. Setiap kolom memiliki nama, sedangkan setiap baris berisi satu catatan data. 
 
