@@ -1,5 +1,5 @@
 ---
-date: 2026-12-27
+date: 2026-12-27 22:28:00 +0700
 title: "Python Shorthand If"
 group: ""
 sorts: 68
