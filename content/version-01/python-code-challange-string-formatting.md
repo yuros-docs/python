@@ -1,9 +1,9 @@
 ---
-date: 2026-12-27 04:00 WIB
+date: 2026-12-26T04:00:00+07:00
 title: "python challenges string formatting"
-group: "1"
+group: "python"
 sorts: 133
-terms: "documentating"
+terms: "programing"
 owner: fauzan fajri
 description: "this is documentation from the w3schools website about string formatting code challenge in the python programming language"
 ---
