@@ -8,7 +8,7 @@ owner: Eka Resha Agustine
 description: Dokumentasi Python Booleans yang membahas nilai True dan False, operator perbandingan, fungsi bool(), serta penggunaan kondisi dalam Python melalui contoh dan latihan kode.
 ---
 
-# General 
+## General 
 python-booleans
 Tipe data Boolean mewakili salah satu dari dua nilai: True atau False.
 Boolean Values (Nilai Boolean)
@@ -25,8 +25,7 @@ Membuat fungsi yang mengembalikan nilai Boolean
 Python juga memiliki banyak fungsi bawaan yang mengembalikan nilai boolean, seperti isinstance() fungsi is_boolean_type, yang dapat digunakan untuk menentukan apakah suatu objek memiliki tipe data tertentu
 Periksa apakah suatu objek merupakan bilangan bulat atau bukan
 
-# Attribute
-python-booleans
+## Attribute
 Boolean Values (True dan False)
 Comparison Operators (>, <, ==)
 Boolean Function (bool())
@@ -34,8 +33,7 @@ Truthy Values
 Falsy Values
 Conditional Statements (if dan else)
 
-# Example
-python-booleans
+## Example
 Contoh penggunaan Boolean dalam Python meliputi perbandingan dua nilai, penggunaan kondisi if dan else, serta fungsi bool() untuk mengetahui apakah suatu nilai menghasilkan True atau False.
 
 **Code Snipet 1**
