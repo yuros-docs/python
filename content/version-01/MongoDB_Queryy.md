@@ -1,9 +1,9 @@
 ---
 date: 2026-12-27T16:00:00+07:00
 title: "Python - MongoDB Query"
-group: ""
-sorts: 1
-terms: "programing"
+group: "Python"
+sorts: 9
+terms: "Programing"
 owner: Aulia Rahmawaty
 description: "Dokumentasi penggunaan Query pada Python MongoDB untuk memfilter dan mencari dokumen berdasarkan kriteria tertentu menggunakan operator perbandingan dan regular expression."
 ---
