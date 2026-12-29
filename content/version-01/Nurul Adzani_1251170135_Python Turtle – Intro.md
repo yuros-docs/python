@@ -2,7 +2,7 @@
 date: 2026-12-27T14:00:00+07:00
 title: "Python Turtle – Intro"
 group: "Python"
-sorts: 11
+sorts: 162
 terms: "Programing"
 owner: Nurul Adzani
 description: "Pengenalan modul turtle di Python: menggambar dengan kode, forward(), turtle.done(), dan shape()."
