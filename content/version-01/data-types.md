@@ -294,18 +294,18 @@ description: "Documentation about data types in the python language"
 
 ## Security and Privacy
 
-Tidak mengandung informasi keamanan dan privasi
+None
 
 ## Technical Summary
 Optimal
 
 ## Spesifications
 
-Python
+None
 
 ## Compability
 
-Tidak ada
+None
 
 ## Reference
 
