@@ -1,8 +1,8 @@
 ---
 date: 2026-12-27T16:00:00+07:00
 title: "Python - MongoDB Delete Document"
-group: ""
-sorts: 1
+group: "Python"
+sorts: 11
 terms: "programing"
 owner: Aulia Rahmawaty
 description: "Dokumentasi cara menghapus satu dokumen, beberapa dokumen, dan seluruh dokumen dalam collection MongoDB menggunakan Python."
