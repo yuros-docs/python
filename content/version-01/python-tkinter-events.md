@@ -232,7 +232,7 @@ Setelah mainloop() berjalan, tkinter menunggu events. Saat event yang dipasang d
 | **Sistem Operasi** | **Dukungan** | **Catatan** | 
 |---|---|---|
 | Windows | Mendukung | Tkinter disertakan pada installer python.org |
-| MacOS | Mendukung | Tkinter disertakan pada installer pythom.org | 
+| MacOS | Mendukung | Tkinter disertakan pada installer python.org | 
 | Linux | Mendukung | Beberapa distribusi lain mengemas tkinter secara terpisah |
 
 ## Reference
