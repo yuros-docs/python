@@ -1,12 +1,12 @@
-| | |
-|---|---|
-| Date | 2026-12-28 |
-| Title | Python SQLite - Insert |
-| Group | Python |
-| Sorts | 3 |
-| Terms | Documentating |
-| Owner | Muhammad Fathir Fauzan |
-| Description | Documentation about Python SQLite - Insert from W3Schools website page. |
+---
+date: 2026-12-28T22:20:00+07:00
+title: "python sqlite - insert"
+group: "python sqlite"
+sorts: 256
+terms: "programing"
+owner: muhammad fathir fauzan
+description: "documentation about python sqlite - insert on w3schools website."
+---
 
 ## General
 Pernyataan INSERT INTO digunakan untuk menambahkan baris atau data baru ke dalam tabel database SQLite.
