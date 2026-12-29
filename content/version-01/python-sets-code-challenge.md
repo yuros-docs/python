@@ -1,42 +1,40 @@
 ---
-date: 2026-12-29
+date: 2026-12-29T09:00:00+07:00
 title: "Code Challenge"
 group: "Python Sets"
-sorts: 3
+sorts: 79
 terms: "Python"
 owner: Nadaa Rifdah Humaida
-description: "Python Sets -- Code Challenge Translation"
+description: "Mentranslasi Python Sets -- Code Challenge"
 ---
 
-## Permasalahan
-1. Create a set called colors with the values `"red", "green", "blue"`
-2. Print the set
-3. Add "yellow" to the set using add()
-4. Remove "green" from the set using discard()
-5. Print the number of items using len()
-## Solusi
-``` python 
-colors = {"red", "green", "blue"}
+## General
+Python Sets Code Challenge merupakan halaman tantangan yang digunakan untuk menguji pemahaman pengguna mengenai penggunaan set dalam Python.
 
-print(colors)
+*Tantangan ini berfokus pada kemampuan membuat, menambahkan, menghapus, dan memeriksa elemen dalam set. Tantangan ini mencakup beberapa langkah berikut:*
 
-colors.add("yellow")
+1. **Creating a Set**: Membuat set bernama colors yang berisi "red", "green", dan "blue".
+2. **Printing a Set**: Menampilkan isi set menggunakan print().
+3. **Adding Set Items**: Menambahkan elemen "yellow" menggunakan metode add().
+4. **Removing Set Items**: Menghapus elemen "green" menggunakan metode discard().
+5. **Checking Set Length**: Menampilkan jumlah elemen dalam set menggunakan fungsi len().
 
-colors.discard("green")
-
-print(len(colors))
-
-```
-## Output
-```
-3
-```
-Penjelasannya: 
-- colors membuat set berisi tiga warna.
-- print(colors) menampilkan isi set.
-- add("yellow") menambahkan warna kuning.
-- discard("green") menghapus warna hijau.
-- len(colors) menghitung jumlah elemen yang tersisa, yaitu 3.
+Pengguna dapat menuliskan kode pada editor yang tersedia dan menggunakan tombol Check Code untuk memeriksa hasilnya.
+## Attribute
+1. **add()**:	Menambahkan elemen ke dalam set.
+2. **discard()**:	Menghapus elemen tertentu dari set.
+3. **len()**:	Menghitung jumlah elemen dalam set.
+4. **print()**:	Menampilkan isi set atau hasil perhitungan.
+## Example
+None
+## Security and Privacy
+None
+## Technical Summary
+None
+## Spesifications
+None
+## Compability
+None 
 
 ## Reference
 - W3Schools. (n.d.). Python sets code challenge. https://www.w3schools.com/python/python_challenges_sets_basics.asp (Diakses pada 29 Desember 2026).
