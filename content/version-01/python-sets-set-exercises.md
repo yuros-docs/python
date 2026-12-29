@@ -1,15 +1,15 @@
 ---
-date: 2026-12-29
+date: 2026-12-29T09:00:00+07:00
 title: "set exercises"
 group: "Python sets"
-sorts: 2
+sorts: 78
 terms: "Python"
 owner: Nadaa Rifdah Humaida 
-description: "python sets -- set exercises translation"
+description: "mentranslasi python sets -- set exercises"
 ---
 
 ## General
-Halaman ini hanya membahas latihan python stes dalam menjalankan dan menggunakannya. 
+Halaman ini hanya membahas latihan python sets dalam menjalankan dan menggunakannya. 
 
 ## Attribute
 None 
