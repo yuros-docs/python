@@ -1,5 +1,5 @@
 ---
-date: 2026-12-28
+date: 2026-12-28 22:38:00 +0700
 title: "Python For Loops"
 group: ""
 sorts: 77
