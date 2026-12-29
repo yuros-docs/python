@@ -2,7 +2,7 @@
 date: 2026-12-27T14:00:00+07:00
 title: "Python Turtle – Position"
 group: "Python"
-sorts: 14
+sorts: 165
 terms: "Programing"
 owner: Nurul Adzani
 description: "Mengatur posisi dan arah kura-kura: goto(), setheading(), home(), dan position()."
