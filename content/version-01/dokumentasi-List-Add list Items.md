@@ -1,9 +1,9 @@
 | | |  
 | :---: | :--- |  
-| **date** | 2026-12-29 |  
+| **date** | 2026-12-29 20:47:00 +0700 |  
 | **title** | add list items |  
 | **group** | python list |  
-| **sorts** | 3 |  
+| **sorts** | 49 |  
 | **terms** | programming |  
 | **owner** | Hilya Sulalatil Husna | 
 | **description** | menambahkan item ke dalam daftar |  
