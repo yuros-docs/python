@@ -1,12 +1,12 @@
-| | |
-|---|---|
-| Date | 2026-12-28 |
-| Title | Python DSA - Bubble Sort |
-| Group | Python |
-| Sorts | 14 |
-| Terms | Documentating |
-| Owner | Muhammad Fathir Fauzan |
-| Description | Documentation about Python DSA - Bubble Sort on W3Schools website. |
+---
+date: 2026-12-28T22:20:00+07:00
+title: "python dsa - bubble sort"
+group: "python dsa"
+sorts: 247
+terms: "bubble sort"
+owner: muhammad fathir fauzan
+description: "documentation about python dsa - bubble sort on w3schools website."
+---
 
 ## General
 Bubble Sort adalah algoritma pengurutan yang digunakan untuk mengurutkan elemen dalam sebuah array dari nilai terkecil hingga terbesar. 
