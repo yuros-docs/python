@@ -1,5 +1,5 @@
 ---
-date: 2026-12-27
+date: 2026-12-27 22:32:00 +0700
 title: "Challenge: If...Else Basics"
 group: ""
 sorts: 72
