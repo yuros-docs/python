@@ -1,8 +1,8 @@
 ---
 date: 2026-12-27T16:00:00+07:00
 title: "Python – MongoDB Limit"
-group: ""
-sorts: 1
+group: "Python"
+sorts: 14
 terms: "programing"
 owner: Aulia Rahmawaty
 description: "Dokumentasi cara membatasi jumlah dokumen yang ditampilkan dari collection MongoDB menggunakan metode limit() pada Python."
