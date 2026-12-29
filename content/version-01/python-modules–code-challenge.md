@@ -1,5 +1,5 @@
 ---
-date: 2026-12-28 16:00:00 +0700
+date: 2026-12-28T21:00:00+07:00
 title: Python Modules - Code Challenge
 group: Python
 sorts: 3
@@ -11,6 +11,16 @@ description: Latihan membuat dan menggunakan module di Python.
 ## General
 
 Materi ini dugunakan untuk mmenguji pemahaman modules Latihan membuat module, seperti cara mengimplementasikan `import`, alias `as`, `dir()`, dan `from ... import`. Penjelasan lebih lengkap merujuk pada materi Modules.
+
+## Attribute
+
+| Nama | Fungsi |
+|---|---|
+| `import` | Memakai module |
+| `as` | Memberi nama lain (alias) pada module |
+| `from ... import` | Mengambil sebagian isi module |
+| `dir()` | Menampilkan daftar nama dan fungsi di dalam module |
+| `platform` | Salah satu module bawaan Python |
 
 ## Example
 
