@@ -1,11 +1,11 @@
 ---
 date: 2026-12-27T16:00:00+07:00
 title: "Python – MongoDB Create Collection"
-group: ""
-sorts: 1
+group: "Python"
+sorts: 6
 terms: "programing"
 owner: Aulia Rahmawaty
-description: "Penjelasan cara membuat collection dan memeriksa keberadaan collection dalam database MongoDB menggunakan Python."
+description: "Dokumentasi cara membuat collection dan memeriksa keberadaan collection dalam database MongoDB menggunakan Python."
 ---
 
 ## General
