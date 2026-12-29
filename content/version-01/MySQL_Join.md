@@ -204,7 +204,7 @@ Perbedaan jenis JOIN:
 | LEFT JOIN | Menampilkan seluruh data dari tabel kiri dan data yang cocok dari tabel kanan. |
 | RIGHT JOIN | Menampilkan seluruh data dari tabel kanan dan data yang cocok dari tabel kiri. |
 
-## Specification
+## Specifications
 Spesifikasi penggunaan JOIN:
 - Bahasa pemrograman: Python.
 - Sistem database: MySQL.
