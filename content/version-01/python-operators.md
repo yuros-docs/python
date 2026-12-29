@@ -5,108 +5,75 @@ group: python-operators
 sorts: 1
 terms: Documentation
 owner: Eka Resha Agustine
-description:  Dokumentasi Python Arithmetic Operators yang membahas penggunaan operator aritmatika untuk melakukan operasi matematika, seperti penjumlahan, pengurangan, perkalian, pembagian, modulo, perpangkatan, dan pembagian bulat melalui contoh kode.
+description: Dokumentasi Python Operators yang membahas penggunaan operator untuk melakukan operasi pada variabel dan nilai melalui contoh penjumlahan menggunakan operator +.
 ---
 
 ## General 
-Arithmetic Operators (Operator Aritmatika)
-Operator aritmatika digunakan dengan nilai numerik untuk melakukan operasi matematika umum
-| Operator | Nama                  | Contoh  |
-| :------- | :-------------------- | :------ |
-| +        | Penjumlahan            | x + y   |
-| -        | Pengurangan            | x - y   |
-| *        | Perkalian              | x * y   |
-| /        | Pembagian              | x / y   |
-| %        | Modulo (Sisa Bagi)     | x % y   |
-| **       | Perpangkatan           | x ** y  |
-| //       | Pembagian Bulat        | x // y  |
-Pembagian dalam Python
-Python memiliki dua operator pembagian:
-
-/ - Pembagian (mengembalikan nilai float)
-// - Pembagian lantai (mengembalikan bilangan bulat)
+Python Operators (Operator Python)
+Operator digunakan untuk melakukan operasi pada variabel dan nilai dalam Python.
+Addition Operator (Operator Penjumlahan)
+Operator `+` digunakan untuk menjumlahkan dua nilai. Selain itu, operator ini juga dapat digunakan untuk menjumlahkan variabel dengan nilai atau dua variabel.
 
 ## Attribute
-Arithmetic Operators (`+`, `-`, `*`, `/`)
-Modulo Operator (`%`)
-Exponentiation Operator (`**`)
-Floor Division Operator (`//`)
+Python Operators
+Addition Operator (`+`)
 Numeric Values
-Mathematical Operations
+Variables
+Arithmetic Operations
+Variable and Value Operations
 
 ## Example
-Contoh penggunaan Arithmetic Operators dalam Python meliputi operasi penjumlahan, pengurangan, perkalian, pembagian, modulo, perpangkatan, dan pembagian bulat menggunakan nilai numerik dan variabel.
+Contoh penggunaan Python Operators dalam Python meliputi operasi penjumlahan menggunakan operator `+` pada dua nilai, variabel dengan nilai, serta dua variabel.
 
 ### Code Snipet 1
 
-`` x = 5
-   y = 3
-   print(x + y)
-   hasil : 8``
+``print(10 + 5)``
 
 
 ### Code Snipet 2
-``x = 5
-   y = 2
-   print(x % y)
-   hasil : 1``
+``sum1 = 100 + 50
+sum2 = sum1 + 250
+print(sum2)``
 
 ### Code Snipet 3
-``x = 15
-   y = 4
-   print(x + y)
-   print(x - y)
-   print(x * y)
-   print(x / y)
-   print(x % y)
-   print(x ** y)
-   print(x // y)
-   hasil : 
-   19
-   11
-   60
-   3.75
-   3
-   50625
-   3``
+``sum1 = 100 + 50
+sum2 = sum1 + 250
+sum3 = sum2 + sum2
+print(sum3)``
 
 ### Code Snipet 4
-``x = 12
-   y = 5
-   print(x / y)
-   hasil : 2.4``
+``a = 20
+b = 30
+hasil = a + b
+print(hasil)``
 
 ### Code Snipet 5
-``x = 12
-   y = 5
-   print(x // y)
-   hasil : 2``
+``sum1 = 100 + 50
+print(sum1)``
 
 ## Security and Privacy
 Contoh kode tidak menggunakan data pribadi atau informasi sensitif.
 
 ## Technical Summary
-Arithmetic Operators digunakan untuk melakukan operasi matematika pada nilai numerik, seperti penjumlahan, pengurangan, perkalian, pembagian, modulo, perpangkatan, dan pembagian bulat.
+Python Operators digunakan untuk melakukan operasi pada variabel dan nilai. Operator `+` dapat digunakan untuk menjumlahkan dua nilai, variabel dengan nilai, maupun dua variabel.
 
 ## Spesifications
-Menggunakan operator aritmatika (`+`, `-`, `*`, `/`, `%`, `**`, dan `//`), nilai numerik, variabel, serta fungsi `print()` untuk menampilkan hasil operasi matematika.
+Menggunakan operator penjumlahan (`+`), nilai numerik, variabel, operasi aritmatika, dan fungsi `print()` untuk menampilkan hasil penjumlahan.
 
 ## Compability
 | Komponen | Keterangan |
 |---|---|
 | Bahasa Pemrograman | Python |
 | Versi | Python 3.x |
-| Jenis Operator | Arithmetic Operators |
-| Penjumlahan | `+` |
-| Pengurangan | `-` |
-| Perkalian | `*` |
-| Pembagian | `/` |
-| Modulo | `%` |
-| Perpangkatan | `**` |
-| Pembagian Bulat | `//` |
+| Jenis Operator | Python Operators |
+| Operator Penjumlahan | `+` |
+| Tipe Nilai | Integer |
+| Variabel | Variable Assignment |
+| Operasi | Penjumlahan |
 | Fungsi | `print()` |
 | Editor | IDLE, VS Code, PyCharm, dan editor Python lainnya |
 
 ## Reference
 W3Schools. (n.d.). *Python operators*. https://www.w3schools.com/python/python_operators.asp
+
 
