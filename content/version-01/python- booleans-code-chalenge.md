@@ -1,23 +1,22 @@
 ---
-date : 2026-12-29 22:00:21 +0700
+date : 2026-12-29T23:00:00+07:00
 title: python-booleans-code-challenge
-group: Python-booleans
+group: python-booleans
 sorts: 1
 terms: Programming
 owner: Eka Resha Agustine
 description: Challenge untuk pemahaman dalam python booleans
 ---
 
-# General 
+## General 
 Challenge ini bertujuan untuk menguji pemahaman tentang Boolean dalam Python melalui empat instruksi pemrograman sederhana.
 
-# Attribute
+## Attribute
 Boolean Values (True dan False).
 Comparison Operators (> dan ==).
 Boolean Function (bool()).
 
-Example
-# Example
+## Example
 print(10 > 9)
 print(10 == 9)
 print(bool("Hello"))
@@ -60,7 +59,18 @@ Mempelajari penggunaan Boolean untuk menentukan hasil suatu perbandingan dan kon
 Menggunakan nilai True, False, operator perbandingan, dan fungsi bool().
 
 ## Compability
-Kompatibel dengan Python 3.x dan dapat dijalankan melalui editor Python.
+## Compatibility
+
+| Komponen | Keterangan |
+|---|---|
+| Bahasa Pemrograman | Python |
+| Versi | Python 3.x |
+| Tipe Data | Boolean |
+| Nilai | True dan False |
+| Operator | `>` dan `==` |
+| Fungsi | `bool()` |
+| Editor | W3Schools Tryit Editor dan editor Python lainnya |
 
 ## Reference
+W3Schools. (n.d.). *Python booleans code challenge*. 
 https://www.w3schools.com/python/python_challenges_booleans.asp
