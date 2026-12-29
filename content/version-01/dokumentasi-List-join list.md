@@ -3,7 +3,7 @@
 | **date** | 2026-12-29 20:37:00 +0700 |  
 | **title** | join list |  
 | **group** | python list |  
-| **sorts** | 56 |  
+| **sorts** | 55 |  
 | **terms** | programming |  
 | **owner** | Hilya Sulalatil Husna | 
 | **description** | menggabungkan daftar |  
