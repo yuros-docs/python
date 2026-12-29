@@ -1,5 +1,5 @@
 ---
-date: 2026-12-28 16:00:00 +0700
+date: 2026-12-28T14:00:00+07:00
 title: Python Iterators - Code Challenge
 group: Python
 sorts: 1
@@ -10,6 +10,16 @@ description: Latihan menggunakan iterator di Python.
 
 ## General
 Latihan ini menguji cara memakai iterator: membuatnya dengan `iter()`, mengambil nilai dengan `next()`, dan membuat iterator sendiri dengan `__iter__()` dan `__next__()`. Penjelasan lebih lengkap merujuk pada materi Iterators
+
+## Attribute
+
+| Nama | Fungsi |
+|---|---|
+| `iter()` | Membuat iterator dari iterable |
+| `next()` | Mengambil nilai berikutnya |
+| `__iter__()` | Mengembalikan object iterator itu sendiri |
+| `__next__()` | Mengembalikan nilai berikutnya |
+| `StopIteration` | Tanda bahwa nilai sudah habis |
 
 ## Example
 
