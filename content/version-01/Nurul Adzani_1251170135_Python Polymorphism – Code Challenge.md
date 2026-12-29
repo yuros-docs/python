@@ -2,7 +2,7 @@
 date: 2026-12-27T14:00:00+07:00
 title: "Python Polymorphism – Code Challenge"
 group: "Python"
-sorts: 3
+sorts: 154
 terms: "Programing"
 owner: Nurul Adzani
 description: "Tantangan kode polymorphism di Python: class Cat dan Fox dengan method sound yang sama tetapi hasil berbeda."
