@@ -1,12 +1,12 @@
-| | |
-|---|---|
-| Date | 2026-12-28 |
-| Title | Python DSA - Insertion Sort |
-| Group | Python |
-| Sorts | 16 |
-| Terms | Documentating |
-| Owner | Muhammad Fathir Fauzan |
-| Description | Documentation about Python DSA - Insertion Sort on W3Schools website. |
+---
+date: 2026-12-28T22:20:00+07:00
+title: "python dsa - insertion sort"
+group: "python dsa"
+sorts: 249
+terms: "programing"
+owner: muhammad fathir fauzan
+description: "documentation about python dsa - insertion sort on w3schools website."
+---
 
 ## General
 Insertion Sort adalah algoritma pengurutan yang membagi daftar menjadi dua bagian, yaitu bagian yang sudah terurut dan bagian yang belum terurut. 
