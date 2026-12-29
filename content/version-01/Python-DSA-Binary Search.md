@@ -1,12 +1,12 @@
-| | |
-|---|---|
-| Date | 2026-12-28 |
-| Title | Python DSA - Binary Search |
-| Group | Python |
-| Sorts | 13 |
-| Terms | Documentating |
-| Owner | Muhammad Fathir Fauzan |
-| Description | Documentation about Python DSA - Binary Search on W3Schools page. |
+---
+date: 2026-12-28T22:20:00+07:00
+title: "python dsa - binary search"
+group: "python"
+sorts: 246
+terms: "programing"
+owner: muhammad fathir fauzan
+description: "documentation about python dsa - binary search on w3schools website."
+---
 
 ## General
 Binary Search atau pencarian biner adalah algoritma yanh digunakan untuk mencari nilai dalam sebuah array yang sudah terurut dan mengembalikan indeks dari nilai yanh dicari.
