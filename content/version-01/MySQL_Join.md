@@ -1,8 +1,8 @@
 ---
 date: 2026-12-27T16:00:00+07:00
 title: "Python - MySQL Join"
-group: ""
-sorts: 1
+group: "Python"
+sorts: 3
 terms: "programing"
 owner: Aulia Rahmawaty
 description: "Dokumentasi penggunaan JOIN pada Python MySQL untuk menggabungkan data dari dua tabel atau lebih berdasarkan kolom yang saling berhubungan."
@@ -10,9 +10,9 @@ description: "Dokumentasi penggunaan JOIN pada Python MySQL untuk menggabungkan 
 
 ## General
 MySQL menyediakan perintah `JOIN` untuk menggabungkan data dari dua tabel atau lebih berdasarkan kolom yang memiliki hubungan satu sama lain. Perintah ini digunakan ketika pengguna ingin mengambil informasi dari beberapa tabel sekaligus tanpa harus melakukan pencarian secara terpisah. Dalam MySQL, terdapat beberapa jenis JOIN, yaitu `INNER JOIN`, `LEFT JOIN`, dan `RIGHT JOIN`.
-    - `INNER JOIN` digunakan untuk menampilkan record yang memiliki kecocokan pada kedua tabel.
-    - `LEFT JOIN` digunakan untuk menampilkan seluruh record dari tabel sebelah kiri, termasuk data yang tidak memiliki pasangan pada tabel sebelah kanan.
-    - `RIGHT JOIN` digunakan untuk menampilkan seluruh record dari tabel sebelah kanan, termasuk data yang tidak memiliki pasangan pada tabel sebelah kiri.
+- `INNER JOIN` digunakan untuk menampilkan record yang memiliki kecocokan pada kedua tabel.
+- `LEFT JOIN` digunakan untuk menampilkan seluruh record dari tabel sebelah kiri, termasuk data yang tidak memiliki pasangan pada tabel sebelah kanan.
+- `RIGHT JOIN` digunakan untuk menampilkan seluruh record dari tabel sebelah kanan, termasuk data yang tidak memiliki pasangan pada tabel sebelah kiri.
 Contohnya, tabel `users` memiliki kolom `fav` yang berisi ID produk favorit pengguna, sedangkan tabel `products` memiliki kolom `id` sebagai identitas produk. Kedua tabel tersebut dapat digabungkan menggunakan kolom yang saling berhubungan.
 
 ## Attribute
@@ -63,13 +63,13 @@ for x in myresult:
 ```
 
 **Penjelasan kode:**
-    - `SELECT` digunaan untuk mengambil kolom nama pengguna dan nama produk.
-    - `users.name AS user` memberikan nama alias `user` pada kolom nama pengguna.
-    - `products.name AS favorite` memberikan nama alias `favorite` pada kolom nama produk.
-    - `FROM users` menentukan tabel utama yang digunakan.
-    - `INNER JOIN products` menggabungkan tabel `users` dengan tabel `products`.
-    - `ON users.fav = products.id` menentukan hubungan antara kedua tabel berdasarkan ID produk favorit.
-    - `fetchall()` mengambil seluruh hasil penggabungan data.
+- `SELECT` digunaan untuk mengambil kolom nama pengguna dan nama produk.
+- `users.name AS user` memberikan nama alias `user` pada kolom nama pengguna.
+- `products.name AS favorite` memberikan nama alias `favorite` pada kolom nama produk.
+- `FROM users` menentukan tabel utama yang digunakan.
+- `INNER JOIN products` menggabungkan tabel `users` dengan tabel `products`.
+- `ON users.fav = products.id` menentukan hubungan antara kedua tabel berdasarkan ID produk favorit.
+- `fetchall()` mengambil seluruh hasil penggabungan data.
 
 ### Code Snippet 2 - Menggabungkan tabel menggunakan JOIN
 Contoh ini menggunakan `JOIN` untuk menggabungkan tabel `users` dan `products`. Perintah `JOIN` memiliki hasil yang sama dengan `INNER JOIN` jika tidak ditentukan jenis JOIN lainnya.
@@ -145,11 +145,11 @@ for x in myresult:
 ```
 
 **Penjelasan kode:**
-    - `RIGHT JOIN products` digunakan untuk menggabungkan tabel `users` dengan tabel `products`.
-    - Seluruh data dari tabel `products` akan tetap ditampilkan.
-    - Produk yang tidak memiliki pengguna sebagai favorit tetap muncul dalam hasil.
-    - Kolom `user` akan berisi `NULL` jika tidak ada pengguna yang cocok.
-    - `fetchall()` mengambil seluruh hasil query.
+- `RIGHT JOIN products` digunakan untuk menggabungkan tabel `users` dengan tabel `products`.
+- Seluruh data dari tabel `products` akan tetap ditampilkan.
+- Produk yang tidak memiliki pengguna sebagai favorit tetap muncul dalam hasil.
+- Kolom `user` akan berisi `NULL` jika tidak ada pengguna yang cocok.
+- `fetchall()` mengambil seluruh hasil query.
 
 ### Code Snippet 5 - Menggabungkan tabel dan mengurutkan hasil
 Contoh ini digunakan untuk menampilkan nama pengguna dan produk favoritnya menggunakan `INNER JOIN`, kemudian mengurutkan hasil berdasarkan nama pengguna.
