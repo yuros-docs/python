@@ -1,8 +1,8 @@
 ---
 date: 2026-12-27T16:00:00+07:00
 title: "Python – MySQL Update Table"
-group: ""
-sorts: 1
+group: "Python"
+sorts: 2
 terms: "programing"
 owner: Aulia Rahmawaty
 description: "Dokumentasi penggunaan perintah UPDATE pada Python MySQL untuk memperbarui data dalam tabel serta mencegah SQL Injection."
@@ -171,7 +171,7 @@ Spesifikasi penggunaan perintah `UPDATE`:
 - Library: MySQL Connector/Python.
 - Jenis operasi: Data Manipulation Language (DML).
 - Fungsi: Memperbarui record dalam tabel.
-    - Parameter: Nama kolom, nilai baru, dan kondisi pencarian.
+- Parameter: Nama kolom, nilai baru, dan kondisi pencarian.
 - Metode penyimpanan: `commit()`.
 
 ## Compatibility
