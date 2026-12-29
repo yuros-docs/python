@@ -2,7 +2,7 @@
 date: 2026-12-27T14:00:00+07:00
 title: "Python Polymorphism"
 group: "Python"
-sorts: 2
+sorts: 153
 terms: "Programing"
 owner: Nurul Adzani
 description: "Polymorphism adalah nama fungsi atau method yang sama berperilaku berbeda pada objek atau class yang berbeda"
