@@ -1,6 +1,6 @@
 ---
 date: 2026-12-29
-title: "python-dsa-linear-search"
+title: "python-dsa-Binary-search"
 group: "DSA"
 sorts: 245
 terms: "Python Documentation"
