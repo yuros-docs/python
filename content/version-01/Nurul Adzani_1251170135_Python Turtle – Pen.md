@@ -2,7 +2,7 @@
 date: 2026-12-27T14:00:00+07:00
 title: "Python Turtle – Pen"
 group: "Python"
-sorts: 13
+sorts: 164
 terms: "Programing"
 owner: Nurul Adzani
 description: "Mengatur pena kura-kura: penup(), pendown(), pensize(), hideturtle(), dan showturtle()."
