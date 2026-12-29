@@ -2,7 +2,7 @@
 date: 2026-12-27T14:00:00+07:00
 title: "Python Turtle – Move and Turn"
 group: "Python"
-sorts: 12
+sorts: 163
 terms: "Programing"
 owner: Nurul Adzani
 description: "Menggerakkan dan membelokkan kura-kura: forward(), backward(), left(), right(), dan speed()."
