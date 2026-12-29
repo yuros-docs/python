@@ -1,10 +1,10 @@
 | | |  
 | :---: | :--- |  
-| **date** | 2026-12-28 |  
+| **date** | 2026-12-29 20:43:00 +0700 |  
 | **title** | loop list |  
 | **group** | python list |  
-| **sorts** | 5 |  
-| **terms** | programmig |  
+| **sorts** | 51 |  
+| **terms** | programming |  
 | **owner** | Hilya Sulalatil Husna | 
 | **description** | melakukan perulangan pada daftar |  
 
