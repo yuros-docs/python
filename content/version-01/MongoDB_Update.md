@@ -1,8 +1,8 @@
 ---
 date: 2026-12-27T16:00:00+07:00
 title: "Python – MongoDB Update"
-group: ""
-sorts: 1
+group: "Python"
+sorts: 13
 terms: "programing"
 owner: Aulia Rahmawaty
 description: "Dokumentasi cara memperbarui dokumen dalam MongoDB menggunakan metode update_one() dan update_many() pada Python."
