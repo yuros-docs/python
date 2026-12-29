@@ -1,11 +1,11 @@
 ---
-date: 2026-12-28 22:39:00 +0700
-title: "Python For Loops Code Challenge"
-group: ""
+date: 2026-12-28T22:39:00+07:00
+title: "python for loops code challenge"
+group: "python"
 sorts: 78
 terms: "programing"
-owner: Harsya Firmansyah
-description: "Questions that are basic challenges"
+owner: harsya firmansyah
+description: "questions that are basic challenges"
 ---
 
 ## General
