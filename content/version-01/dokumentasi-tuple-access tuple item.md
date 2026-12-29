@@ -1,9 +1,9 @@
 | | |  
 | :---: | :--- |  
-| **date** | 2026-12-28 |  
+| **date** | 2026-12-29 20:30:00 +0700 |  
 | **title** | Access tuple items|  
 | **group** | python tuple |  
-| **sorts** | 14 |  
+| **sorts** | 60 |  
 | **terms** | programming |  
 | **owner** | Hilya Sulalatil Husna | 
 | **description** | Access Tuples (indexing, slicing, keanggotaan, dan unpacking) |  
