@@ -1,7 +1,7 @@
 ---
-date: 2026-12-26 03.00 WIB
+date: 2026-12-28 21.10 WIB
 title: "python string formatting"
-group: "1"
+group: "python"
 sorts: 132
 terms: "documentating"
 owner: fauzan fajri
