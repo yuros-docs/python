@@ -1,12 +1,12 @@
-| | |
-|---|---|
-| Date | 2026-12-28 |
-| Title | Python SQLite - Where |
-| Group | Python |
-| Sorts | 5 |
-| Terms | Documentating |
-| Owner | Muhammad Fathir Fauzan |
-| Description | Documentation about Python SQLite - Where on W3Schools page. |
+---
+date: 2026-12-28T22:20:00+07:00
+title: "python sqlite - where"
+group: "python sqlite"
+sorts: 258
+terms: "programing"
+owner: muhammad fathir fauzan
+description: "documentation about python sqlite - where on w3schools website."
+---
 
 ## General
 Pernyataan WHERE digunakan untuk memilih baris data yang sesuai dengan kondisi tertentu. Dengan menggunakan WHERE, kita dapat mengambil data tertentu tanpa harus menampilkan seluruh isi tabel. 
