@@ -1,11 +1,11 @@
 ---
-date: 2026-12-27 22:32:00 +0700
-title: "Challenge: If...Else Basics"
-group: ""
+date: 2026-12-27T22:32:00+07:00
+title: "challenge: if...else basics"
+group: "python"
 sorts: 72
 terms: "programing"
-owner: Harsya Firmansyah
-description: "Questions that are basic challenges"
+owner: harsya firmansyah
+description: "questions that are basic challenges"
 ---
 
 ## General
