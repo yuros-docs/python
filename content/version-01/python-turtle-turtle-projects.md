@@ -2,8 +2,8 @@
 date: 2026-12-28 13:23:00 +0700
 title: turtle projects
 group: python
-sorts: 11
-terms: programing
+sorts: 68
+terms: programming
 owner: Nadiya Noviana Lestari 
 description: proyek menggambar dengan menggabungkan materi di turtle  
 ---
@@ -24,10 +24,11 @@ Ini adalah spiral dari halaman pertama tutorial ini. Ini menggunakan daftar warn
 Pola ini terbuat dari 36 kotak, dengan sedikit putaran di antara setiap kotak.
  
 ## Attribute
-Contoh code dalam materi turtle shapes di W3Schools 
+Contoh code dalam materi turtle projects di W3Schools 
 
 1. Gambar bintang: Menggambar sebuah bintang
 
+```python
 import turtle  
 
 t = turtle.Turtle()  
@@ -35,10 +36,12 @@ for i in range(5):
     t.forward(150)  
     t.right(144)  
 
-turtle.done()  
+turtle.done()   
+```
 
 2. Gambar spiral: Menggambar sebuah spiral
 
+```python
 import turtle  
 
 t = turtle.Turtle()  
@@ -46,10 +49,12 @@ for i in range(50):
     t.forward(i * 5)  
     t.left(90)  
 
-turtle.done()  
+turtle.done() 
+```
 
 3. Sebuah spiral berwarna: Menggambar sebuah spiral berwarna
 
+```python
 import turtle
 
 t = turtle.Turtle()  
@@ -62,12 +67,14 @@ for i in range(100):
  t.forward(i * 2)  
  t.left(91)  
 
-turtle.done()
+turtle.done()  
+```
 
 - colors[i % 4] memilih satu warna dari daftar. Operator modulus % memberikan sisa setelah pebagian, jadi i % 4 menghitung 0, 1, 2, 3, 0, 1, 2, 3, dan seterusnya. Dengan cara itu, keempat warna terus berulang.  
 
 4. Sebuah pola kotak: Menggambar pola kotak
 
+```python
 import turtle  
 
 t = turtle.Turtle()  
@@ -82,7 +89,8 @@ for i in range(36):
     square(90)  
     t.left(10)  
 
-turtle.done() 
+turtle.done()  
+```
 
 - urtle berputar 10 derajat setelah setiap kotak. 36 putaran masing-masing 10 derajat itu sama dengan 360 derajat, satu putaran penuh. Karena Polanya punya banyak garis, jadi t.speed(0) bikin turtle menggambar dengan cepat.
 
@@ -91,6 +99,7 @@ turtle.done()
 ###  code snipet 1
 - Gambar bintang: Menggambar bintang dengan 7 sudut
 
+```python
 import turtle  
 
 t = turtle.Turtle()  
@@ -99,11 +108,12 @@ for i in range(7):
     t.right(3 * 360 / 7)  
 
 turtle.done()  
-
+```
 
 ###  code snipet 2
 - Gambar spiral: Menggambar spiral segitiga
 
+```python
 import turtle  
 
 t = turtle.Turtle()  
@@ -112,10 +122,12 @@ for i in range(50):
     t.left(120)  
 
 turtle.done()  
+```
 
 ###  code snipet 3
 - Sebuah spiral berwarna: Menggambar sebuah spiral segitiga berwarna
 
+```python
 import turtle  
 
 t = turtle.Turtle()  
@@ -130,10 +142,12 @@ for i in range(100):
     t.left(121)  
 
 turtle.done()  
+```
 
 ###  code snipet 4
 - Sebuah pola: Menggambar pola segitiga
 
+```python
 import turtle  
 
 t = turtle.Turtle()  
@@ -148,11 +162,13 @@ for i in range(36):
     triangle(90)  
     t.left(10)  
 
-turtle.done() 
+turtle.done()  
+```
 
 ###  code snipet 5
 - Sebuah pola: Menggambar pola lingkaran
 
+```python
 import turtle  
 
 t = turtle.Turtle()  
@@ -163,6 +179,7 @@ for i in range(36):
     t.left(10)  
 
 turtle.done() 
+```
 
 ## Security and Privacy
 
@@ -185,7 +202,7 @@ Proyek dibuat dengan modul turtle menggunakan perulangan for, pengaturan sudut, 
 | **Sistem Operasi** | **Dukungan** | **Catatan** | 
 |---|---|---|
 | Windows | Mendukung | Tkinter disertakan pada installer python.org |
-| MacOS | Mendukung | Tkinter disertakan pada installer pythom.org | 
+| MacOS | Mendukung | Tkinter disertakan pada installer python.org | 
 | Linux | Mendukung | Beberapa distribusi lain mengemas tkinter secara terpisah |   
 
 ## Reference
