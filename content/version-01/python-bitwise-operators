@@ -1,0 +1,70 @@
+## Python Bitwise Operators (Operator Bitwise Python)
+|                |                                      |
+|----------------|--------------------------------------|
+| date           | 2026-12-29 08:43:00 +0700            |
+| title          | Python Operators                     |
+| group          |                                      |
+| sorts          | 1                                    |
+| terms          | Python, Operators                    |
+| owner          | Eka Resha Agustine                   |
+| description    | Python Operators                     |
+
+### General
+Bitwise Operators (Operator Bitwise)
+Operator bitwise digunakan untuk membandingkan angka (biner)
+| Operator | Nama                  | Deskripsi                                                                                  | Contoh  |
+| :------- | :-------------------- | :----------------------------------------------------------------------------------------- | :------ |
+| &        | AND                   | Mengatur setiap bit menjadi 1 jika kedua bit bernilai 1                                    | x & y   |
+| \|       | OR                    | Mengatur setiap bit menjadi 1 jika salah satu dari kedua bit bernilai 1                   | x \| y  |
+| ^        | XOR                   | Mengatur setiap bit menjadi 1 jika hanya salah satu dari kedua bit bernilai 1              | x ^ y   |
+| ~        | NOT                   | Membalikkan semua bit                                                                      | ~x      |
+| <<       | Geser ke kiri         | Menggeser bit ke kiri dengan menambahkan angka 0 dari kanan dan menghilangkan bit paling kiri | x << 2 |
+| >>       | Geser ke kanan        | Menggeser bit ke kanan dengan menyalin bit paling kiri dari kiri dan menghilangkan bit paling kanan | x >> 2 |\
+
+
+### Attribute
+null
+
+### Example
+**Contoh / Solusi**
+Operator & membandingkan setiap bit dan menetapkannya menjadi 1 jika keduanya bernilai 1, jika tidak, nilainya ditetapkan menjadi 0
+
+**Code Snippet 1**
+print(6 & 3)
+hasil : 2
+
+**Code Snippet 2**
+print(5 & 2)
+hasil : 0
+
+**Code Snippet 3**
+print(7 & 3)
+hasil : 3
+Operator | membandingkan setiap bit dan menetapkannya menjadi 1 jika salah satu atau kedua bit bernilai 1, jika tidak, nilainya ditetapkan menjadi 0
+
+**Code Snippet 4**
+print(8 | 4)
+hasil : 12
+
+**Code Snippet 5**
+print(5 | 2)
+hasil : 7
+
+**Code Snippet 6**
+print(6 ^ 3)
+hasil : 5
+
+### Security and Privacy
+null
+
+### Technical Summary
+null
+
+### Specifications
+null
+
+### Compatibility
+null
+
+### Reference
+null
