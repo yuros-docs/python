@@ -1,12 +1,12 @@
-| | |
-|---|---|
-| Date | 2026-12-28 |
-| Title | Python DSA - Linear Search |
-| Group | Python |
-| Sorts | 12 |
-| Terms | Documentating |
-| Owner | Muhammad Fathir Fauzan |
-| Description | Documentation about Python DSA - Linear Search on W3Schools page. |
+---
+date: 2026-12-28T22:20:00+07:00
+title: "python dsa - linear search"
+group: "python"
+sorts: 245
+terms: "programing"
+owner: muhammad fathir fauzan
+description: "documentation about python dsa - linear search on w3schools website."
+---
 
 ## General
 Linear Search atau pencarian linear (pencarian berurutan) adalah algoritma pencarian paling sederhana. Algoritma ini memeriksa setiap elemen satu per satu.
