@@ -1,7 +1,7 @@
 ---
 date: 2026-12-28T22:20:00+07:00
 title: "python dsa - linear search"
-group: "python"
+group: "python dsa"
 sorts: 245
 terms: "programing"
 owner: muhammad fathir fauzan
