@@ -1,9 +1,9 @@
 | | |  
 | :---: | :--- |  
-| **date** | 2026-12-29 |  
+| **date** | 2026-12-29 20:40:00 +0700 |  
 | **title** | sort list |  
 | **group** | python list |  
-| **sorts** | 7 |  
+| **sorts** | 53 |  
 | **terms** | programming |  
 | **owner** | Hilya Sulalatil Husna | 
 | **description** | mengurutkan daftar |  
