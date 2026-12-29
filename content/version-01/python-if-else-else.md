@@ -1,11 +1,11 @@
 ---
-date: 2026-12-27 22:20:00 +0700
-title: "Python Else Statement"
-group: ""
+date: 2026-12-27T22:20:00+07:00
+title: "python else statement"
+group: "python"
 sorts: 67
 terms: "programing"
-owner: Harsya Firmansyah
-description: "Details on the Python “else” Statement"
+owner: harsya firmansyah
+description: "details on the python “else” statement"
 ---
 
 ## General
