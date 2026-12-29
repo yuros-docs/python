@@ -1,11 +1,11 @@
 ---
-date: 2026-12-27 22:28:00 +0700
-title: "Python Shorthand If"
-group: ""
+date: 2026-12-27T22:28:00+07:00
+title: "python shorthand if"
+group: "python"
 sorts: 68
 terms: "programing"
-owner: Harsya Firmansyah
-description: "Details on Python Shorthand If"
+owner: harsya firmansyah
+description: "details on python shorthand if"
 ---
 
 ## General
