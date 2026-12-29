@@ -1,11 +1,11 @@
 ---
-date: 2026-12-27 22:35:00 +0700
-title: "Python While Loops"
-group: ""
+date: 2026-12-27T22:35:00+07:00
+title: "python while loops"
+group: "python"
 sorts: 75
 terms: "programing"
-owner: Harsya Firmansyah
-description: "Details on Python While Loops"
+owner: harsya firmansyah
+description: "details on python while loops"
 ---
 
 ## General
