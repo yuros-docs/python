@@ -2,7 +2,7 @@
 date: 2026-12-27T14:00:00+07:00
 title: "Python Encapsulation – Code Challenge"
 group: "Python"
-sorts: 5
+sorts: 156
 terms: "Programing"
 owner: Nurul Adzani
 description: "Tantangan kode encapsulation di Python: class ScoreBoard dengan atribut private dan method getter."
