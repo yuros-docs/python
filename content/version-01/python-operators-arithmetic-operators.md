@@ -1,15 +1,14 @@
-## Python Arithmetic Operators (Operator Aritmatika Python)
-|                |                                      |
-|----------------|--------------------------------------|
-| date           | 2026-12-29 08:43:00 +0700            |
-| title          | Python Operators                     |
-| group          |                                      |
-| sorts          | 1                                    |
-| terms          | Python, Operators                    |
-| owner          | Eka Resha Agustine                   |
-| description    | Python Operators                     |
+---
+date : 2026-12-29T23:00:21+07:00
+title: python-operators
+group: arithmetic-operators
+sorts: 1
+terms: Documentation
+owner: Eka Resha Agustine
+description:  Dokumentasi Python Arithmetic Operators yang membahas penggunaan operator aritmatika untuk melakukan operasi matematika, seperti penjumlahan, pengurangan, perkalian, pembagian, modulo, perpangkatan, dan pembagian bulat melalui contoh kode.
+---
 
-### General
+## General 
 Arithmetic Operators (Operator Aritmatika)
 Operator aritmatika digunakan dengan nilai numerik untuk melakukan operasi matematika umum
 | Operator | Nama                  | Contoh  |
@@ -27,74 +26,34 @@ Python memiliki dua operator pembagian:
 / - Pembagian (mengembalikan nilai float)
 // - Pembagian lantai (mengembalikan bilangan bulat)
 
-### Attribute
-null
+## Attribute
+Arithmetic Operators (`+`, `-`, `*`, `/`)
+Modulo Operator (`%`)
+Exponentiation Operator (`**`)
+Floor Division Operator (`//`)
+Numeric Values
+Mathematical Operations
 
-### Example
-**Contoh / Solusi**
-operator +
-   **Code Snippet 1**
-   x = 5
+## Example
+Contoh penggunaan Arithmetic Operators dalam Python meliputi operasi penjumlahan, pengurangan, perkalian, pembagian, modulo, perpangkatan, dan pembagian bulat menggunakan nilai numerik dan variabel.
+
+### Code Snipet 1
+
+`` x = 5
    y = 3
-
    print(x + y)
-   hasil : 8
-operator -
+   hasil : 8``
 
-**Code Snippet 2**
-x = 5
-   y = 3
 
-   print(x - y)
-   hasil : 2
-operator *
-
-**Code Snippet 3**
-x = 5
-   y = 3
-
-   print(x * y)
-   hasil : 15
-operator /
-
-**Code Snippet 4**
-x = 12
-   y = 3
-
-   print(x / y)
-   hasil : 4
-operator %
-
-**Code Snippet 5**
-x = 5
+### Code Snipet 2
+``x = 5
    y = 2
-
    print(x % y)
-   hasil : 1
-operator **
+   hasil : 1``
 
-**Code Snippet 6**
-x = 2
-   y = 5
-
-   print(x ** y) #same as 2*2*2*2*2
-   hasil : 32
-operator //
-
-**Code Snippet 7**
-x = 15
-   y = 2
-
-   print(x // y)
-   hasil : 7
-   #the floor division // rounds the result down to the nearest whole number
-
-Penggunaan berbagai operator aritmatika
-
-**Code Snippet 8**
-x = 15
+### Code Snipet 3
+``x = 15
    y = 4
-
    print(x + y)
    print(x - y)
    print(x * y)
@@ -109,56 +68,44 @@ x = 15
    3.75
    3
    50625
-   3
+   3``
 
-
-**Contoh / Solusi**
-Pembagian /
-
-**Code Snippet 1**
-x = 12
+### Code Snipet 4
+``x = 12
    y = 5
    print(x / y)
-   hasil : 2.4
+   hasil : 2.4``
 
-**Code Snippet 2**
-x = 20
-   y = 4
-   print(x / y)
-   hasil : 5.0
-
-**Code Snippet 3**
-x = 15
-   y = 3
-   print(x / y)
-   hasil : 5.0
-Pembagian //
-
-**Code Snippet 4**
-x = 12
+### Code Snipet 5
+``x = 12
    y = 5
-
    print(x // y)
-   hasil : 2
+   hasil : 2``
 
-**Code Snippet 5**
-x = 20
-   y = 3
+## Security and Privacy
+Contoh kode tidak menggunakan data pribadi atau informasi sensitif.
 
-   print(x // y)
-   hasil : 6
+## Technical Summary
+Arithmetic Operators digunakan untuk melakukan operasi matematika pada nilai numerik, seperti penjumlahan, pengurangan, perkalian, pembagian, modulo, perpangkatan, dan pembagian bulat.
 
-### Security and Privacy
-null
+## Spesifications
+Menggunakan operator aritmatika (`+`, `-`, `*`, `/`, `%`, `**`, dan `//`), nilai numerik, variabel, serta fungsi `print()` untuk menampilkan hasil operasi matematika.
 
-### Technical Summary
-null
+## Compability
+| Komponen | Keterangan |
+|---|---|
+| Bahasa Pemrograman | Python |
+| Versi | Python 3.x |
+| Jenis Operator | Arithmetic Operators |
+| Penjumlahan | `+` |
+| Pengurangan | `-` |
+| Perkalian | `*` |
+| Pembagian | `/` |
+| Modulo | `%` |
+| Perpangkatan | `**` |
+| Pembagian Bulat | `//` |
+| Fungsi | `print()` |
+| Editor | IDLE, VS Code, PyCharm, dan editor Python lainnya |
 
-### Specifications
-null
-
-### Compatibility
-null
-
-### Reference
-null
+## Reference
+W3Schools. (n.d.). *Python arithmetic operators*. https://www.w3schools.com/python/python_operators_arithmetic.asp
