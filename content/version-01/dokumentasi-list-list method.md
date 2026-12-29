@@ -1,9 +1,9 @@
 | | |  
 | :---: | :--- |  
-| **date** | 2026-12-28 |  
-| **title** | liat methods |  
+| **date** | 2026-12-29 20:35:00 +0700 |  
+| **title** | list methods |  
 | **group** | python list |  
-| **sorts** | 10 |  
+| **sorts** | 56 |  
 | **terms** | programming |  
 | **owner** | Hilya Sulalatil Husna | 
 | **description** | ringkasan seluruh metode bawaan list |  
