@@ -1,93 +1,66 @@
-## Python Booleans Code Challenge
-|                |                                      |
-|----------------|--------------------------------------|
-| date           | 2026-12-29 08:43:00 +0700            |
-| title          | Python Booleans code challenge       |
-| group          |                                      |
-| sorts          | 1                                    |
-| terms          | Python, Booleans                     |
-| owner          | Eka Resha Agustine                   |
-| description    | Python Booleans code challenge       |
+---
+date : 2026-12-29 22:00:21 +0700
+title: python-booleans-code-challenge
+group: Python-booleans
+sorts: 1
+terms: Programming
+owner: Eka Resha Agustine
+description: Challenge untuk pemahaman dalam python booleans
+---
 
-### General
-Permasalahan
-Buatlah program Python untuk memahami tipe data Boolean dengan ketentuan berikut:
-1. Cetak hasil perbandingan 10 > 9.
-2. Cetak hasil perbandingan 10 == 9.
-3. Cetak hasil dari bool("Hello").
-4. Cetak hasil dari bool(0).
+# General 
+Challenge ini bertujuan untuk menguji pemahaman tentang Boolean dalam Python melalui empat instruksi pemrograman sederhana.
 
-### Attribute
-null
+# Attributes
+Boolean Values (True dan False).
+Comparison Operators (> dan ==).
+Boolean Function (bool()).
 
-### Example
-
-code snipet 1
-print(5 > 3)
-print(7 == 7)
-print(bool("Python"))
+Example
+# Example
+print(10 > 9)
+print(10 == 9)
+print(bool("Hello"))
 print(bool(0))
-# Output:
-# True
-# True
-# True
-# False
 
-code snipet 2
-print(8 < 10)
-print(5 != 5)
-print(bool("Hello World"))
-print(bool(""))
-# Output:
-# True
-# False
-# True
-# False
+Output:
 
-code snipet 3
-print(15 >= 10)
-print(20 == 15)
-print(bool(100))
-print(bool(None))
-# Output:
-# True
-# False
-# True
-# False
+True
+False
+True
+False
 
-code snipet 4
-print(12 <= 15)
-print(9 != 4)
-print(bool("Apple"))
-print(bool([]))
-# Output:
-# True
-# True
-# True
-# False
+**Code Snipet 1**
+print(10 > 9)
+Output: True
 
-code snipet 5
-print(25 > 30)
-print(10 == 10)
-print(bool(1))
-print(bool(""))
-# Output:
-# False
-# True
-# True
-# False
+**Code Snipet 2**
+print(10 == 9)
+Output: False
 
-### Security and Privacy
-null
+**Code Snipet 3**
+print(bool("Hello"))
+Output: True
 
-### Technical Summary
-null
+**Code Snipet 4**
+print(bool(0))
+Output: False
 
-### Specifications
-null
+**Code Snipet 5**
+print(bool("Python"))
+Output: True
 
-### Compatibility
-null
+## Security and Privacy
+Contoh kode tidak menggunakan data pribadi atau informasi sensitif.
 
-### Reference
-null
+## Technical Summary
+Mempelajari penggunaan Boolean untuk menentukan hasil suatu perbandingan dan kondisi.
+
+## Specifications
+Menggunakan nilai True, False, operator perbandingan, dan fungsi bool().
+
+## Compatibility
+Kompatibel dengan Python 3.x dan dapat dijalankan melalui editor Python.
+
+## Reference
+https://www.w3schools.com/python/python_challenges_booleans.asp
