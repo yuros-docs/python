@@ -1,12 +1,12 @@
-| | |
-|---|---|
-| Date | 2026-12-28 |
-| Title | Python DSA - Counting Sort |
-| Group | Python |
-| Sorts | 18 |
-| Terms | Documentating |
-| Owner | Muhammad Fathir Fauzan |
-| Description | Documentation about Python DSA - Counting Sort on W3Schools page. |
+---
+date: 2026-12-28T22:20:00+07:00
+title: "python dsa - counting sort"
+group: "python dsa"
+sorts: 251
+terms: "programing"
+owner: muhammad fathir fauzan
+description: "documentation about python dsa - counting sort on w3schools website."
+---
 
 ## General
 Counting Sort adalah algoritma pengurutan yang mengurutkan daftar dengan menghitung berapa kali setiap nilai muncul. 
