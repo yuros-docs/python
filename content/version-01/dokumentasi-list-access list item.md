@@ -1,9 +1,9 @@
 | | |  
 | :---: | :--- |  
-| **date** | 2026-12-28 |  
+| **date** | 2026-12-29 20:48:00 +0700 |  
 | **title** | Access list items|  
 | **group** | python list |  
-| **sorts** | 1 |  
+| **sorts** | 47 |  
 | **terms** | programming |  
 | **owner** | Hilya Sulalatil Husna | 
 | **description** | mengakses daftar item yang diindeks |  
