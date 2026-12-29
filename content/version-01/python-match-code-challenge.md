@@ -1,11 +1,11 @@
 ---
-date: 2026-12-27 22:35:00 +0700
-title: "Python Match Code Challenge"
-group: ""
+date: 2026-12-27T22:35:00+07:00
+title: "python match code challenge"
+group: "python"
 sorts: 74
 terms: "programing"
-owner: Harsya Firmansyah
-description: "Questions that are basic challenges"
+owner: harsya firmansyah
+description: "questions that are basic challenges"
 ---
 
 ## General
