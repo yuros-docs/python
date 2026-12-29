@@ -1,11 +1,11 @@
 ---
-date: 2026-12-27 22:31:00 +0700
-title: "Python Pass Statement"
-group: ""
+date: 2026-12-27T22:31:00+07:00
+title: "python pass statement"
+group: "python"
 sorts: 71
 terms: "programing"
-owner: Harsya Firmansyah
-description: "Details on the Python `pass` statement"
+owner: harsya firmansyah
+description: "details on the python `pass` statement"
 ---
 
 ## General
