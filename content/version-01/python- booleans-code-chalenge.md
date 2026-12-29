@@ -11,7 +11,7 @@ description: Challenge untuk pemahaman dalam python booleans
 # General 
 Challenge ini bertujuan untuk menguji pemahaman tentang Boolean dalam Python melalui empat instruksi pemrograman sederhana.
 
-# Attributes
+# Attribute
 Boolean Values (True dan False).
 Comparison Operators (> dan ==).
 Boolean Function (bool()).
@@ -56,10 +56,10 @@ Contoh kode tidak menggunakan data pribadi atau informasi sensitif.
 ## Technical Summary
 Mempelajari penggunaan Boolean untuk menentukan hasil suatu perbandingan dan kondisi.
 
-## Specifications
+## Spesifications
 Menggunakan nilai True, False, operator perbandingan, dan fungsi bool().
 
-## Compatibility
+## Compability
 Kompatibel dengan Python 3.x dan dapat dijalankan melalui editor Python.
 
 ## Reference
