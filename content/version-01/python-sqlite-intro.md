@@ -1,12 +1,12 @@
-| | |
-|---|---|
-| Date | 2026-12-28 |
-| Title | Python SQLite - Intro |
-| Group | Python |
-| Sorts | 1 |
-| Terms | Documentating |
-| Owner | Muhammad Fathir Fauzan |
-| Description | Documentation about Python SQLite - Intro on W3Schools website page. |
+---
+date: 2026-12-28T22:20:00+07:00
+title: "python sqlite - intro"
+group: "python sqlite"
+sorts: 254
+terms: "programing"
+owner: muhammad fathir fauzan
+description: "documentation about python sqlite - intro on w3schools website."
+---
 
 ## General
 SQLite adalah sistem manajemen basis data yang digunakan untuk menyimpan dan mengelola data. SQLite menyimpan seluruh database dalam satu file dan dapat digunakan langsung melalui Python menggunakan modul sqlite3. 
