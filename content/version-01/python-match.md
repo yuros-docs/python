@@ -1,11 +1,11 @@
 ---
-date: 2026-12-27 22:33:00 +0700
-title: "Python Match"
-group: ""
+date: 2026-12-27T22:33:00+07:00
+title: "python match"
+group: "python"
 sorts: 73
 terms: "programing"
-owner: Harsya Firmansyah
-description: "Details on the Python “match” function"
+owner: harsya firmansyah
+description: "details on the python “match” function"
 ---
 
 ## General
