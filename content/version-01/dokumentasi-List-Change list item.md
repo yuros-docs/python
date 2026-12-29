@@ -1,9 +1,9 @@
 | | |  
 | :---: | :--- |  
-| **date** | 2026-12-29 |  
+| **date** | 2026-12-29 20:46:00 +0700 |  
 | **title** | Change list items |  
 | **group** | python list |  
-| **sorts** | 2 |  
+| **sorts** | 48 |  
 | **terms** | programming|  
 | **owner** | Hilya Sulalatil Husna | 
 | **description** | mengubah referensi elemen secara langsung tanpa membuat objek list baru (kecuali slice bisa mengubah panjang). |  
