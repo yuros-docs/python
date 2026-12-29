@@ -1,5 +1,5 @@
 ---
-date: 2026-12-27 16:00:00 +0700
+date: 2026-12-28T21:00:00+07:00
 title: Python Dates - Code Challenge
 group: Python
 sorts: 5
@@ -11,6 +11,42 @@ description: Latihan mengolah tanggal di Python.
 ## General
 
 Latihan untuk menguji pemahaman dalam membuat objek tanggal, mengambil bagiannya, dan mengatur tampilannya dengan `strftime()`. Penjelasan lebih lengkap merujuk pada materi Dates.
+
+## Attribute
+
+- `datetime.datetime.now()` mengambil tanggal dan waktu sekarang. Isinya tahun, bulan, hari, jam, menit, detik, dan mikrodetik.
+- `datetime.datetime(tahun, bulan, hari)` membuat tanggal tertentu yang dihitung dari tiga nilai tersebut.
+- Jam, menit, detik, mikrodetik, dan zona waktu boleh tidak diisi. Nilai bawaannya `0`, sedangkan zona waktu `None`.
+- `.year` mengambil tahun.
+- `strftime()` mengubah tanggal menjadi teks sesuai kode format.
+
+| Kode | Arti |
+|---|---|
+| `%a` / `%A` | Nama hari singkat / lengkap |
+| `%w` | Hari dalam angka 0–6 (0 = Minggu) |
+| `%d` | Tanggal 01–31 |
+| `%b` / `%B` | Nama bulan singkat / lengkap |
+| `%m` | Bulan dalam angka 01–12 |
+| `%y` / `%Y` | Tahun 2 angka / 4 angka |
+| `%H` | Jam 00–23 |
+| `%I` | Jam 01–12 |
+| `%p` | AM atau PM |
+| `%M` | Menit 00–59 |
+| `%S` | Detik 00–59 |
+| `%f` | Mikrodetik 000000–999999 |
+| `%z` | Selisih dari UTC |
+| `%Z` | Zona waktu |
+| `%j` | Hari ke berapa dalam setahun 001–366 |
+| `%U` | Minggu ke berapa (minggu dimulai hari Minggu) 00–53 |
+| `%W` | Minggu ke berapa (minggu dimulai hari Senin) 00–53 |
+| `%c` | Tanggal dan waktu format lokal |
+| `%x` / `%X` | Tanggal / waktu format lokal |
+| `%C` | Dua angka awal tahun (abad) |
+| `%%` | Karakter `%` |
+| `%G` | Tahun versi ISO 8601 |
+| `%u` | Hari versi ISO 1–7 (1 = Senin) |
+| `%V` | Minggu ke berapa versi ISO 01–53 |
+
 
 ## Example
 
