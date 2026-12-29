@@ -1,6 +1,6 @@
 ---
 date: 2026-12-24T09:00:00+07:00
-title: "Python Variables"
+title: "Python Output"
 group: ""
 sorts: 1
 terms: "programing"
