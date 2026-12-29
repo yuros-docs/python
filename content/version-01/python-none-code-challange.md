@@ -1,9 +1,9 @@
 ---
-date: 2026-12-27 03.00 WIB
+date: 2026-12-26T05:10:00+07:00
 title: "python challenges none"
-group: "1"
+group: "python"
 sorts: 135
-terms: "documentating"
+terms: "programing"
 owner: fauzan fajri
 description: "this is documentation from the w3schools website about none code challenge in the python programming language"
 ---
