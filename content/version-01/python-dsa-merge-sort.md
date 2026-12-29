@@ -1,12 +1,12 @@
-| | |
-|---|---|
-| Date | 2026-12-28 |
-| Title | Python DSA - Merge Sort |
-| Group | Python |
-| Sorts | 20 |
-| Terms | Documentating |
-| Owner | Muhammad Fathir Fauzan |
-| Description | Documentation about Python DSA - Merge Sort on W3Schools website page. |
+---
+date: 2026-12-28T22:20:00+07:00
+title: "python dsa - merge sort"
+group: "python dsa"
+sorts: 253
+terms: "programing"
+owner: muhammad fathir fauzan
+description: "documentation about python dsa - merge sort on w3schools website."
+---
 
 ## General
 Merge Sort adalah algoritma pengurutan yang menggunakan metode divide and conquer. Algoritma ini membagi daftar menjadi bagian-bagian yang lebih kecil, kemudian menggabungkannya kembali dalam urutan yang benar. 
