@@ -1,15 +1,14 @@
-## Python Assignment Operators (Operator Penugasan Python)
-|                |                                      |
-|----------------|--------------------------------------|
-| date           | 2026-12-29 08:43:00 +0700            |
-| title          | Python Operators                     |
-| group          |                                      |
-| sorts          | 1                                    |
-| terms          | Python, Operators                    |
-| owner          | Eka Resha Agustine                   |
-| description    | Python Operators                     |
+---
+date : 2026-12-29T23:00:21+07:00
+title: python-operators
+group: assigment-operators
+sorts: 1
+terms: Documentation
+owner: Eka Resha Agustine
+description: Dokumentasi Python Assignment Operators yang membahas penggunaan operator penugasan untuk menetapkan dan memperbarui nilai variabel, termasuk penggunaan Walrus Operator (:=) melalui contoh kode.
+---
 
-### General
+## General 
 Assignment Operators (Operator Penugasan)
 Operator penugasan digunakan untuk menetapkan nilai ke variabel:
 | Operator | Contoh         | Sama dengan       |
@@ -29,72 +28,79 @@ Operator penugasan digunakan untuk menetapkan nilai ke variabel:
 | <<=      | x <<= 3        | x = x << 3        |
 | :=       | print(x := 3)  | x = 3, print(x)   |
 
-2. The Walrus Operator (Operator Walrus)
+The Walrus Operator (Operator Walrus)
 Python 3.8 memperkenalkan operator := , yang dikenal sebagai "operator walrus". Operator ini menetapkan nilai ke variabel sebagai bagian dari ekspresi yang lebih besar
 
-### Attribute
-null
 
-### Example
-**Contoh / Solusi**
-Variabel count diberi nilai dalam pernyataan if, dan diberi nilai 5
+## Attribute
+Assignment Operators (`=`, `+=`, `-=`, `*=`, `/=`)
+Arithmetic Assignment Operators (`%=`, `//=`, `**=`)
+Bitwise Assignment Operators (`&=`, `|=`, `^=`, `>>=`, `<<=`)
+Walrus Operator (`:=`)
+Variable Assignment
+Conditional Expression (`if`)
+Built-in Functions (`len()` dan `print()`)
 
-**Code Snippet 1**
-angka = [1, 2, 3, 4, 5]
+## Example
+Contoh penggunaan Assignment Operators dalam Python meliputi penetapan nilai variabel, pembaruan nilai menggunakan operator penugasan, serta penggunaan Walrus Operator (`:=`) untuk menetapkan nilai variabel di dalam ekspresi.
 
+### Code Snipet 1
+
+``angka = [1, 2, 3, 4, 5]
 if (jumlah := len(angka)) > 3:
     print(f"Daftar memiliki {jumlah} elemen")
-
 hasil :
-Daftar memiliki 5 elemen
+Daftar memiliki 5 elemen``
 
-**Code Snippet 2**
-buah = ["apel", "mangga", "jeruk", "anggur"]
 
+### Code Snipet 2
+``buah = ["apel", "mangga", "jeruk", "anggur"]
 if (jumlah := len(buah)) > 3:
     print(f"Daftar memiliki {jumlah} buah")
-
 hasil :
-Daftar memiliki 4 buah
+Daftar memiliki 4 buah``
 
-**Code Snippet 3**
-hewan = ["kucing", "ayam", "bebek", "sapi", "kuda"]
-
+### Code Snipet 3
+``hewan = ["kucing", "ayam", "bebek", "sapi", "kuda"]
 if (jumlah := len(hewan)) > 3:
     print(f"Daftar memiliki {jumlah} hewan")
-
 hasil :
-Daftar memiliki 5 hewan
+Daftar memiliki 5 hewan``
 
-**Code Snippet 4**
-warna = ["merah", "biru", "kuning", "hijau"]
-
+### Code Snipet 4
+``warna = ["merah", "biru", "kuning", "hijau"]
 if (jumlah := len(warna)) > 3:
     print(f"Daftar memiliki {jumlah} warna")
-
 hasil :
-Daftar memiliki 4 warna
-**Code Snippet 5**
+Daftar memiliki 4 warna``
 
-buku = ["novel", "komik", "dongeng", "cerpen", "puisi"]
-
+### Code Snipet 5
+``buku = ["novel", "komik", "dongeng", "cerpen", "puisi"]
 if (jumlah := len(buku)) > 3:
     print(f"Daftar memiliki {jumlah} buku")
-
 hasil :
-Daftar memiliki 5 buku
+Daftar memiliki 5 buku``
 
-### Security and Privacy
-null
+## Security and Privacy
+Contoh kode tidak menggunakan data pribadi atau informasi sensitif.
 
-### Technical Summary
-null
+## Technical Summary
+Assignment Operators digunakan untuk menetapkan atau memperbarui nilai variabel. Walrus Operator (`:=`) memungkinkan penetapan nilai variabel sekaligus penggunaannya dalam sebuah ekspresi.
 
-### Specifications
-null
+## Spesifications
+Menggunakan operator penugasan, operator aritmatika, operator bitwise, Walrus Operator (`:=`), variabel, fungsi `len()`, dan `print()`.
 
-### Compatibility
-null
+## Compability
+| Komponen | Keterangan |
+|---|---|
+| Bahasa Pemrograman | Python |
+| Versi | Python 3.8 atau lebih baru |
+| Operator Penugasan | `=`, `+=`, `-=`, `*=`, `/=`, `%=`, `//=`, `**=`, `&=`, `\|=`, `^=`, `>>=`, `<<=` |
+| Operator Walrus | `:=` |
+| Fungsi | `len()` dan `print()` |
+| Kondisi | `if` |
+| Editor | IDLE, VS Code, PyCharm, dan editor Python lainnya |
 
-### Reference
-null
+## Reference
+W3Schools. (n.d.). *Python assignment operators*. https://www.w3schools.com/python/python_operators_assign.asp
+
