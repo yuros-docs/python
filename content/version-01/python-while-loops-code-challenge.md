@@ -1,5 +1,5 @@
 ---
-date: 2026-12-28
+date: 2026-12-28 22:37:00 +0700
 title: "Python While Loops Code Challenge"
 group: ""
 sorts: 76
