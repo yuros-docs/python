@@ -1,11 +1,11 @@
 ---
-date: 2026-12-29
+date: 2026-12-29T09:00:00+07:00
 title: "set methods"
 group: "Python sets"
-sorts: 1
+sorts: 77
 terms: "Python"
 owner: Nadaa Rifdah Humaida 
-description: "python sets -- set methods translation"
+description: "mentranslasi python sets -- set methods"
 ---
 
 ## General
