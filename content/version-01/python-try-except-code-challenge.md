@@ -1,5 +1,5 @@
 ---
-date: 2026-12-28 16:00:00 +0700
+date: 2026-12-28T21:00:00+07:00
 title: Python Try Except - Code Challenge
 group: Python
 sorts: 14
@@ -11,6 +11,17 @@ description: Latihan menghadapi error yang sering muncul, dari salah tipe data s
 ## General
 
 Latihan ini menguji cara menangani berbagai jenis error dengan memakai `raise`. Penjelasan lebih lengkap merujuk pada materi Try Except.
+
+## Attribute
+
+| Nama | Fungsi |
+|---|---|
+| `try` | Kode yang diuji |
+| `except` | Dijalankan jika ada error |
+| `else` | Dijalankan jika tidak ada error |
+| `finally` | Selalu dijalankan |
+| `raise` | Memunculkan error sendiri |
+
 
 ## Example
 
