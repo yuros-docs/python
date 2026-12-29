@@ -1,5 +1,5 @@
 ---
-date: 2026-12-26
+date: 2026-12-26 22:25:00 +0700
 title: "Python Elif Statement"
 group: ""
 sorts: 66
