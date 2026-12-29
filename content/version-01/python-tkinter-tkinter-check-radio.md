@@ -2,8 +2,8 @@
 date: 2026-12-29 00:54:00 +0700
 title: tkinter check and radio
 group: python
-sorts: 7
-terms: programing
+sorts: 75
+terms: programming
 owner: Nadiya Noviana Lestari
 description: Menerima masukan pilihan dari pengguna
 ---
@@ -16,17 +16,18 @@ Tombol centang adalah kotak centang yang dapat diaktifkan dan dinonaktifkan oleh
 Gunakan get() untuk membaca nilai variabel.
 3. Radiobutton  
 Tombol radio memungkinkan pengguna memilih salah satu dari beberapa opsi. Ketika salah satu dipilih, yang lain dimatikan.
-- Semua tombol radio berbagi satu variabel, . Setiap tombol memiliki tombol sendiri , dan variabel mendapatkan nilai dari tombol yang dipilih. size value
-- tk.StringVar(value="Medium") memegang sebuah string, dan dimulai sebagai , sehingga tombol itu dipilih dari awal."Medium"
-- For loop membuat satu tombol radio untuk setiap nama dalam daftar. Menyelaraskan tombol-tombol di sisi kiri (W adalah singkatan dari barat).anchor="w"
+- Semua tombol radio berbagi satu variabel yaitu size. Setiap tombol memiliki value tombol sendiri , dan variabel mendapatkan nilai dari tombol yang dipilih.
+- tk.StringVar(value="Medium") memegang sebuah string, dan dimulai sebagai "Medium", sehingga tombol itu dipilih dari awal.
+- For loop membuat satu tombol radio untuk setiap nama dalam daftar. anchor="w" Menyelaraskan tombol-tombol di sisi kiri (W adalah singkatan dari barat).
 4. Baca opsi yang dipilih  
 Gunakan get() untuk mengetahui opsi mana yang dipilih. 
 
 ## Attribute
-Contoh code dalam materi turtle colors di W3Schools
+Contoh code dalam materi tkinter check and radio di W3Schools
 
 1. Tombol centang: Buat kotak centang
 
+```python  
 import tkinter as tk  
 
 window = tk.Tk()  
@@ -40,12 +41,14 @@ check = tk.Checkbutton(window,
 check.pack()    
 
 window.mainloop()  
+```
 
 - tk.BooleanVar() membuat variabel Tkinter yang berlaku untuk True False
 - variable=agree menghubungkannya ke kotak centang, begitu juga saat kotak dicentang, dan saat tidak. agree True False
 
 2. Baca kotak centang: Terima kasih kepada pengguna yang setuju
 
+```python
 import tkinter as tk  
 
 window = tk.Tk()  
@@ -71,10 +74,12 @@ button.pack()
 label = tk.Label(window)  
 label.pack()  
 
-window.mainloop()  
+window.mainloop() 
+```
 
 3. Radiobutton: Pilih ukuran
 
+```python
 import tkinter as tk  
 
 window = tk.Tk()  
@@ -89,9 +94,11 @@ for name in ["Small", "Medium", "Large"]:
   rb.pack(anchor="w", padx=20)  
 
 window.mainloop()  
+```
 
 4. Baca opsi yang dipilih: Tampilkan ukuran yang dipilih
 
+```python
 import tkinter as tk  
 
 window = tk.Tk()  
@@ -116,13 +123,15 @@ label = tk.Label(window)
 label.pack()  
 
 window.mainloop()  
+```
 
 ## Example
 
 
 ###  code snipet 1
-- Baca kotak centang: Selesai kepada pengguna yang telash selesai
+- Baca kotak centang: Selesai kepada pengguna yang telah selesai
 
+```python
 import tkinter as tk  
 
 window = tk.Tk()  
@@ -149,10 +158,12 @@ label = tk.Label(window)
 label.pack()  
 
 window.mainloop()
+```
 
 ###  code snipet 2 
-- Baca kotak centang: Terima kasih kepada pengguna yang tidak tidak setuju
+- Baca kotak centang: Terima kasih kepada pengguna yang tidak setuju
 
+```python
 import tkinter as tk  
 
 window = tk.Tk()  
@@ -179,10 +190,12 @@ label = tk.Label(window)
 label.pack()  
 
 window.mainloop()
+```
 
 ###  code snipet 3 
 - Radiobutton: Pilih ukuran
 
+```python
 import tkinter as tk  
 
 window = tk.Tk()  
@@ -196,11 +209,13 @@ for name in ["Small", "Medium", "Large"]:
                       value=name)  
   rb.pack(anchor="w", padx=20)  
 
-window.mainloop()
+window.mainloop()  
+```
 
 ###  code snipet 4
 - Radiobutton: Pilih ukuran
 
+```python
 import tkinter as tk  
 
 window = tk.Tk()  
@@ -214,11 +229,13 @@ for name in ["Small", "Medium", "Large"]:
                       value=name)  
   rb.pack(anchor="w", padx=20)  
 
-window.mainloop()
+window.mainloop()  
+```
 
 ###  code snipet 5
 - Baca opsi yang dipilih: Tampilkan ukuran yang dipilih
 
+```python
 import tkinter as tk  
 
 window = tk.Tk()  
@@ -243,7 +260,7 @@ label = tk.Label(window)
 label.pack()  
 
 window.mainloop()  
-
+```
 
 ## Security and Privacy
 
@@ -259,8 +276,8 @@ Setelah mainloop() berjalan, tkinter memantau variabel kontrol. Saat pengguna me
 |---|---|   
 | Kotak centang | Checkbutton |  
 | Tombol radio | Radiobutton |  
-| Variabel Boolean | Booleanvar() |
-| Variabel string | Stringvar(value="..") |
+| Variabel Boolean | BooleanVar() |
+| Variabel string | StringVar(value="..") |
 | Baca nilai | Variable.get() | 
 
 ## Compability
@@ -268,7 +285,7 @@ Setelah mainloop() berjalan, tkinter memantau variabel kontrol. Saat pengguna me
 | **Sistem Operasi** | **Dukungan** | **Catatan** | 
 |---|---|---|
 | Windows | Mendukung | Tkinter disertakan pada installer python.org |
-| MacOS | Mendukung | Tkinter disertakan pada installer pythom.org | 
+| MacOS | Mendukung | Tkinter disertakan pada installer python.org | 
 | Linux | Mendukung | Beberapa distribusi lain mengemas tkinter secara terpisah |
 
 ## Reference
