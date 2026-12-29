@@ -1,9 +1,9 @@
 | | |  
 | :---: | :--- |  
-| **date** | 2026-12-29 |  
-| **title** | remove list |  
+| **date** | 2026-12-29 20:42:00 +0700 |  
+| **title** | remove list items |  
 | **group** | python list |  
-| **sorts** | 4 |  
+| **sorts** | 50 |  
 | **terms** | programming |  
 | **owner** | Hilya Sulalatil Husna | 
 | **description** | menghapus item, indeks yang ditentukan |  
