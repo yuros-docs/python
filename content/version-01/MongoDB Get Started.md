@@ -1,8 +1,8 @@
 ---
 date: 2026-12-27T16:00:00+07:00
-title: "Python – MongoDB"
-group: ""
-sorts: 1
+title: "Python – MongoDB Get Started"
+group: "Python"
+sorts: 4
 terms: "programing"
 owner: Aulia Rahmawaty
 description: "Dokumentasi pengenalan MongoDB pada Python, penggunaan database NoSQL, instalasi driver PyMongo, dan pengujian instalasi."
@@ -46,7 +46,7 @@ bash
 python -m pip install pymongo
 
 
-*Penjelasan kode:*
+**Penjelasan kode:**
 - python digunakan untuk menjalankan perintah melalui Python.
 - -m pip digunakan untuk menjalankan PIP sebagai modul Python.
 - install merupakan perintah untuk memasang library.
