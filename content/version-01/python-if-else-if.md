@@ -1,11 +1,11 @@
 ---
-Date: 2026-12-27 22:20:00 +0700
-Title: "Python If Statement"
-Group: ""
-Sorts: 65
-Terms: "programing"
-Owner: Harsya Firmansyah
-Description: "Details on Python If Statements"
+date: 2026-12-27 22:20:00 +0700
+title: "python if statement"
+group: "python"
+sorts: 65
+terms: "programing"
+owner: harsya firmansyah
+description: "details on python if statements"
 ---
 
 ## General
