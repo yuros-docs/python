@@ -1,11 +1,11 @@
 ---
-date: 2026-12-28 22:38:00 +0700
-title: "Python For Loops"
-group: ""
+date: 2026-12-28T22:38:00+07:00
+title: "python for loops"
+group: "python"
 sorts: 77
 terms: "programing"
-owner: Harsya Firmansyah
-description: "Details on Python For Loops"
+owner: harsya firmansyah
+description: "details on python for loops"
 ---
 
 ## General
