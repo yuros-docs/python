@@ -1,12 +1,12 @@
-| | |
-|---|---|
-| Date | 2026-12-28 |
-| Title | Python DSA - Quick Sort |
-| Group | Python |
-| Sorts | 17 |
-| Terms | Documentating |
-| Owner | Muhammad Fathir Fauzan |
-| Description | Documentation about Python DSA - Quick Sort on W3Schools website. |
+---
+date: 2026-12-28T22:20:00+07:00
+title: "python dsa - quick sort"
+group: "python dsa"
+sorts: 250
+terms: "programing"
+owner: muhammad fathir fauzan
+description: "documentation about python dsa - quick sort on w3schools website."
+---
 
 ## General
 Quick Sort adalah salah satu algoritma pengurutan yang cepat. Algoritma ini memilih satu nilai sebagai pivot, kemudian mengatur nilai lainnya sehingga nilai yang lebih kecil berada di sebelah kiri pivot dan nilai yang lebih besar berada di sebelah kanannya. 
