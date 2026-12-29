@@ -1,7 +1,7 @@
 ---
-date : 2026-12-29 22:34:21 +0700
+date : 2026-12-29T23:00:00+07:00
 title: python-booleans
-group: Python-booleans
+group: python-booleans
 sorts: 1
 terms: Documentation
 owner: Eka Resha Agustine
@@ -9,7 +9,8 @@ description: Dokumentasi Python Booleans yang membahas nilai True dan False, ope
 ---
 
 # General 
-Tipe data Boolean mewakili salah satu dari dua nilai: Trueatau False.
+python-booleans
+Tipe data Boolean mewakili salah satu dari dua nilai: True atau False.
 Boolean Values (Nilai Boolean)
 oolean dalam Python adalah tipe data yang digunakan untuk menentukan apakah suatu pernyataan atau kondisi bernilai benar (True) atau salah (False).
 Python dapat memeriksa suatu ekspresi, misalnya dengan membandingkan dua nilai. Hasil perbandingan tersebut akan menghasilkan True jika benar dan False jika salah.
@@ -25,6 +26,7 @@ Python juga memiliki banyak fungsi bawaan yang mengembalikan nilai boolean, sepe
 Periksa apakah suatu objek merupakan bilangan bulat atau bukan
 
 # Attribute
+python-booleans
 Boolean Values (True dan False)
 Comparison Operators (>, <, ==)
 Boolean Function (bool())
@@ -33,6 +35,7 @@ Falsy Values
 Conditional Statements (if dan else)
 
 # Example
+python-booleans
 Contoh penggunaan Boolean dalam Python meliputi perbandingan dua nilai, penggunaan kondisi if dan else, serta fungsi bool() untuk mengetahui apakah suatu nilai menghasilkan True atau False.
 
 **Code Snipet 1**
@@ -158,7 +161,17 @@ Boolean digunakan untuk menghasilkan nilai benar (True) atau salah (False).
 Menggunakan tipe data Boolean, operator perbandingan, fungsi bool(), dan kondisi if dan else
 
 ## Compability
-Kompatibel dengan Python 3.x dan dapat dijalankan melalui editor Python.
+## Compatibility
+
+| Komponen | Keterangan |
+|---|---|
+| Bahasa Pemrograman | Python |
+| Versi | Python 3.x |
+| Tipe Data | Boolean |
+| Fungsi | bool() |
+| Operator | >, <, == |
+| Kondisi | if dan else |
+| Editor | IDLE, VS Code, PyCharm, dan editor Python lainnya |
 
 ## Reference
-https://www.w3schools.com/python/python_booleans.asp
+W3Schools. (n.d.). *Python booleans*. https://www.w3schools.com/python/python_booleans.asp
