@@ -2,7 +2,7 @@
 date: 2026-12-27T14:00:00+07:00
 title: "Python File Handling"
 group: "Python"
-sorts: 7
+sorts: 158
 terms: "Programing"
 owner: Nurul Adzani
 description: "Dasar file handling di Python: fungsi open() dan mode r, a, w, x serta mode teks dan biner."
