@@ -1,8 +1,8 @@
 ---
 date: 2026-12-27T16:00:00+07:00
 title: "Python – MongoDB Insert Document"
-group: ""
-sorts: 1
+group: "Python"
+sorts: 7
 terms: "programing"
 owner: Aulia Rahmawaty
 description: "Dokumentasi penggunaan Insert Document pada Python MongoDB untuk memasukkan satu atau beberapa dokumen ke dalam collection."
