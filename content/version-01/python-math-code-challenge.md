@@ -1,5 +1,5 @@
 ---
-date: 2026-12-27 16:00:00 +0700
+date: 2026-12-28T21:00:00+07:00
 title: Python Math - Code Challenge
 group: Python
 sorts: 7
@@ -11,6 +11,17 @@ description: Latihan memakai fungsi matematika di Python.
 ## General
 
 Latihan memilih dan memakai fungsi matematika. Penjelasan lebih lengkap merujuk pada materi Math.
+
+## Attribute
+
+| Nama | Fungsi |
+|---|---|
+| `min()` / `max()` | Mencari nilai terkecil / terbesar |
+| `abs()` | mengubah angka menjadi nilai positifnya (nilai mutlak) |
+| `pow()` | Menghitung x pangkat y |
+| `math.sqrt()` | Menghitung akar kuadrat |
+| `math.ceil()` / `math.floor()` | Bulatkan ke atas / ke bawah |
+| `math.pi` | Berisi nilai pi (3.14...) |
 
 ## Example
 
