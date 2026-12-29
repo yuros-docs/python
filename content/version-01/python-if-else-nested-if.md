@@ -1,11 +1,11 @@
 ---
-date: 2026-12-27 22:30:00 +0700
-title: "Python Nested If"
-group: ""
+date: 2026-12-27T22:30:00+07:00
+title: "python nested if"
+group: "python"
 sorts: 70
 terms: "programing"
-owner: Harsya Firmansyah
-description: "Details on Python nested if"
+owner: harsya firmansyah
+description: "details on python nested if"
 ---
 
 ## General
