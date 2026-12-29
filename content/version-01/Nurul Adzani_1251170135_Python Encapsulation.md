@@ -2,7 +2,7 @@
 date: 2026-12-27T14:00:00+07:00
 title: "Python Encapsulation"
 group: "Python"
-sorts: 4
+sorts: 155
 terms: "Programing"
 owner: Nurul Adzani
 description: "Encapsulation adalah melindungi data di dalam class dengan properti private, getter, dan setter."
