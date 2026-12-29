@@ -1,9 +1,9 @@
 ---
-date: 2026-12-28 03.00 WIB
+date: 2026-12-26T12:12:00+07:00
 title: "python user input"
-group: "1"
+group: "python"
 sorts: 136
-terms: "documentating"
+terms: "programing"
 owner: fauzan fajri
 description: "this is documentation from the w3schools website about user input in the python programming language"
 ---
