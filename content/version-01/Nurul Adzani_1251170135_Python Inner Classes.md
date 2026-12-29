@@ -2,7 +2,7 @@
 date: 2026-12-27T14:00:00+07:00
 title: "Python Inner Classes"
 group: "Python"
-sorts: 6
+sorts: 157
 terms: "Programing"
 owner: Nurul Adzani
 description: "Inner class adalah class yang didefinisikan di dalam class lain untuk mengelompokkan class pembantu."
