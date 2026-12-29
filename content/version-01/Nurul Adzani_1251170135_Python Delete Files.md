@@ -2,7 +2,7 @@
 date: 2026-12-27T14:00:00+07:00
 title: "Python Delete Files"
 group: "Python"
-sorts: 10
+sorts: 161
 terms: "Programing"
 owner: Nurul Adzani
 description: "Menghapus file dan folder di Python dengan os.remove(), os.path.exists(), dan os.rmdir()."
