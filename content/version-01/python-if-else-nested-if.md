@@ -1,5 +1,5 @@
 ---
-date: 2026-12-26
+date: 2026-12-27 22:30:00 +0700
 title: "Python Nested If"
 group: ""
 sorts: 70
