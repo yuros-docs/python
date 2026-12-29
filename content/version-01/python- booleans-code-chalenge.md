@@ -1,4 +1,13 @@
 ## Python Booleans Code Challenge
+|                |                                      |
+|----------------|--------------------------------------|
+| date           | 2026-12-29 08:43:00 +0700            |
+| title          | Python Booleans code challenge       |
+| group          |                                      |
+| sorts          | 1                                    |
+| terms          | Python, Booleans                     |
+| owner          | Eka Resha Agustine                   |
+| description    | Python Booleans code challenge       |
 
 ### General
 Permasalahan
