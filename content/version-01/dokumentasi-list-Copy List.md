@@ -1,9 +1,9 @@
 | | |  
 | :---: | :--- |  
-| **date** | 2026-12-28 |  
+| **date** | 2026-12-29 20:38:00 +0700 |  
 | **title** | copy list |  
 | **group** | python list |  
-| **sorts** | 8 |  
+| **sorts** | 54 |  
 | **terms** | programming |  
 | **owner** | Hilya Sulalatil Husna | 
 | **description** | membuat salinan objek baru |  
