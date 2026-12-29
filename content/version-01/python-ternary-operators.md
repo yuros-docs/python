@@ -24,66 +24,64 @@ Nested Ternary Operator
 ## Example
 Contoh penggunaan Ternary Operator dalam Python meliputi penentuan hasil berdasarkan perbandingan angka, umur, nilai, suhu, hari, dan kondisi lainnya menggunakan ekspresi ternary.
 
-**Code Snipet 1**
+### Code Snipet 1
 
-angka = 8
+``angka = 8
 hasil = "Lulus!" if angka > 5 else "Tidak Lulus"
 print(hasil)
-
 hasil :
-Lulus!
+Lulus!``
 
 
-**Code Snipet 2**
-umur = 17
+### Code Snipet 2
+``umur = 17
 hasil = "Dewasa" if umur >= 17 else "Anak-anak"
 print(hasil)
 hasil :
-Dewasa
+Dewasa``
 
-**Code Snipet 3**
-nilai = 60
+### Code Snipet 3
+``nilai = 60
 hasil = "Berhasil" if nilai >= 75 else "Belum Berhasil"
 print(hasil)
 hasil :
-Belum Berhasil
+Belum Berhasil``
 
-**Code Snipet 4**
-suhu = 30
+### Code Snipet 4
+``suhu = 30
 hasil = "Panas" if suhu > 25 else "Dingin"
 print(hasil)
 hasil :
-Panas
+Panas``
 
 
-**Code Snipet 5**
-angka = 1
+### Code Snipet 5
+``angka = 1
 hari = "Senin" if angka == 1 else "Selasa" if angka == 2 else "Rabu" if angka == 3 else "Hari lainnya"
 print(hari)
 hasil :
-Senin
+Senin``
 
-**Code Snipet 6**
-angka = 4
+### Code Snipet 6
+``angka = 4
 hari = "Kamis" if angka == 4 else "Jumat" if angka == 5 else "Sabtu" if angka == 6 else "Hari lainnya"
 print(hari)
 hasil :
-Kamis
+Kamis``
 
-
-**Code Snipet 7**
-nilai = 90
+### Code Snipet 7
+``nilai = 90
 hasil = "A" if nilai >= 90 else "B" if nilai >= 80 else "C" if nilai >= 70 else "D"
 print(hasil)
 hasil :
-A
+A``
 
-**Code Snipet 8**
-angka = 2
+### Code Snipet 8
+``angka = 2
 hasil = "Genap" if angka == 2 else "Ganjil" if angka == 3 else "Nol"
 print(hasil)
 hasil :
-Genap
+Genap``
 
 ## Security and Privacy
 Contoh kode tidak menggunakan data pribadi atau informasi sensitif.
