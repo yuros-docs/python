@@ -17,37 +17,36 @@ Comparison Operators (> dan ==).
 Boolean Function (bool()).
 
 ## Example
-print(10 > 9)
+``print(10 > 9)
 print(10 == 9)
 print(bool("Hello"))
-print(bool(0))
+print(bool(0))``
 
-Output:
-
+``Output:
 True
 False
 True
-False
+False``
 
-**Code Snipet 1**
-print(10 > 9)
-Output: True
+### Code Sniper 1
+``print(10 > 9)
+Output: True``
 
-**Code Snipet 2**
-print(10 == 9)
-Output: False
+### Code Sniper 1
+``print(10 == 9)
+Output: False``
 
-**Code Snipet 3**
-print(bool("Hello"))
-Output: True
+### Code Sniper 1
+``print(bool("Hello"))
+Output: True``
 
-**Code Snipet 4**
-print(bool(0))
-Output: False
+### Code Sniper 1
+``print(bool(0))
+Output: False``
 
-**Code Snipet 5**
-print(bool("Python"))
-Output: True
+### Code Sniper 1
+``print(bool("Python"))
+Output: True``
 
 ## Security and Privacy
 Contoh kode tidak menggunakan data pribadi atau informasi sensitif.
