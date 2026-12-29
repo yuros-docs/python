@@ -2,8 +2,8 @@
 date: 2026-12-28 15:27:00 +0700
 title: tkinter label
 group: phyton
-sorts: 2
-terms: programing
+sorts: 70
+terms: programming
 owner: Nadiya Noviana Lestari
 description: Menampilkan teks di jendela
 ---
@@ -25,10 +25,11 @@ GUnakan padx dan pady untuk menambahkan ruangan di sekitar teks, pada dalam labe
 Setiap pack() dapat menempatkan widget di bawah yang sebelumnya. Saat membuat lebih dari satu label, berikan masing-masing nama variabel yang berbeda, seperti label1 dan label2.
 
 ## Attribute
-Contoh code dalam materi turtle shapes di W3Schools 
+Contoh code dalam materi tkinter label di W3Schools 
 
 1. Tampilan teks dengan label: Menampilkan beberapa teks
 
+```python
 import tkinter as tk
 
 window = tk.TK()  
@@ -38,9 +39,11 @@ label = tk.Label(window, text="Hello!")
 label.pack()  
 
 window.mainloop() 
+```
 
 2. Font: Menampilkan teks dengan ukuran font besar
 
+```python
 import tkinter as tk  
 
 window = tk.TK()  
@@ -50,10 +53,12 @@ label = tk.Label(window, text="Hello!",
                 font=("Arial", 24))  
 label.pack()  
 
-window.mainloop()
+window.mainloop()  
+```
 
 3. Warna: Teks putih pada latar belakang hijau
 
+```python
 import tkinter as tk  
 
 window = tk.TK()  
@@ -64,10 +69,12 @@ label = tk.Label(window, text="Hello!",
                 bg="#04AA6D")  
 label.pack()  
 
-window.mainloop() 
+window.mainloop()  
+```
 
 4. Padding: Menambahkan ruangan di sekitar teks
 
+```python
 import tkinter as tk  
 
 window = tk.TK()  
@@ -78,10 +85,12 @@ labell = tk.Label(window, text="Hello!",
                 padx=20, pady=10)  
 label.pack()  
 
-window.mainloop() 
+window.mainloop()  
+```
 
 5. Lebih dari satu tabel: Menampilkan dua label
 
+```python  
 import tkinter as tk
 
 window = tk.TK()  
@@ -94,12 +103,14 @@ label2 = tk.Label(window, text="Second")
 label2.pack()  
 
 window.mainloop()  
+```
 
 ## Example
 
 ###  code snipet 1
 - Tampilan teks dengan label: Menampilkan beberapa teks
 
+```python
 import tkinter as tk
 
 window = tk.TK()  
@@ -108,11 +119,13 @@ window.geometry("300x200")
 label = tk.Label(window, text="Passward Berhasil")  
 label.pack()  
 
-window.mainloop() 
+window.mainloop()  
+```
 
 ###  code snipet 2
 - Font: Menampilkan teks dengan ukuran font kecil
 
+```python
 import tkinter as tk  
 
 window = tk.TK()  
@@ -122,11 +135,13 @@ label = tk.Label(window, text="Password Berhasil",
                 font=("Arial", 5))  
 label.pack()  
 
-window.mainloop()
+window.mainloop()  
+```
 
 ###  code snipet 3
 - Warna: Teks hitam pada latar belakang biru
 
+```python
 import tkinter as tk  
 
 window = tk.TK()  
@@ -137,11 +152,13 @@ label = tk.Label(window, text="Password Berhasil",
                 bg="#041aaa")  
 label.pack()  
 
-window.mainloop() 
+window.mainloop()  
+```
 
 ###  code snipet 4
 - Padding: Menambahkan ruangan di sekitar teks
 
+```python
 import tkinter as tk  
 
 window = tk.TK()  
@@ -152,11 +169,13 @@ labell = tk.Label(window, text="Password Berhasil",
                 padx=30, pady=20)  
 label.pack()  
 
-window.mainloop() 
+window.mainloop()  
+```
 
 ###  code snipet 5
 - Lebih dari satu tabel: Menampilkan tiga label
 
+```python
 import tkinter as tk
 
 window = tk.TK()  
@@ -172,6 +191,7 @@ label3 = tk.Label(window, text="third")
 label3.pack()  
 
 window.mainloop()  
+```
 
 ## Security and Privacy
 
@@ -196,7 +216,7 @@ Label adalah bagian dari kelas widget pada modul tkinter. Label dibuat di dalam 
 | **Sistem Operasi** | **Dukungan** | **Catatan** | 
 |---|---|---|
 | Windows | Mendukung | Tkinter disertakan pada installer python.org |
-| MacOS | Mendukung | Tkinter disertakan pada installer pythom.org | 
+| MacOS | Mendukung | Tkinter disertakan pada installer python.org | 
 | Linux | Mendukung | Beberapa distribusi lain mengemas tkinter secara terpisah |
 
 ## Reference
