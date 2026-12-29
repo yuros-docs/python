@@ -1,5 +1,5 @@
 ---
-date : 2026-12-29 23:00:21 +0700
+date : 2026-12-29T23:00:21+07:00
 title: python-operators
 group: ternary-operators
 sorts: 1
@@ -8,12 +8,12 @@ owner: Eka Resha Agustine
 description: Dokumentasi Python Ternary Operators yang membahas penggunaan ekspresi kondisi untuk menentukan nilai berdasarkan hasil benar atau salah, termasuk penggunaan nested ternary melalui berbagai contoh kode.
 ---
 
-# General 
+## General 
 The Ternary Operator (Operator Ternary)
 Operator ternary memungkinkan Anda untuk menetapkan satu nilai jika suatu kondisi benar, dan nilai lain jika kondisi tersebut salah
 
 
-# Attribute
+## Attribute
 Conditional Expression
 If Condition
 Else Condition
@@ -21,7 +21,7 @@ True Expression
 False Expressio
 Nested Ternary Operator
 
-# Example
+## Example
 Contoh penggunaan Ternary Operator dalam Python meliputi penentuan hasil berdasarkan perbandingan angka, umur, nilai, suhu, hari, dan kondisi lainnya menggunakan ekspresi ternary.
 
 **Code Snipet 1**
@@ -95,7 +95,19 @@ Operator ternary digunakan untuk menentukan dan mengembalikan nilai berdasarkan 
 Menggunakan kondisi if dan else, operator perbandingan, serta nested ternary untuk menentukan beberapa kemungkinan hasil.
 
 ## Compability
-Kompatibel dengan Python 3.x dan dapat dijalankan melalui editor Python.
+## Compatibility
+
+| Komponen | Keterangan |
+|---|---|
+| Bahasa Pemrograman | Python |
+| Versi | Python 3.x |
+| Operator | Ternary Operator |
+| Kondisi | if dan else |
+| Ekspresi | Conditional Expression |
+| Operator Perbandingan | >, >=, == |
+| Jenis Ekspresi | Ternary dan Nested Ternary |
+| Editor | IDLE, VS Code, PyCharm, dan editor Python lainnya |
 
 ## Reference
+W3Schools. (n.d.). *Python ternary operators*. 
 https://www.w3schools.com/python/python_ternary_operator.asp
