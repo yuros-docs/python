@@ -1,5 +1,5 @@
 ---
-date: 2026-12-27 22:20:00 +0700
+date: 2026-12-27T22:20:00+07:00
 title: "python if statement"
 group: "python"
 sorts: 65
