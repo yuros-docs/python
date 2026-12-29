@@ -1,9 +1,9 @@
 | | |  
 | :---: | :--- |  
-| **date** | 2026-12-28 |  
+| **date** | 2026-12-29 20:42:00 +0700 |  
 | **title** | list comprehension |  
 | **group** | python list |  
-| **sorts** | 6 |  
+| **sorts** | 52 |  
 | **terms** | programming|  
 | **owner** | Hilya Sulalatil Husna | 
 | **description** | membangun list baru secara ringkas |  
