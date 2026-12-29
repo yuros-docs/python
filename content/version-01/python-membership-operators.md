@@ -1,15 +1,14 @@
-## Python Membership Operators (Operator Keanggotaan Python)
-|                |                                      |
-|----------------|--------------------------------------|
-| date           | 2026-12-29 08:43:00 +0700            |
-| title          | Python Operators                     |
-| group          |                                      |
-| sorts          | 1                                    |
-| terms          | Python, Operators                    |
-| owner          | Eka Resha Agustine                   |
-| description    | Python Operators                     |
+---
+date : 2026-12-29T23:00:21+07:00
+title: python-operators
+group: membership-operators
+sorts: 1
+terms: Documentation
+owner: Eka Resha Agustine
+description: Dokumentasi Python Membership Operators yang membahas penggunaan operator in dan not in untuk memeriksa keberadaan suatu nilai dalam objek atau urutan.
+---
 
-### General
+## General 
 Membership Operators (Operator Keanggotaan)
 Operator keanggotaan digunakan untuk menguji apakah suatu urutan terdapat dalam suatu objek
 | Operator | Deskripsi                                                                  | Contoh    |
@@ -17,127 +16,89 @@ Operator keanggotaan digunakan untuk menguji apakah suatu urutan terdapat dalam 
 | in       | Mengembalikan True jika nilai yang ditentukan terdapat dalam objek        | x in y    |
 | not in   | Mengembalikan True jika nilai yang ditentukan tidak terdapat dalam objek  | x not in y |
 
-### Attribute
-null
 
-### Example
-**Contoh / Solusi**
-Periksa apakah item ada dalam daftar
+## Attribute
+Membership Operators  
+IN Operator (`in`)  
+NOT IN Operator (`not in`)  
+Membership Testing  
+Sequence Objects  
+String  
+List  
+Boolean Values (`True` dan `False`)
 
-      **Code Snippet 1**
-      buah = ["mangga", "jeruk", "anggur"]
+## Example
+Contoh penggunaan Python Membership Operators dalam Python meliputi pemeriksaan keberadaan suatu nilai dalam list dan string menggunakan operator `in` dan `not in`.
 
+### Code Snipet 1
+
+``buah = ["mangga", "jeruk", "anggur"]
          print("jeruk" in buah)
-
          hasil :
-         True
+         True``
 
-      **Code Snippet 2**
+
+### Code Snipet 2
+``Code Snippet 4**
       buah = ["apel", "pisang", "ceri"]
-
-         print("melon" in buah)
-
-         hasil :
-         False
-
-      **Code Snippet 3**
-      buah = ["semangka", "kiwi", "pepaya"]
-
-         print("kiwi" in buah)
-
-         hasil :
-         True
-
-Periksa apakah item TIDAK ada dalam daftar
-
-      **Code Snippet 4**
-      buah = ["apel", "pisang", "ceri"]
-
          print("nanas" not in buah)
-
          hasil :
-         True
+         True``
 
-      **Code Snippet 5**
-      buah = ["mangga", "jeruk", "anggur"]
-
-         print("apel" not in buah)
-
-         hasil :
-         True
-
-
-**Contoh / Solusi**
-
-      **Code Snippet 1**
-      teks = "Halo Dunia"
-
+### Code Snipet 3
+``teks = "Halo Dunia"
       print("H" in teks)
       print("halo" in teks)
       print("z" not in teks)
-
       hasil :
       True
       False
-      True
-      **Code Snippet 2**
-      teks = "Belajar Python"
+      True``
 
-      print("B" in teks)
-      print("java" in teks)
-      print("z" not in teks)
-
-      hasil :
-      True
-      False
-      True
-
-      **Code Snippet 3**
-      teks = "Perpustakaan"
-
+### Code Snipet 4
+``teks = "Perpustakaan"
          print("P" in teks)
          print("buku" in teks)
          print("z" not in teks)
-
          hasil :
          True
          False
          True
+``
 
-      
-       4.teks = "Bunga Melati"
-         print("M" in teks)
-         print("mawar" in teks)
-         print("z" not in teks)
-
-         hasil :
-         True
-         False
-         True
-
-      **Code Snippet 5**
-      teks : "Bunga Mawar"
-
+### Code Snipet 5
+``teks : "Bunga Mawar"
          print("M" in teks)
          print("melati" in teks)
          print("z" not in teks)
-
          hasil :
          True
          False
-         True
+         True``
 
-### Security and Privacy
-null
+## Security and Privacy
+Contoh kode tidak menggunakan data pribadi atau informasi sensitif.
 
-### Technical Summary
-null
+## Technical Summary
+Python Membership Operators digunakan untuk memeriksa apakah suatu nilai terdapat atau tidak terdapat dalam sebuah objek atau urutan. Operator yang digunakan adalah `in` dan `not in`. Hasil pemeriksaan berupa nilai Boolean, yaitu `True` atau `False`.
 
-### Specifications
-null
+## Spesifications
+Menggunakan operator keanggotaan `in` dan `not in`, objek list dan string, variabel, nilai teks, serta fungsi `print()` untuk menampilkan hasil pemeriksaan keanggotaan.
 
-### Compatibility
-null
+## Compability
+| Komponen | Keterangan |
+|---|---|
+| Bahasa Pemrograman | Python |
+| Versi | Python 3.x |
+| Jenis Operator | Membership Operators |
+| Operator IN | `in` |
+| Operator NOT IN | `not in` |
+| Fungsi IN | Memeriksa keberadaan nilai dalam objek |
+| Fungsi NOT IN | Memeriksa ketidakberadaan nilai dalam objek |
+| Tipe Objek | List dan String |
+| Tipe Hasil | Boolean (`True` dan `False`) |
+| Fungsi Pendukung | `print()` |
+| Editor | IDLE, VS Code, PyCharm, dan editor Python lainnya |
 
-### Reference
-null
+## Reference
+W3Schools. (n.d.). *Python membership operators*. https://www.w3schools.com/python/python_operators_membership.asp
