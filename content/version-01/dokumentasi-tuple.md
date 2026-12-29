@@ -1,9 +1,9 @@
 | | |  
 | :---: | :--- |  
-| **date** | 2026-12-28 |  
+| **date** | 2026-12-29 20:33:00 +0700 |  
 | **title** | tuple |  
 | **group** | python tuples |  
-| **sorts** | 13 |  
+| **sorts** | 60 |  
 | **terms** | programming |  
 | **owner** | Hilya Sulalatil Husna | 
 | **description** | koleksi terurut dan immutable, pembuatan, duplikasi, serta single-item tuple |  
