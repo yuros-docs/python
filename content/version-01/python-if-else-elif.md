@@ -1,11 +1,11 @@
 ---
-date: 2026-12-26 22:25:00 +0700
-title: "Python Elif Statement"
-group: ""
+date: 2026-12-26T22:25:00+07:00
+title: "python elif statement"
+group: "python"
 sorts: 66
 terms: "programing"
-owner: Harsya Firmansyah
-description: "Details on the Python “elif” Statement"
+owner: harsya firmansyah
+description: "details on the python “elif” statement"
 ---
 
 ## General
