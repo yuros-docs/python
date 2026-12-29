@@ -1,18 +1,18 @@
 ---
-Date: 2026-12-27 14: 57:00 +0700
-Title: Python MySql
-Group: SQLite Save to File
-Sorts: 1
-Terms: programming
-owner: Berlin Ghea Yuliant
-Description: Pengenalan penggunaan MySQL dengan Python untuk menghubungkan program Python ke database MySQL menggunakan MySQL Connector.
+date: 2026-12-27 14:57:00 +0700
+title: "python save to file"
+group: "python"
+sorts: 108
+terms: programming
+owner: berlin ghea yuliant
+description: pengenalan penggunaan mysql dengan python untuk menghubungkan program python ke database mysql menggunakan mysql connector.
 ---
 
-# General
+## General
 Materi tentang pengenalan penggunaan MySQL dengan Python untuk menghubungkan program Python ke database MySQL. Dengan menggunakan MySQL Connector, Python dapat terhubung dan berkomunikasi dengan server MySQL sehingga pengguna bisa mengakses serta mengelola data dalam database.
 
 
-
+## Attributes ##
 | Attributes | Pengertian | Fungsi |
 |---|---|---|
 | Security and Privacy | Aspek keamanan dan privasi dalam penggunaan MySQL dengan Python. | Menjaga username dan password database agar tidak diketahui pihak yang tidak berwenang. |
@@ -85,9 +85,9 @@ finally:
     if 'koneksi' in locals() and koneksi.is_connected():
         koneksi.close()
 
-# Technical Summary
+## Technical Summary ##
 Python MySQL menggunakan modul mysql.connector untuk menghubungkan program Python dengan server MySQL. Modul ini dapat diinstal melalui perintah pip dan digunakan untuk membuat koneksi serta mengakses database.
-# Compatibility
+## Compatibility ##
 Python MySQL dapat digunakan bersama Python sebagai bahasa pemrograman, MySQL Server sebagai tempat penyimpanan database, dan MySQL Connector/Python sebagai penghubung keduanya. Selain itu, pengguna juga dapat menggunakan MySQL Workbench untuk membantu mengelola database.
-# References
-https://www.w3schools.com/python/python_mysql_create_db.asp
+## References ##
+https://www.w3schools.com/python/python_sqlite_file.asp
