@@ -1,8 +1,8 @@
 ---
 date: 2026-12-27T16:00:00+07:00
 title: "Python - MongoDB Create Database"
-group: ""
-sorts: 1
+group: "Python"
+sorts: 8
 terms: "programing"
 owner: Aulia Rahmawaty
 description: "Dokumentasi penggunaan Find pada Python MongoDB untuk mencari dan menampilkan dokumen dari collection berdasarkan kriteria tertentu."
