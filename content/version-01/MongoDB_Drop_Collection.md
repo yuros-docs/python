@@ -1,8 +1,8 @@
 ---
 date: 2026-12-27T16:00:00+07:00
 title: "Python – MongoDB Drop Collection"
-group: ""
-sorts: 1
+group: "Python"
+sorts: 12
 terms: "programing"
 owner: Aulia Rahmawaty
 description: "Mempelajari cara menghapus collection dalam MongoDB menggunakan metode drop() pada Python."
