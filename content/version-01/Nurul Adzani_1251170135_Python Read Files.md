@@ -2,7 +2,7 @@
 date: 2026-12-27T14:00:00+07:00
 title: "Python Read Files"
 group: "Python"
-sorts: 8
+sorts: 159
 terms: "Programing"
 owner: Nurul Adzani
 description: "Membaca file di Python: open(), read(), readline(), pernyataan with, dan menutup file."
