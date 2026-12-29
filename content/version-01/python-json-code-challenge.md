@@ -1,5 +1,5 @@
 ---
-date: 2026-12-27 16:00:00 +0700
+2026-12-28T21:00:00+07:00
 title: Python JSON - Code Challenge
 group: Python
 sorts: 9
@@ -11,6 +11,16 @@ description: Latihan membaca dan membuat data JSON memakai loads() dan dumps().
 ## General
 
 Latihan ini menguji cara membaca JSON dengan `loads()` dan membuat JSON dengan `dumps()`. Penjelasan lebih lengkap merujuk pada materi JSON.
+
+## Attribute
+
+| Nama | Fungsi |
+|---|---|
+| `json.loads()` | Mengubah teks JSON menjadi data Python |
+| `json.dumps()` | Mengubah data Python menjadi teks JSON |
+| `indent` | Menentukan jarak indentasi supaya mudah dibaca |
+| `separators` | Mengganti tanda pemisah |
+| `sort_keys` | Mengurutkan key |
 
 ## Example
 
