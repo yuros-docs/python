@@ -1,14 +1,14 @@
-## Python Comparison Operators (Operator Perbandingan Python)
-|                |                                      |
-|----------------|--------------------------------------|
-| date           | 2026-12-29 08:43:00 +0700            |
-| title          | Python Operators                     |
-| group          |                                      |
-| sorts          | 1                                    |
-| terms          | Python, Operators                    |
-| owner          | Eka Resha Agustine                   |
-| description    | Python Operators                     |
-### General
+---
+date : 2026-12-29T23:00:21+07:00
+title: python-operators
+group: comparison-operators
+sorts: 1
+terms: Documentation
+owner: Eka Resha Agustine
+description: Dokumentasi Python Comparison Operators yang membahas penggunaan operator perbandingan untuk membandingkan dua nilai serta menentukan hubungan antarangka melalui hasil True atau False.
+---
+
+## General 
 Comparison Operators (Operator Perbandingan)
 Operator perbandingan digunakan untuk membandingkan dua nilai
 | Operator | Nama                     | Contoh  |
@@ -20,176 +20,109 @@ Operator perbandingan digunakan untuk membandingkan dua nilai
 | >=       | Lebih besar atau sama dengan | x >= y |
 | <=       | Lebih kecil atau sama dengan | x <= y |
 
-### Attribute
-null
+## Attribute
+Comparison Operators
+Equal Operator (`==`)
+Not Equal Operator (`!=`)
+Greater Than Operator (`>`)
+Less Than Operator (`<`)
+Greater Than or Equal Operator (`>=`)
+Less Than or Equal Operator (`<=`)
+Chained Comparison
+Logical Operator (`and`)
+Boolean Values (`True` dan `False`)
 
-### Example
-**Contoh / Solusi**
-Operator perbandingan mengembalikan nilai Trueatau Falseberdasarkan perbandingan tersebut
+## Example
+Contoh penggunaan Comparison Operators dalam Python meliputi perbandingan dua nilai menggunakan operator sama dengan, tidak sama dengan, lebih besar dari, lebih kecil dari, serta operator perbandingan berantai (chained comparison) menggunakan kondisi `and`.
 
-**Code Snippet 1**
-x = 10
+### Code Snipet 1
+
+``x = 10
 y = 5
-
 print(x == y)
 print(x != y)
 print(x > y)
 print(x < y)
 print(x >= y)
 print(x <= y)
-
 hasil :
 False
 True
 True
 False
 True
-False
+False``
 
-**Code Snippet 2**
-x = 8
-y = 8
 
-print(x == y)
-print(x != y)
-print(x > y)
-print(x < y)
-print(x >= y)
-print(x <= y)
-
-hasil :
-True
-False
-False
-False
-True
-True
-
-**Code Snippet 3**
-x = 3
+### Code Snipet 2
+``x = 3
 y = 7
-
 print(x == y)
 print(x != y)
 print(x > y)
 print(x < y)
 print(x >= y)
 print(x <= y)
-
 hasil :
 False
 True
 False
 True
 False
-True
+True``
 
-**Code Snippet 4**
-x = 15
-y = 10
-
-print(x == y)
-print(x != y)
-print(x > y)
-print(x < y)
-print(x >= y)
-print(x <= y)
-
-hasil :
-False
-True
-True
-False
-True
-False
-
-**Code Snippet 5**
-x = 4
-y = 9
-
-print(x == y)
-print(x != y)
-print(x > y)
-print(x < y)
-print(x >= y)
-print(x <= y)
-
-hasil :
-False
-True
-False
-True
-False
-True
-
-**Contoh / Solusi**
-
-**Code Snippet 1**
-x = 7
-
-print(2 < x < 10)
-
-print(2 < x and x < 10)
-
-hasil :
-True
-True
-
-**Code Snippet 2**
-x = 15
-
-print(5 < x < 20)
-
-print(5 < x and x < 20)
-
-hasil :
-True
-True
-
-**Code Snippet 3**
-x = 3
-
+### Code Snipet 3
+``x = 3
 print(1 < x < 5)
-
 print(1 < x and x < 5)
-
 hasil :
 True
-True
+True``
 
-**Code Snippet 4**
-x = 12
-
+### Code Snipet 4
+``x = 12
 print(5 < x < 10)
-
 print(5 < x and x < 10)
-
 hasil :
 False
-False
+False``
 
-**Code Snippet 5**
-x = 20
-
-print(10 < x < 30)
-
-print(10 < x and x < 30)
-
+### Code Snipet 5
+``x = 7
+print(2 < x < 10)
+print(2 < x and x < 10)
 hasil :
 True
-True
+True``
 
-### Security and Privacy
-null
+## Security and Privacy
+Contoh kode tidak menggunakan data pribadi atau informasi sensitif.
 
-### Technical Summary
-null
+## Technical Summary
+Comparison Operators digunakan untuk membandingkan dua nilai dan menghasilkan nilai Boolean berupa True atau False. Operator ini juga dapat digunakan dalam perbandingan berantai (chained comparison) untuk memeriksa beberapa kondisi sekaligus.
 
-### Specifications
-null
+## Spesifications
+Menggunakan enam operator perbandingan (`==`, `!=`, `>`, `<`, `>=`, dan `<=`), nilai numerik, variabel, chained comparison, operator logika `and`, serta fungsi `print()`.
 
-### Compatibility
-null
+## Compability
+| Komponen | Keterangan |
+|---|---|
+| Bahasa Pemrograman | Python |
+| Versi | Python 3.x |
+| Jenis Operator | Comparison Operators |
+| Sama Dengan | `==` |
+| Tidak Sama Dengan | `!=` |
+| Lebih Besar Dari | `>` |
+| Lebih Kecil Dari | `<` |
+| Lebih Besar atau Sama Dengan | `>=` |
+| Lebih Kecil atau Sama Dengan | `<=` |
+| Perbandingan Berantai | Chained Comparison |
+| Operator Logika | `and` |
+| Hasil Perbandingan | `True` dan `False` |
+| Fungsi | `print()` |
+| Editor | IDLE, VS Code, PyCharm, dan editor Python lainnya |
 
-### Reference
-null
+## Reference
+W3Schools. (n.d.). *Python comparison operators*. https://www.w3schools.com/python/python_operators_comparison.asp
+
+
