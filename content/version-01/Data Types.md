@@ -1,11 +1,11 @@
 ---
 date: 2026-12-24T09:00:00+07:00
-title: "Data Types Python"
-group: ""
-sorts: 1
+title: "python-data-types"
+group: "python"
+sorts: 18
 terms: "programing"
 owner: Rafiq Febrian
-description: "Berisikan tentang Jenis Jenis Data Types"
+description: "Thiss is documentation from the w3schools website about data types in the python language progamming"
 ---
 
 ## General
@@ -230,7 +230,7 @@ description: "Berisikan tentang Jenis Jenis Data Types"
         data_kosong[3] = 90  # Huruf 'Z'
         print(data_kosong) 
          # Output: bytearray(b'A\x00\x00Z')
-
+         
         
      # Memory View:
         x = memoryview(bytes(5))
