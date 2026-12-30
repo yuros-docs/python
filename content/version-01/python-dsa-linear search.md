@@ -138,12 +138,14 @@ Untuk menerapkan Linear Search diperlukan:
 
 ## Compability
 
-Linear Search dapat digunakan pada list atau array yang berisi data terurut maupun tidam terurut.
-
-Jika data sudah terurut, Binary Search lebih disarankan karena memiliki proses pencarian yang lebih cepat.
+| Teknologi / Komponen | Hubungan dengan Linear Search | Keterangan |
+|---|---|---|
+| Python | Bahasa pemrograman | Digunakan untuk menerapkan algoritma Linear Search. |
+| Python List | Struktur data | Dapat menyimpan kumpulan elemen yang diperiksa secara berurutan. |
+| Array | Struktur data | Menjadi kumpulan data yang elemennya diperiksa satu per satu. |
+| Binary Search | Algoritma pencarian | Dapat menjadi alternatif ketika data sudah terurut karena proses pencariannya lebih cepat. |
 
 ## Reference
 
-1. W3Schools - Linear Search with Python:
-   https://www.w3schools.com/python/python_dsa_linearsearch.asp
+- W3Schools. (n.d.). *Linear search with Python.* https://www.w3schools.com/python/python_dsa_linearsearch.asp
    
