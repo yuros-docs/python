@@ -1,14 +1,14 @@
 ---
-Date: 2026-12-27 13:04:00 +0700
-Title: Python SQLite
-Group: SQLite Save to File
-Sorts: 1
-Terms: programming
+date: 2026-12-27 13:04:00 +0700
+title: python sqlite save to file
+group: python
+sorts: 108
+terms: programming
 owner: Berlin Ghea Yuliant
-Description:  Materi tentang cara menyimpan database ke dalam sebuah file agar data yang telah dibuat tidak hilang ketika program ditutup dan dapat digunakan kembali saat dibutuhkan.
+description:  Materi tentang cara menyimpan database ke dalam sebuah file agar data yang telah dibuat tidak hilang ketika program ditutup dan dapat digunakan kembali saat dibutuhkan.
 ---
 
-# General
+## General
 Materi tentang penggunaan SQLite Project pada Python untuk membuat aplikasi sederhana yang dapat menyimpan dan mengelola daftar tugas (To-Do List) dalam database. Program ini memungkinkan pengguna untuk menambahkan, menampilkan, memperbarui, dan menghapus data tugas sesuai kebutuhan.
 
 ## Attributes
@@ -19,7 +19,7 @@ Materi tentang penggunaan SQLite Project pada Python untuk membuat aplikasi sede
 | Data Integrity | Aspek yang berkaitan dengan keutuhan dan ketepatan data dalam database. | Memastikan proses pengurutan tidak mengubah atau merusak data yang tersimpan di dalam tabel. |
 | Query Safety | Aspek keamanan dalam penulisan dan penggunaan perintah SQL. | Membantu menghindari kesalahan dalam penyusunan query, termasuk menggunakan parameter dengan tepat saat nilai pengurutan ditentukan dari input pengguna. |
 
-# Simpan dalam sebuah file
+## Simpan dalam sebuah file
     Contoh 1 : Menyimpan database SQLite ke dalam file bernama perpustakaan
 import sqlite3
 
@@ -86,11 +86,11 @@ kursor.execute(
 koneksi.commit()
 koneksi.close()
 
-# Technical Summary
+## Technical Summary
 Materi ini menggunakan modul sqlite3 pada Python untuk membuat dan mengakses database SQLite dalam bentuk file. Nama file database ditentukan melalui fungsi sqlite3.connect(). Perintah commit() digunakan untuk menyimpan perubahan, sedangkan close() digunakan untuk menutup koneksi database setelah selesai digunakan.
 
-# Compatibility
+## Compatibility
 SQLite dapat digunakan bersama Python melalui modul bawaan sqlite3. File database SQLite juga dapat dibuka dan dikelola menggunakan aplikasi atau teknologi lain yang mendukung format SQLite, seperti DB Browser for SQLite. Dengan begitu, database yang dibuat melalui Python dapat digunakan kembali di lingkungan lain yang kompatibel.
 
-# References
+## References
 https://www.w3schools.com/python/python_sqlite_file.asp
