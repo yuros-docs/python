@@ -1,5 +1,5 @@
 ---
-date: 2026-12-28
+date: 2026-12-30T15:05:00+07:00
 title: "Python String Exercises"
 group: "Python"
 sorts: 30
@@ -69,4 +69,4 @@ print(txt)
 | Format teks `f"..."` | Didukung | Tidak didukung | Tidak didukung |
 
 ## Reference
-- W3Schools - [Python String Exercises](https://www.w3schools.com/python/python_strings_exercises.asp)
+- W3Schools. (n.d.). Python - String exercises. https://www.w3schools.com/python/python_strings_exercises.asp
