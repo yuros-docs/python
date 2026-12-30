@@ -15,46 +15,6 @@ description: "Latihan kode materi range"
 ## General
 Latihan ini berisi lima soal beserta jawabannya untuk menguji pemahaman materi.
 
-## Soal 1
-Cetak angka 1 sampai 5.
-
-**Jawaban:**
-```python
-for i in range(1, 6):
-    print(i)
-```
-
-## Soal 2
-Buat list kelipatan 5 dari 5 sampai 50.
-
-**Jawaban:**
-```python
-print(list(range(5, 51, 5)))
-```
-
-## Soal 3
-Jumlahkan angka 1 sampai 100.
-
-**Jawaban:**
-```python
-print(sum(range(1, 101)))  # 5050
-```
-
-## Soal 4
-Hitung mundur dari 10 ke 1.
-
-**Jawaban:**
-```python
-print(list(range(10, 0, -1)))
-```
-
-## Soal 5
-Cek apakah 15 ada di `range(0, 30, 3)`.
-
-**Jawaban:**
-```python
-print(15 in range(0, 30, 3))  # True
-
 ## Attribute
 | Atribut | Keterangan |
 |---|---|
@@ -132,4 +92,4 @@ Sintaks: `range(stop)` atau `range(start, stop, step)` dengan argument bilangan 
 | Perbandingan isi dengan == | 3.3 | Didukung |
 
 ## Reference
-https://www.w3schools.com/python/default.asp
+W3Schools. (n.d.). Python range code challenge. Retrieved December 28, 2026, from https://www.w3schools.com/python/python_challenges_range.asp
