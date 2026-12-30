@@ -1,5 +1,5 @@
 ---
-date: 2026-12-29
+date: 2026-12-29T14:33+07:00
 title: "python-dsa-quick-sort"
 group: "DSA"
 sorts: 249
@@ -200,7 +200,10 @@ None
 ## Spesifications
 None
 ## Compability
-Basic Desktop Computer
+|Komponen|Keterangan|
+|---|---|
+|perangkat|Basic Desktop Computer (Windows, macOS, Linux)|
+|runtime|python 3.x|
 
 ## Reference
 - W3Schools. (n.d.). Python - DSA Quicksort. https://www.w3schools.com/python/python_dsa_quicksort.asp (Diakses pada 29 Desember 2026).
