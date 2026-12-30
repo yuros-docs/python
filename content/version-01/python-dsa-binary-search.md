@@ -10,10 +10,10 @@ description: "Python DSA - Linear search Translation"
 
 ## General
 
-## DSA- Binary search 
+    DSA- Binary search 
   Sebuah Algoritma Pencarian Binary Mencari Melalui Sebuah Array Tersortir Dan Mengembalikan Indeks Sebuah Data Yang Dicari.
   * Gambar Simulasi 
-  ### Jalankan Simulasi Untuk Melihat Bagaimana Sebuah Algoritma Pencarian Binary Bekerja.
+  Jalankan Simulasi Untuk Melihat Bagaimana Sebuah Algoritma Pencarian Binary Bekerja.
 
 Pencarian Binary Lebih Cepat Daripada Peencarian Linear,Tetapi Membutuhkan Sebuah Array Tersortir Untuk Berjalan
 
@@ -27,7 +27,7 @@ Bagaimana Cara Bekerjanya:
 3. Lanjutkan Langkah 1 Dan 2 Untuk Sebuah Bagian Berkurang Baru Dari Sebuah Array Sampai Nilai Data Target Ditemukan Atau Sampai Sebuah rea Pencarian Itu Kosong.
 4. Jika Sebuah Nilai Itu Ditemukan, Kembalikan Sebuah Index Data Target. Jika Sebuah Target Data Tidak Ditemukan , Kembalikan Nilai -1.
 
-  ### Panduan Langkah Manual 
+   Panduan Langkah Manual 
 
 Mari Coba Lakukan Sebuah Pencarian Secara Manual, Hanya Untuk Mendapatkan Sebuah Pemahaman Lebih Baik Bagaimana Pencarian Binary Bekerja Sebelum Diiplementasikan Langsung Di Dalam Program Python. Kita Akan Mencari Nilai 11.
 
@@ -44,7 +44,7 @@ Langkah 4: 15 Lebih Besar Daripada 11, Jadi Kita Perlu Mencari Ke Kiri Dari Inde
   Mengembalikan Indeks Posisi 4.
   Pencarian Binary Telah Selesai.
 
-  ### Implementasi Pencarian Binary Di Python
+     Implementasi Pencarian Binary Di Python
 Untuk Mengimplementasikan Seuah Pencarian Binary Kita Butuh:
 1. Sebuah Array Dengan Data-Data Untuk Dicari Melaluinya.
 2. Sebuah Data Target Untuk Dicari.
@@ -80,12 +80,12 @@ if result != -1:
 else:
   print("Not found")
   ```
-  ### Kompleksitas Waktu Binary Search 
+   Kompleksitas Waktu Binary Search 
 Setiap Kali Pencarian Binary Memeriksa Sebuah Data Baru Untuk Memeriksa Jika Itu Adalah Data Target, Sebuah Area Pencarian DDibagi Dua.
 Ini Berarti, Meskipun Di Kasus Terburuk Dimana Pencarian Binary Tidak Dapat Menemukan Sebuah Data Target, Itu Cuma Butuh Perbandingan log2n Untuk Melihat Melalui Sebuah Array Tersortir Dari Nilai n.
 Kompleksitas Waktu Untuk Pencarian Binary Adalah: O(log2n)
 
-#### Catatan: Saat Menulis Kompleksitas Waktu Menggunakan Notasi Big O Kita Juga Bisa Hnay aMenuliskan 0(Log n), Tetapi O(log2 n) Mengingatkan Kita Bahwa Sebuah Array Area Pencarian Itu Dibagi Dua Untuk Setiap Perbandingan Baru,  Dimana Merupakan Konsep Dsar Pencarian Binary, Jadi Kita Tetap Akan Menyimpan 2 Petunjuk Di Kasus Ini. 
+    Catatan: Saat Menulis Kompleksitas Waktu Menggunakan Notasi Big O Kita Juga Bisa Hnay aMenuliskan 0(Log n), Tetapi O(log2 n) Mengingatkan Kita Bahwa Sebuah Array Area Pencarian Itu Dibagi Dua Untuk Setiap Perbandingan Baru,  Dimana Merupakan Konsep Dsar Pencarian Binary, Jadi Kita Tetap Akan Menyimpan 2 Petunjuk Di Kasus Ini. 
 
 Jika Kita Menggambarkan Seberapa Lama Pencarian Binary Membutuhkan Waktu Untuk Menemukan Sebuah Data Di Sebuah Array Dengan Nilai n, Dibandingkan Dengan Pencaran Linear, Kita Akan Mendapatkan Grafik Berikut.
 
