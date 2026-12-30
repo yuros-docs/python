@@ -1,30 +1,38 @@
 ---
-Date: 2026-12-27 14:21:03 +0700
-Title: Python MySql
-Group: My Sql Delete From By
-Sorts: 1
-Terms: programming
-Owner: Berlin Ghea Yuliant
-Description: Mempelajari cara menghapus data tertentu dari tabel MySQL menggunakan perintah DELETE FROM melalui Python dan MySQL Connector.
+date: 2026-12-27T21:30:00+07:00
+title: "python mysql where"
+group: "python"
+sorts: 115
+terms: "programming"
+owner: Berlin Ghea Yuliant
+description: "Mempelajari cara mengambil data tertentu dari tabel MySQL berdasarkan kondisi yang ditentukan menggunakan Python dan MySQL Connector."
 ---
 
-# General
-DELETE FROM digunakan untuk menghapus satu atau beberapa data dari tabel MySQL. Perintah ini dapat digabungkan dengan WHERE agar hanya data yang memenuhi kondisi tertentu yang dihapus. Jika tidak menggunakan WHERE, seluruh data dalam tabel dapat terhapus.
+## General
 
-# Attributes
-| Attributes | Pengertian | Fungsi |
+Materi ini membahas cara mengambil data tertentu dari tabel database MySQL menggunakan perintah SQL WHERE melalui Python. Perintah WHERE digunakan untuk menyaring data berdasarkan kondisi tertentu sehingga hanya data yang sesuai dengan kriteria yang ditentukan yang ditampilkan. Kondisi dapat menggunakan operator perbandingan seperti =, >, <, >=, <=, dan !=. Dalam Python, perintah tersebut dijalankan menggunakan fungsi execute() pada MySQL Connector.
+
+## Attribute
+
+| Attribute | Pengertian | Fungsi |
 |---|---|---|
-| DELETE FROM | Perintah SQL untuk menghapus data dari tabel. | Menghapus satu atau beberapa data. |
-| WHERE | Klausa untuk menentukan kondisi data. | Membatasi data yang akan dihapus. |
-| execute() | Metode Python untuk menjalankan perintah SQL. | Menjalankan query DELETE FROM. |
-| commit() | Metode untuk menyimpan perubahan ke database. | Memastikan penghapusan data diterapkan. |
-| rowcount | Atribut untuk mengetahui jumlah baris yang terpengaruh. | Menampilkan jumlah data yang berhasil dihapus. |
-| %s | Placeholder untuk memasukkan nilai ke dalam query. | Membantu mencegah SQL Injection. |
-| Security and Privacy | Aspek keamanan dan privasi dalam pengolahan data. | Mengurangi risiko SQL Injection dan mencegah penghapusan data yang tidak diinginkan. |
+| WHERE | Perintah SQL untuk menentukan kondisi pencarian data. | Menampilkan data berdasarkan kriteria tertentu. |
+| Condition | Syarat yang digunakan untuk menyaring data. | Menentukan data yang sesuai dengan kebutuhan. |
+| Comparison Operators | Operator untuk membandingkan nilai data. | Membantu menentukan kondisi pencarian. |
+| AND | Operator logika yang menggabungkan beberapa kondisi. | Menampilkan data jika semua kondisi terpenuhi. |
+| OR | Operator logika yang menggabungkan beberapa kondisi. | Menampilkan data jika salah satu kondisi terpenuhi. |
+| execute() | Fungsi untuk menjalankan perintah SQL melalui Python. | Menjalankan query WHERE pada database. |
+| Security and Privacy | Aspek keamanan dan privasi dalam pencarian data. | Menggunakan parameter query untuk mengurangi risiko SQL Injection dan membatasi akses data sesuai kebutuhan. |
 
-# Hapus Rekaman
+## Example
 
-    Contoh 1 : Menghapus data berdasarkan alamat
+Contoh memakai tabel `customers` (kolom `name`, `address`) dan `students` (kolom `name`, `age`) yang sudah berisi data.
+
+### Code snippet 1: mencari berdasarkan nama
+
+#### Mencari pelanggan berdasarkan nama
+
+```python
 import mysql.connector
 
 mydb = mysql.connector.connect(
@@ -36,14 +44,22 @@ mydb = mysql.connector.connect(
 
 mycursor = mydb.cursor()
 
-sql = "DELETE FROM customers WHERE address = 'Mountain 21'"
-mycursor.execute(sql)
+sql = "SELECT * FROM customers WHERE name = %s"
+val = ("Rani",)
 
-mydb.commit()
+mycursor.execute(sql, val)
 
-print(mycursor.rowcount, "record(s) deleted")
+for data in mycursor.fetchall():
+    print(data)
 
-    Contoh 2 : Menghapus data berdasarkan nama
+mydb.close()
+```
+
+### Code snippet 2: mencari berdasarkan alamat
+
+#### Mencari pelanggan berdasarkan alamat
+
+```python
 import mysql.connector
 
 mydb = mysql.connector.connect(
@@ -55,14 +71,22 @@ mydb = mysql.connector.connect(
 
 mycursor = mydb.cursor()
 
-sql = "DELETE FROM customers WHERE name = 'John'"
-mycursor.execute(sql)
+sql = "SELECT * FROM customers WHERE address = %s"
+val = ("Jakarta",)
 
-mydb.commit()
+mycursor.execute(sql, val)
 
-print(mycursor.rowcount, "record(s) deleted")
+for data in mycursor.fetchall():
+    print(data)
 
-    Contoh 3 : Menghapus data dengan kondisi alamat tertentu 
+mydb.close()
+```
+
+### Code snippet 3: operator lebih besar dan lebih kecil
+
+#### Mencari data menggunakan operator lebih besar
+
+```python
 import mysql.connector
 
 mydb = mysql.connector.connect(
@@ -74,14 +98,20 @@ mydb = mysql.connector.connect(
 
 mycursor = mydb.cursor()
 
-sql = "DELETE FROM customers WHERE address = 'Park Lane 38'"
-mycursor.execute(sql)
+sql = "SELECT * FROM students WHERE age > %s"
+val = (20,)
 
-mydb.commit()
+mycursor.execute(sql, val)
 
-print(mycursor.rowcount, "record(s) deleted")
+for data in mycursor.fetchall():
+    print(data)
 
-    Contoh 4 : Menghapus data berdasarkan nama lainnya
+mydb.close()
+```
+
+#### Mencari data menggunakan operator lebih kecil
+
+```python
 import mysql.connector
 
 mydb = mysql.connector.connect(
@@ -93,14 +123,22 @@ mydb = mysql.connector.connect(
 
 mycursor = mydb.cursor()
 
-sql = "DELETE FROM customers WHERE name = 'Peter'"
-mycursor.execute(sql)
+sql = "SELECT * FROM students WHERE age < %s"
+val = (20,)
 
-mydb.commit()
+mycursor.execute(sql, val)
 
-print(mycursor.rowcount, "record(s) deleted")
+for data in mycursor.fetchall():
+    print(data)
 
-    Contoh 5 : Mednghapus data dan nama sesuai alamat
+mydb.close()
+```
+
+### Code snippet 4: operator tidak sama dengan
+
+#### Mencari data menggunakan operator tidak sama dengan
+
+```python
 import mysql.connector
 
 mydb = mysql.connector.connect(
@@ -112,20 +150,22 @@ mydb = mysql.connector.connect(
 
 mycursor = mydb.cursor()
 
-sql = """
-DELETE FROM customers
-WHERE name = 'John' AND address = 'Mountain 21'
-"""
+sql = "SELECT * FROM customers WHERE address != %s"
+val = ("Jakarta",)
 
-mycursor.execute(sql)
+mycursor.execute(sql, val)
 
-mydb.commit()
+for data in mycursor.fetchall():
+    print(data)
 
-print(mycursor.rowcount, "record(s) deleted")
+mydb.close()
+```
 
-# Mencegah SQL Injection
+### Code snippet 5: operator AND dan OR
 
-    Contoh 1 : Menghapus data berdasarkan alamat
+#### Mencari berdasarkan nama dan alamat dengan AND
+
+```python
 import mysql.connector
 
 mydb = mysql.connector.connect(
@@ -137,16 +177,20 @@ mydb = mysql.connector.connect(
 
 mycursor = mydb.cursor()
 
-sql = "DELETE FROM customers WHERE address = %s"
-adr = ("Yellow Garden 2",)
+sql = "SELECT * FROM customers WHERE name = %s AND address = %s"
+val = ("Rani", "Jakarta")
 
-mycursor.execute(sql, adr)
+mycursor.execute(sql, val)
 
-mydb.commit()
+for data in mycursor.fetchall():
+    print(data)
 
-print(mycursor.rowcount, "record(s) deleted")
+mydb.close()
+```
 
-    Contoh 2 : Menghapus data berdasasrkan nama
+#### Mencari berdasarkan dua alamat dengan OR
+
+```python
 import mysql.connector
 
 mydb = mysql.connector.connect(
@@ -158,82 +202,46 @@ mydb = mysql.connector.connect(
 
 mycursor = mydb.cursor()
 
-sql = "DELETE FROM customers WHERE name = %s"
-nama = ("John",)
+sql = "SELECT * FROM customers WHERE address = %s OR address = %s"
+val = ("Jakarta", "Bogor")
 
-mycursor.execute(sql, nama)
+mycursor.execute(sql, val)
 
-mydb.commit()
+for data in mycursor.fetchall():
+    print(data)
 
-print(mycursor.rowcount, "record(s) deleted")
+mydb.close()
+```
 
-    Contoh 3 : DMenghapus data berdasarkan data lainnya
-import mysql.connector
+## Security and Privacy
 
-mydb = mysql.connector.connect(
-    host="localhost",
-    user="yourusername",
-    password="yourpassword",
-    database="mydatabase"
-)
+- Gunakan parameter %s untuk nilai dari pengguna, jangan menggabungkannya langsung ke teks SQL.
+- Berikan hak SELECT saja kepada akun yang hanya perlu membaca data.
+- Jangan menyimpan password database langsung di dalam kode yang dibagikan.
+- Batasi data pribadi yang ditampilkan sesuai kebutuhan.
 
-mycursor = mydb.cursor()
+## Technical Summary
 
-sql = "DELETE FROM customers WHERE address = %s"
-alamat = ("Park Lane 38",)
+Pengambilan data berdasarkan kondisi menggunakan perintah SQL WHERE melalui MySQL Connector. Kondisi pencarian dapat menggunakan operator perbandingan seperti =, >, <, dan !=, serta operator logika AND dan OR untuk menggabungkan beberapa kondisi. Parameter %s digunakan untuk memasukkan nilai ke dalam query secara lebih aman.
 
-mycursor.execute(sql, alamat)
+## Spesifications
 
-mydb.commit()
+- Bahasa pemrograman: Python 3
+- Pustaka: MySQL Connector/Python
+- Database: MySQL Server
+- Kebutuhan: server MySQL aktif, database `mydatabase`, serta tabel `customers` dan `students`
 
-print(mycursor.rowcount, "record(s) deleted")
+## Compability
 
-    Contoh 4 : Menghapus data berdasarkan nama dan alamat
-import mysql.connector
+| Teknologi | Kompatibilitas | Keterangan |
+|---|---|---|
+| Python | Didukung | Menjalankan perintah pencarian. |
+| MySQL Connector/Python | Didukung | Menghubungkan program dengan database. |
+| MySQL Server | Didukung | Memproses kondisi dan mengembalikan data. |
+| MySQL Workbench | Didukung | Melihat hasil pencarian. |
 
-mydb = mysql.connector.connect(
-    host="localhost",
-    user="yourusername",
-    password="yourpassword",
-    database="mydatabase"
-)
+## Reference
 
-mycursor = mydb.cursor()
-
-sql = "DELETE FROM customers WHERE name = %s AND address = %s"
-data = ("John", "Mountain 21")
-
-mycursor.execute(sql, data)
-
-mydb.commit()
-
-print(mycursor.rowcount, "record(s) deleted")
-
-    Contoh 5 : Menghapus data berdasarkan alamat menggunakan input
-import mysql.connector
-
-mydb = mysql.connector.connect(
-    host="localhost",
-    user="yourusername",
-    password="yourpassword",
-    database="mydatabase"
-)
-
-mycursor = mydb.cursor()
-
-alamat = input("Masukkan alamat: ")
-
-sql = "DELETE FROM customers WHERE address = %s"
-
-mycursor.execute(sql, (alamat,))
-
-mydb.commit()
-
-print(mycursor.rowcount, "record(s) deleted")
-
-# Technical Summary
-Perintah DELETE FROM digunakan untuk menghapus data dari tabel MySQL berdasarkan kondisi tertentu. Dalam Python, perintah dijalankan menggunakan execute() dan perubahan disimpan menggunakan commit(). Atribut rowcount dapat digunakan untuk mengetahui jumlah data yang terhapus. Penggunaan placeholder %s membantu melindungi query dari SQL Injection.
-# Compatibility
-Perintah DELETE FROM dapat digunakan melalui Python dengan bantuan MySQL Connector. Perintah ini kompatibel dengan database MySQL dan dapat digabungkan dengan klausa WHERE untuk menentukan data yang ingin dihapus. Placeholder %s juga didukung oleh MySQL Connector untuk pengolahan nilai query secara lebih aman.
-# References
-https://www.w3schools.com/python/python_mysql_delete.asp
+- Oracle. (n.d.). *MySQL Connector/Python developer guide*. https://dev.mysql.com/doc/connector-python/en/
+- Oracle. (n.d.). *SELECT statement*. MySQL. https://dev.mysql.com/doc/refman/8.4/en/select.html
+- W3Schools. (n.d.). *Python MySQL where*. https://www.w3schools.com/python/python_mysql_where.asp
