@@ -1,5 +1,5 @@
 ---
-date: 2026-12-29
+date: 2026-12-29T13:39+07:00
 title: "python-dsa-bubble-sort"
 group: "DSA"
 sorts: 246
@@ -184,7 +184,10 @@ None
 ## Spesifications
 None
 ## Compability
-Basic Desktop Computer
+|Komponen|Keterangan|
+|---|---|
+|perangkat|Basic Desktop Computer (Windows, macOS, Linux)|
+|runtime|python 3.x|
 
 ## Reference
 - W3Schools. (n.d.). Python - Bubble Sort As Part Of DSA .https://www.w3schools.com/python/python_dsa_bubblesort.asp
