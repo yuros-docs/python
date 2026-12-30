@@ -1,236 +1,164 @@
 ---
 date: 2026-12-24T09:00:00+07:00
-title: set
+title: mengakses item set
 group: python sets
-sorts: 67
+sorts: 68
 terms: programming
 owner: tiara sasa sabilah
-description: "membahas pengertian dan cara membuat set di python"
+description: "membahas cara mengakses item set di python"
 ---
 ## General
 
-### Sets
-Set dipakai buat nyimpen beberapa nilai dalam satu variabel. Isinya tidak berurutan, tidak punya indeks, dan tidak boleh ada yang dobel. Isi yang udah ada tidak bisa diganti, tapi kita masih bisa nambah atau hapus isinya.
+### Access Set Items
+Isi set tidak bisa diambil pakai indeks atau key. Jadi caranya pakai perulangan `for`, atau dicek dulu ada atau tidaknya pakai `in` sama `not in`.
 
 ## Attribute
 | Fungsi/Perintah | Pengertian |
 |---|---|
-| `{}` | Membuat set yang ada isinya |
-| `set()` | Membuat set, termasuk set kosong |
-| `len()` | Menghitung jumlah item |
-| `type()` | Melihat tipe data |
+| `for` | Membaca item satu per satu |
+| `in` | Mengecek item ada di dalam set |
+| `not in` | Mengecek item tidak ada di dalam set |
 
 ## Example
-### Example 1: Membuat Set
-Set ditulisnya pakai kurung kurawal `{}`.
+### Example 1: Loop Item Set
+Isi set tidak bisa diambil pakai indeks, tapi bisa dibaca satu-satu pakai `for`.
 
 ```python
 thisset = {"apple", "banana", "cherry"}
-print(thisset)
+for x in thisset:
+    print(x)
 ```
 
 **Example 1.1**
 
 ```python
-angka = {1, 2, 3}
-print(angka)
+for a in {1, 2, 3}:
+    print(a)
 ```
 
 **Example 1.2**
 
 ```python
-hewan = {"kucing", "ikan"}
-print(hewan)
+for h in {"kucing", "ikan"}:
+    print("Hewan:", h)
 ```
 
 **Example 1.3**
 
 ```python
-huruf = {"a", "b", "c"}
-print(huruf)
+for n in {10, 20}:
+    print(n * 2)
 ```
 
 **Example 1.4**
 
 ```python
-nilai = {70.5, 80.0}
-print(nilai)
+total = 0
+for n in {5, 15, 25}:
+    total += n
+print(total)
 ```
 
 **Example 1.5**
 
 ```python
-hari = {"Senin", "Selasa"}
-print("Senin" in hari)
+for k in sorted({"c", "a", "b"}):
+    print(k)  # tampil berurutan
 ```
 
-### Example 2: Tidak Boleh Duplikat
-Kalau ada nilai yang sama, yang disimpan cuma satu.
+### Example 2: Cek Item dengan in
+`in` hasilnya `True` kalau nilainya ada di dalam set.
 
 ```python
-thisset = {"apple", "banana", "cherry", "apple"}
-print(thisset)
+thisset = {"apple", "banana", "cherry"}
+print("banana" in thisset)
 ```
 
 **Example 2.1**
 
 ```python
-angka = {1, 1, 2, 2}
-print(angka)
+print(2 in {1, 2, 3})
 ```
 
 **Example 2.2**
 
 ```python
-nama = {"Andi", "Andi"}
-print(len(nama))
+print("apel" in {"jeruk", "melon"})
 ```
 
 **Example 2.3**
 
 ```python
-data = [5, 5, 6]
-print(set(data))
+hari = {"Sabtu", "Minggu"}
+if "Minggu" in hari:
+    print("Libur")
 ```
 
 **Example 2.4**
 
 ```python
-print({True, 1, 2})  # True dan 1 dianggap sama
+vokal = {"a", "i", "u", "e", "o"}
+print("b" in vokal)
 ```
 
 **Example 2.5**
 
 ```python
-print({False, 0})  # False dan 0 dianggap sama
+nama = {"Andi", "Sari"}
+cari = "Sari"
+print(cari in nama)
 ```
 
-### Example 3: Panjang Set
-`len()` dipakai buat ngitung jumlah isinya.
+### Example 3: Cek Item dengan not in
+`not in` hasilnya `True` kalau nilainya tidak ada di dalam set.
 
 ```python
 thisset = {"apple", "banana", "cherry"}
-print(len(thisset))
+print("banana" not in thisset)
 ```
 
 **Example 3.1**
 
 ```python
-print(len({1, 2, 3, 4}))
+print(5 not in {1, 2, 3})
 ```
 
 **Example 3.2**
 
 ```python
-print(len({"a"}))
+print("kopi" not in {"teh", "kopi"})
 ```
 
 **Example 3.3**
 
 ```python
-kosong = set()
-print(len(kosong))
+daftar = {"Andi"}
+if "Budi" not in daftar:
+    print("Budi belum terdaftar")
 ```
 
 **Example 3.4**
 
 ```python
-print(len({9, 9, 9}))
+angka = {2, 4, 6}
+print(3 not in angka)
 ```
 
 **Example 3.5**
 
 ```python
-print(len(set("banana")))
-```
-
-### Example 4: Tipe Data dalam Set
-Set bisa diisi macam-macam tipe data, asalkan tipenya *hashable*, contohnya teks, angka, sama tuple.
-
-```python
-set1 = {"abc", 34, True, 40, "male"}
-print(set1)
-print(type(set1))
-```
-
-**Example 4.1**
-
-```python
-print({"apel", "jeruk"})
-```
-
-**Example 4.2**
-
-```python
-print({1, 5, 7})
-```
-
-**Example 4.3**
-
-```python
-print({True, False})
-```
-
-**Example 4.4**
-
-```python
-print({(1, 2), (3, 4)})  # tuple boleh
-```
-
-**Example 4.5**
-
-```python
-print({"Sari", 17, 3.5})
-```
-
-### Example 5: Constructor set()
-Set juga bisa dibuat pakai `set()`. Kalau mau bikin set kosong harus pakai `set()`, soalnya `{}` itu dianggap dictionary.
-
-```python
-thisset = set(("apple", "banana", "cherry"))
-print(thisset)
-```
-
-**Example 5.1**
-
-```python
-print(set([1, 2, 3]))
-```
-
-**Example 5.2**
-
-```python
-print(set("halo"))
-```
-
-**Example 5.3**
-
-```python
-print(set(range(5)))
-```
-
-**Example 5.4**
-
-```python
-kosong = set()
-print(type(kosong))
-```
-
-**Example 5.5**
-
-```python
-t = ("x", "y", "x")
-print(set(t))
+warna = {"merah"}
+print("Merah" not in warna)  # huruf besar kecil dibedakan
 ```
 
 ## Security and Privacy
-Tidak ada dampak khusus, cuma perlu diingat set itu tidak mengacak data.
+Tidak ada dampak khusus.
 
 ## Technical Summary
-mengecek suatu nilai ada di dalam set itu rata-rata waktunya O(1), urutan tampilan isi set bisa beda-beda.
+Kalau baca semua isi set pakai perulangan waktunya O(n), tapi kalau cuma ngecek pakai `in` rata-rata O(1).
 
 ## Spesifications
-Set itu tipe data bawaan Python.
+`in` sama `not in` itu operator buat ngecek keanggotaan di Python.
 
 ## Compability
 
@@ -239,4 +167,4 @@ Set itu tipe data bawaan Python.
 | Python 3 | Semua contoh kode bisa dijalankan |
 
 ## Reference
-W3Schools. (n.d.). *Python sets*. https://www.w3schools.com/python/python_sets.asp
+W3Schools. (n.d.). *Python - Access set items*. https://www.w3schools.com/python/python_sets_access.asp
