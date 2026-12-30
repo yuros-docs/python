@@ -1,23 +1,19 @@
-| Field | Value |
-|---|---|
-| date | 2026-12-27 14:14:00 +0700 |
-| title | Python Intro (Pengenalan Python) |
-| group | Python |
-| sorts | 1 |
-| terms | programming |
-| owner | Muhammad Abdul Aziz |
-| description | Dokumentasi materi Python Intro (Pengenalan Python), mencakup pengertian, konsep utama, atribut penting, dan contoh penerapan dalam Python. |
-
+---
+date: 2026-12-27 14:14:00 +0700
+title: "Python Intro (Pengenalan Python)"
+group: "Python"
+sorts: 1
+terms: "programming"
+owner: Muhammad Abdul Aziz
+description: "Documentation for the "Python Intro" (Introduction to Python) material, covering definitions, key concepts, important attributes, and examples of application in Python"
 ---
 
 ## General
-
 Python adalah bahasa pemrograman tingkat tinggi yang dibuat oleh Guido van Rossum dan pertama kali dirilis pada tahun 1991. Python dikenal memiliki sintaks yang sederhana dan mudah dibaca sehingga cocok dipelajari oleh pemula maupun digunakan dalam pengembangan perangkat lunak.
 
 Python merupakan bahasa yang bersifat interpreted, yaitu kode dijalankan melalui interpreter. Python juga mendukung beberapa gaya pemrograman, seperti prosedural, berorientasi objek, dan fungsional.
 
 Kelebihan Python
-
 - Sintaks relatif sederhana dan mudah dibaca.
 - Dapat digunakan di berbagai sistem operasi, seperti Windows, macOS, dan Linux.
 - Memiliki banyak library yang membantu pekerjaan programmer.
@@ -25,7 +21,6 @@ Kelebihan Python
 - Memiliki komunitas pengguna dan sumber belajar yang luas.
 
 ## Attribute
-
 Kegunaan Python
 
 Python dapat digunakan untuk berbagai kebutuhan, antara lain:
@@ -37,10 +32,10 @@ Python dapat digunakan untuk berbagai kebutuhan, antara lain:
 6. **Kecerdasan buatan:** digunakan dalam pengembangan machine learning dan pengolahan data.
 
 ## Example
-
 Berikut lima potongan kode untuk memperlihatkan penerapan konsep **Python Intro (Pengenalan Python)**.
 
-### Contoh 1 — Menampilkan teks sederhana
+### code snipet 1
+Menampilkan teks sederhana
 
 ```python
 print("Hello, World!")
@@ -53,7 +48,8 @@ print("Hello, World!")
 Hello, World!
 ```
 
-### Contoh 2 — Menampilkan identitas
+### code snipet 2
+Menampilkan identitas
 
 ```python
 nama = "Aziz"
@@ -71,7 +67,8 @@ Nama: Aziz
 Jurusan: Ilmu Perpustakaan
 ```
 
-### Contoh 3 — Melakukan perhitungan
+### code snipet 3
+Melakukan perhitungan
 
 ```python
 panjang = 10
@@ -88,7 +85,8 @@ print("Luas persegi panjang:", luas)
 Luas persegi panjang: 50
 ```
 
-### Contoh 4 — Menampilkan beberapa baris teks
+### code snipet 4
+Menampilkan beberapa baris teks
 
 ```python
 print("Saya sedang belajar Python.")
@@ -105,7 +103,8 @@ Python mudah dipahami.
 Saya ingin terus berlatih.
 ```
 
-### Contoh 5 — Menggunakan Python untuk kondisi sederhana
+### code snipet 5
+Menggunakan Python untuk kondisi sederhana
 
 ```python
 nilai = 85
@@ -124,23 +123,19 @@ Lulus
 ```
 
 ## Security and Privacy
-
 Python adalah bahasa pemrograman tingkat tinggi yang dikenal dengan sintaks sederhana dan mudah dibaca. Python dapat digunakan untuk membuat aplikasi, mengolah data, otomatisasi, pengembangan web, dan kecerdasan buatan.
 
 ## Technical Summary
-
 Python memiliki sintaks yang relatif ringkas, bersifat interpreted, mendukung pemrograman berorientasi objek, dan menyediakan banyak modul serta library. Program Python umumnya disimpan dengan ekstensi `.py` dan dijalankan melalui interpreter Python.
 
-## Specifications
-
+## Spesifications
 - Bahasa: Python
 - Jenis: bahasa pemrograman tingkat tinggi dan interpreted.
 - Berkas program: `.py`
 - Interpreter: Python 3
 - Penggunaan: aplikasi, otomasi, analisis data, web, dan bidang lainnya.
 
-## Compatibility
-
+## Compability
 | Lingkungan / Teknologi | Status Kompatibilitas | Catatan |
 |---|---|---|
 | Windows, macOS, Linux | Didukung | Tersedia interpreter Python 3 |
@@ -148,6 +143,5 @@ Python memiliki sintaks yang relatif ringkas, bersifat interpreted, mendukung pe
 | Library pihak ketiga | Bergantung versi | Kompatibilitas mengikuti versi Python & OS |
 
 ## Reference
-
 W3Schools. (n.d.). *Python intro*. https://www.w3schools.com/python/python_intro.asp  
 W3Schools. (n.d.). *Python tutorial*. https://www.w3schools.com/python/default.asp
