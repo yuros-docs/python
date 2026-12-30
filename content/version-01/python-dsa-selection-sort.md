@@ -136,13 +136,11 @@ Tidak ada.
 
 Selection Sort menggunakan dua perulangan (nested loops). Perulangan bagian dalam mencari indeks nilai terkecil, sedangkan perulangan bagian luar menentukan posisi nilai tersebut. 
 
-Pada implementasi yang ditingkatkan, nilai terkecil ditukar dengan nilai pada posisi awal bagian yang belum terurut. Cara ini menghindari operasi penghapusan dan penyisipan elemen yang menyebabkan pergeseran elemen lainnya. 
+Pada implementasi yang ditingkatkan, nilai terkecil ditukar dengan nilai pada posisi awal bagian yang belum terurut. Cara ini untuk menghinar operasi penghapusan dan penyisipan elemen yang menyebabkan pergeseran elemen lainnya. 
+Time Complexity: O(n²)
 
-Time Complexity: O(n²).
 
-
-## Spesification
-
+## Specification
 - Menggunakan list Python sebagai tempat penyimpanan data.
 - Membandingkan nilai untuk menemukan nilai terkecil.
 - Menggunakan indeks untuk menentukan posisi nilai.
@@ -150,9 +148,17 @@ Time Complexity: O(n²).
 
 ## Compability
 
-Dapat digunakan pada Python yang mendukung operasi list, perulangan for, fungsi range(), dan pertukaran nilai.
+| Teknologi / Komponen | Hubungan dengan Selection Sort | Keterangan |
+|---|---|---|
+| Python | Bahasa pemrograman | Digunakan untuk menerapkan algoritma Selection Sort. |
+| Python List | Struktur data | Menyimpan kumpulan elemen yang akan diurutkan. |
+| len() | Fungsi bawaan python | Digunakan untuk mengetahui jumlah elemen dalam list. |
+| range() | Fungsi bawaan python | Menghasilkan urutan indeks untuk mengatur proses perulangan. |
+| Nested Loop | Struktur perulangan | Digunakan untuk mencari nilai terkecil pada bagian list yang belum terurut. |
+| pop() | Metode list | Menghapus dan mengambil elemen dari indeks tertentu. |
+| insert() | Metode list | Menyisipkan elemen pada posisi indeks tertentu. |
+| Swap | Operasi pertukaran nilai | Menukar posisi dua elemen untuk menempatkan nilai terkecil pada posisi yang sesuai. |
 
 ## Reference
 
-1. W3Schools - Selection Sort with Python
-   https://www.w3schools.com/python/python_dsa_selectionsort.asp
+- W3Schools. (n.d.). Selection sort with Python. https://www.w3schools.com/python/python_dsa_selectionsort.asp
