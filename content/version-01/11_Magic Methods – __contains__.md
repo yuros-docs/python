@@ -47,6 +47,71 @@ print("Emil" in c1)
 ```text
 True
 ```
+### 2. Contoh penggunaan `__contains__()`
+class Buah:
+    def __init__(self, daftar_buah):
+        self.daftar_buah = daftar_buah
+
+    def __contains__(self, nama):
+        return nama in self.daftar_buah
+
+b1 = Buah(["Apel", "Jeruk", "Mangga"])
+
+print("Apel" in b1)
+print("Durian" in b1)
+output
+True
+False
+
+### 3. Contoh penggunaan `__contains__()`
+class MataKuliah:
+    def __init__(self, daftar):
+        self.daftar = daftar
+
+    def __contains__(self, matkul):
+        return matkul in self.daftar
+
+m1 = MataKuliah(["Pemrograman Python", "Basis Data", "Jaringan Komputer"])
+
+print("Basis Data" in m1)
+print("Matematika" in m1)
+
+output
+True
+False
+
+### 4. Contoh penggunaan `__contains__()`
+class Angka:
+    def __init__(self, daftar_angka):
+        self.daftar_angka = daftar_angka
+
+    def __contains__(self, angka):
+        return angka in self.daftar_angka
+
+a1 = Angka([10, 20, 30, 40, 50])
+
+print(30 in a1)
+print(60 in a1)
+output 
+True
+False
+
+### 4. Contoh penggunaan `__contains__()`
+class Siswa:
+    def __init__(self, nama_siswa):
+        self.nama_siswa = nama_siswa
+
+    def __contains__(self, nama):
+        return nama in self.nama_siswa
+
+s1 = Siswa(["Nadine", "Alya", "Putri", "Dinda"])
+
+print("Nadine" in s1)
+print("Rina" in s1)
+
+output
+True
+False
 
 **Penjelasan kode:**
 
@@ -103,7 +168,7 @@ Materi sumber tidak membahas aspek keamanan dan privasi secara khusus. Oleh kare
 - Jika nama ditemukan, hasil pemeriksaan pada contoh adalah `True`.
 - Tanpa method tersebut, penggunaan operator `in` pada objek `Company` seperti contoh W3Schools akan menghasilkan error.
 
-## Specifications
+## Spesifications
 
 | Aspek | Keterangan |
 |---|---|
@@ -116,10 +181,10 @@ Materi sumber tidak membahas aspek keamanan dan privasi secara khusus. Oleh kare
 | Hasil pemeriksaan | `True` atau `False` |
 | Class pada contoh | `Company` |
 
-## Compatibility
+## Compability
 
 Materi sumber tidak mencantumkan versi Python atau informasi kompatibilitas secara khusus. Dengan demikian, versi kompatibilitas tidak ditentukan dalam dokumen ini.
 
 ## Reference (APA Style)
 
-W3Schools. (n.d.). *Python __contains__() method*. https://www.w3schools.com/python/ref_keyword_in.asp
+W3Schools. (n.d.). Python Magic Method __contains__(). W3Schools. https://www.w3schools.com/python/python_magic_contains.asp
