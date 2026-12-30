@@ -1,5 +1,5 @@
 ---
-date: 2026-12-28 10:23:00 +0700
+date: 2026-12-28T10:23:00+07:00
 title: turtle text
 group: python turtle
 sorts: 8
@@ -22,29 +22,34 @@ Gerakkan turtle dengan penup() dan goto(), lalu tulis teks di atas gambar. Cara 
 Gunakan clear() untuk menghapus semua yang sudah digambar dan ditulis oleh turtle. Setelah itu, kamu bisa menulis teks baru. Jadi clear() tidak memindahkan turtle. Gunakan ini saat teks perlu diubah seperti skor dalam permainan.
 
 ## Attribute  
-Contoh code dalam materi turtle shapes di W3Schools  
+Contoh code dalam materi turtle text di W3Schools  
 
 1. Tulisan teks: Menulis beberapa teks
 
+``` python
    import turtle
 
    t = turtle.Turtle()  
    t.write("Hello!")  
 
    turtle.done()
+```
 
 2. Font dan ukuran: Menulis teks dengan font yang lebih besar
 
+``` python
    import turtle
 
    t = turtle.Turtle()  
    t.write("Hello!",  
            font=("Arial", 24, "normal"))  
 
-   turtle.done()
+   turtle.done()  
+```
 
 3. Ratakan teks: Memusatkan teks di atas turtle
 
+``` python
    import turtle  
 
    t = turtle.Turtle()  
@@ -52,10 +57,12 @@ Contoh code dalam materi turtle shapes di W3Schools
    t.write("Hello!", align="center",  
            font=("Arial", 24, "bold"))  
 
-   turtle.done()
+   turtle.done()  
+```
 
 4. Beri label pada gambar: Menulis sebuah kata di dalam lingkaran
 
+``` python
    import turtle
 
    t = turtle.Turtle()  
@@ -71,10 +78,12 @@ Contoh code dalam materi turtle shapes di W3Schools
            font=("Arial", 16, "bold"))  
    t.hideturtle()
 
-   turtle.done()
+   turtle.done()  
+```
 
 5. Ubah teks: Teks "Ready" dengan "Go!"
 
+``` python
    import turtle
 
    t = turtle.Turtle()  
@@ -86,33 +95,39 @@ Contoh code dalam materi turtle shapes di W3Schools
            font=("Arial", 24, "bold"))  
 
    turtle.done()
+```
 
 ## Example
 
 ###  code snipet 1
 - Tulisan teks: Menulis beberapa teks
 
+``` python
    import turtle
 
    t = turtle.Turtle()  
    t.write("Password Berhasil")  
 
-   turtle.done()
+   turtle.done()  
+```
 
 ###  code snipet 2
 - Font dan ukuran: Menulis teks dengan font yang lebih kecil
 
+``` python
    import turtle
 
    t = turtle.Turtle()  
    t.write("Password Berhasil",  
            font=("Arial", 5, "bold"))  
 
-   turtle.done()
+   turtle.done()  
+```
   
 ###  code snipet 3
 - Ratakan teks: Memusatkan teks di kiri turtle
 
+``` python
    import turtle  
 
    t = turtle.Turtle()  
@@ -121,11 +136,12 @@ Contoh code dalam materi turtle shapes di W3Schools
            font=("Arial", 5, "bold"))  
 
    turtle.done()
-
+```
 
 ###  code snipet 4
 - Beri label pada gambar: Menulis sebuah kata di dalam kotak
 
+``` python
    import turtle
 
    t = turtle.Turtle()  
@@ -144,10 +160,12 @@ Contoh code dalam materi turtle shapes di W3Schools
    t.hideturtle()
 
    turtle.done()
+```
 
 ###  code snipet 5 
 - Ubah teks: Teks "Password Berhasil" dengan "Berhasil"
 
+``` python
    import turtle
 
    t = turtle.Turtle()  
@@ -159,6 +177,7 @@ Contoh code dalam materi turtle shapes di W3Schools
            font=("Arial", 5, "bold"))  
 
    turtle.done()
+```
 
 ## Security and Privacy
 
@@ -182,7 +201,7 @@ Modul turtle masuk ke dalam bagian dari pustaka standar python dan menggunakan t
 | **Sistem Operasi** | **Dukungan** | **Catatan** | 
 |---|---|---|
 | Windows | Mendukung | Tkinter disertakan pada installer python.org |
-| MacOS | Mendukung | Tkinter disertakan pada installer pythom.org | 
+| MacOS | Mendukung | Tkinter disertakan pada installer python.org | 
 | Linux | Mendukung | Beberapa distribusi lain mengemas tkinter secara terpisah | 
 
 ## Reference
