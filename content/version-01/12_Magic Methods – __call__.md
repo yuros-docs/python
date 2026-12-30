@@ -128,7 +128,7 @@ Materi sumber tidak membahas aspek keamanan dan privasi secara khusus. Oleh kare
 - Setiap kali objek dipanggil, nilai `clicks` bertambah 1.
 - Objek dapat mempertahankan nilai atau kondisinya di antara setiap pemanggilan.
 
-## Specifications
+## Spesifications
 
 | Aspek | Keterangan |
 |---|---|
@@ -143,10 +143,10 @@ Materi sumber tidak membahas aspek keamanan dan privasi secara khusus. Oleh kare
 | Nilai output | `1`, `2`, `3` |
 | Nilai yang dikembalikan | Jumlah pemanggilan objek |
 
-## Compatibility
+## Compability
 
 Materi sumber tidak mencantumkan versi Python atau informasi kompatibilitas secara khusus. Dengan demikian, versi kompatibilitas tidak ditentukan dalam dokumen ini.
 
 ## Reference (APA Style)
 
-W3Schools. (n.d.). *Python __call__() method*. W3Schools.
+- W3Schools. (n.d.). Python Magic Method __call__(). https://www.w3schools.com/python/python_magic_call.asp
