@@ -4,7 +4,7 @@ title: "Matplotlib Line"
 group: "matplotlib"
 sorts: 450
 terms: "programing"
-owner: your name
+owner: Ahmad Faqih
 description: "How to change line style, color, and width, and draw multiple lines with Matplotlib"
 ---
 
