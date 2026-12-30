@@ -36,8 +36,8 @@ Boolean Values (`True` dan `False`)
 Contoh penggunaan Comparison Operators dalam Python meliputi perbandingan dua nilai menggunakan operator sama dengan, tidak sama dengan, lebih besar dari, lebih kecil dari, serta operator perbandingan berantai (chained comparison) menggunakan kondisi `and`.
 
 ### Code Snipet 1
-
-``x = 10
+```python
+x = 10
 y = 5
 print(x == y)
 print(x != y)
@@ -51,11 +51,12 @@ True
 True
 False
 True
-False``
-
+False
+```
 
 ### Code Snipet 2
-``x = 3
+```python
+x = 3
 y = 7
 print(x == y)
 print(x != y)
@@ -69,32 +70,35 @@ True
 False
 True
 False
-True``
-
+True
+```
 ### Code Snipet 3
-``x = 3
+```python
+x = 3
 print(1 < x < 5)
 print(1 < x and x < 5)
 hasil :
 True
-True``
-
+True
+```
 ### Code Snipet 4
-``x = 12
+```python
+x = 12
 print(5 < x < 10)
 print(5 < x and x < 10)
 hasil :
 False
-False``
-
+False
+```
 ### Code Snipet 5
-``x = 7
+```python
+x = 7
 print(2 < x < 10)
 print(2 < x and x < 10)
 hasil :
 True
-True``
-
+True
+```
 ## Security and Privacy
 Contoh kode tidak menggunakan data pribadi atau informasi sensitif.
 
