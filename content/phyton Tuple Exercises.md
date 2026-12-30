@@ -495,7 +495,7 @@ print((4, 1, 4, 2).index(4, 1))
 Tidak ada dampak khusus.
 
 ## Technical Summary
-Latihannya tentang cara ngambil isi tuple, ngubah, unpacking, perulangan, gabungin, dan metode tuple.
+Latihannya tentang cara ngambil isi tuple, ngubah, unpacking, perulangan, mengabungkan, dan metode tuple.
 
 ## Spesifications
 Tuple itu tipe data bawaan Python.
