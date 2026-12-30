@@ -1,38 +1,38 @@
 ---
 date: 2026-12-30T18:28:00+07:00
 title: "Matplotlib Subplot"
-group: "matplotlib"
-sorts: 454
+group: "Python"
+sorts: 453
 terms: "programing"
-owner: your name
-description: "How to draw several plots in one Matplotlib figure and give them titles"
+owner: Ahmad Faqih
+description: "Cara menggambar beberapa grafik dalam satu figure Matplotlib dan memberinya judul"
 ---
 
 ## General
 
-A figure can hold several plots arranged in a grid. `plt.subplot()` selects one cell of that grid, and the plotting commands that follow draw into it.
+Satu figure dapat memuat beberapa grafik yang disusun dalam kisi. `plt.subplot()` memilih satu sel kisi, lalu perintah plot berikutnya digambar di sel tersebut.
 
 ## Attribute
 
 `plt.subplot(nrows, ncols, index)`
 
-| Argument | Purpose |
+| Argumen | Fungsi |
 |---|---|
-| `nrows` | Number of rows in the grid |
-| `ncols` | Number of columns in the grid |
-| `index` | Position of the plot, starting at 1 and counting left to right, then top to bottom |
+| `nrows` | Jumlah baris kisi |
+| `ncols` | Jumlah kolom kisi |
+| `index` | Posisi grafik, dimulai dari 1 dan dihitung dari kiri ke kanan, lalu atas ke bawah |
 
-| Function | Purpose |
+| Fungsi | Kegunaan |
 |---|---|
-| `plt.title()` | Title of the current plot |
-| `plt.suptitle()` | Title of the whole figure |
-| `plt.tight_layout()` | Adjusts spacing to reduce overlap |
+| `plt.title()` | Judul grafik yang sedang aktif |
+| `plt.suptitle()` | Judul seluruh figure |
+| `plt.tight_layout()` | Mengatur jarak agar tidak bertumpuk |
 
 ## Example
 
-Each snippet runs on its own.
+Setiap potongan kode dapat dijalankan sendiri.
 
-###  Code snippet 1: side by side
+###  Potongan kode 1: bersebelahan
 
 ```python
 import matplotlib.pyplot as plt
@@ -50,7 +50,7 @@ plt.plot(x, y2)
 plt.show()
 ```
 
-###  Code snippet 2: stacked
+###  Potongan kode 2: bertumpuk
 
 ```python
 import matplotlib.pyplot as plt
@@ -68,7 +68,7 @@ plt.plot(x, y2)
 plt.show()
 ```
 
-###  Code snippet 3: six plots
+###  Potongan kode 3: enam grafik
 
 ```python
 import matplotlib.pyplot as plt
@@ -84,7 +84,7 @@ for i in range(1, 7):
 plt.show()
 ```
 
-###  Code snippet 4: title for each plot
+###  Potongan kode 4: judul tiap grafik
 
 ```python
 import matplotlib.pyplot as plt
@@ -96,15 +96,15 @@ y2 = np.array([10, 20, 30, 40])
 
 plt.subplot(1, 2, 1)
 plt.plot(x, y1)
-plt.title("SALES")
+plt.title("PENJUALAN")
 
 plt.subplot(1, 2, 2)
 plt.plot(x, y2)
-plt.title("INCOME")
+plt.title("PENDAPATAN")
 plt.show()
 ```
 
-###  Code snippet 5: figure title
+###  Potongan kode 5: judul figure
 
 ```python
 import matplotlib.pyplot as plt
@@ -116,49 +116,49 @@ y2 = np.array([10, 20, 30, 40])
 
 plt.subplot(1, 2, 1)
 plt.plot(x, y1)
-plt.title("SALES")
+plt.title("PENJUALAN")
 
 plt.subplot(1, 2, 2)
 plt.plot(x, y2)
-plt.title("INCOME")
+plt.title("PENDAPATAN")
 
-plt.suptitle("MY SHOP")
+plt.suptitle("TOKO SAYA")
 plt.tight_layout()
 plt.show()
 ```
 
 ## Security and Privacy
 
-- A multi-plot figure can combine datasets that reveal more together than separately. Review the whole figure before sharing it.
-- Remove or anonymize confidential values, such as sales and income, when the audience is not authorized to see them.
+- Figure berisi banyak grafik dapat menggabungkan data yang mengungkap lebih banyak hal daripada jika terpisah. Tinjau seluruh figure sebelum dibagikan.
+- Hapus atau anonimkan nilai rahasia, seperti penjualan dan pendapatan, jika penerimanya tidak berwenang melihatnya.
 
 ## Technical Summary
 
-- `plt.subplot()` returns an `Axes` object for the selected cell.
-- `plt.subplot(121)` is shorthand for `plt.subplot(1, 2, 1)` and works when each number is below 10.
-- To create the whole grid at once, use `fig, axes = plt.subplots(nrows, ncols)`.
-- `sharex` and `sharey` let plots use the same axis scale.
+- `plt.subplot()` mengembalikan objek `Axes` untuk sel yang dipilih.
+- `plt.subplot(121)` adalah bentuk singkat `plt.subplot(1, 2, 1)` dan berlaku jika tiap angka kurang dari 10.
+- Untuk membuat seluruh kisi sekaligus, gunakan `fig, axes = plt.subplots(nrows, ncols)`.
+- `sharex` dan `sharey` membuat grafik memakai skala sumbu yang sama.
 
 ## Specifications
 
-| Item | Detail |
+| Item | Keterangan |
 |---|---|
-| Language | Python 3.11 or later (for Matplotlib 3.11) |
-| Library | Matplotlib 3.11 |
-| Main module | `matplotlib.pyplot` |
-| Index numbering | Starts at 1 |
+| Bahasa | Python 3.11 atau lebih baru (untuk Matplotlib 3.11) |
+| Pustaka | Matplotlib 3.11 |
+| Modul utama | `matplotlib.pyplot` |
+| Penomoran indeks | Dimulai dari 1 |
 
 ## Compatibility
 
-| Technology | Compatibility | Note |
+| Teknologi | Kompatibilitas | Catatan |
 |---|---|---|
-| NumPy | Yes | Arrays can be plotted directly |
-| pandas | Yes | Pass an `Axes` object with `df.plot(ax=ax)` |
-| Jupyter Notebook | Yes | The figure appears inside the notebook |
-| PNG, PDF, SVG | Yes | All plots in the figure are saved together |
+| NumPy | Ya | Array dapat diplot langsung |
+| pandas | Ya | Berikan objek `Axes` dengan `df.plot(ax=ax)` |
+| Jupyter Notebook | Ya | Figure tampil di dalam notebook |
+| PNG, PDF, SVG | Ya | Semua grafik dalam figure tersimpan bersama |
 
 ## Reference
 
-- Matplotlib Development Team. (n.d.). *matplotlib.pyplot.subplot*. Matplotlib. Retrieved December 30, 2026, from https://matplotlib.org/stable/api/_as_gen/matplotlib.pyplot.subplot.html
-- Matplotlib Development Team. (n.d.). *matplotlib.pyplot.suptitle*. Matplotlib. Retrieved December 30, 2026, from https://matplotlib.org/stable/api/_as_gen/matplotlib.pyplot.suptitle.html
-- W3Schools. (n.d.). *Matplotlib subplot*. Retrieved December 30, 2026, from https://www.w3schools.com/python/matplotlib_subplot.asp
+- Matplotlib Development Team. (t.t.). *matplotlib.pyplot.subplot*. Matplotlib. Diakses 30 Desember 2026, dari https://matplotlib.org/stable/api/_as_gen/matplotlib.pyplot.subplot.html
+- Matplotlib Development Team. (t.t.). *matplotlib.pyplot.suptitle*. Matplotlib. Diakses 30 Desember 2026, dari https://matplotlib.org/stable/api/_as_gen/matplotlib.pyplot.suptitle.html
+- W3Schools. (t.t.). *Matplotlib subplot*. Diakses 30 Desember 2026, dari https://www.w3schools.com/python/matplotlib_subplot.asp
