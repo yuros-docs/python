@@ -30,37 +30,41 @@ Boolean Values (True dan False)
 Contoh penggunaan Python Logical Operators dalam Python meliputi penggabungan dan pembalikan hasil pernyataan bersyarat menggunakan operator `and`, `or`, dan `not`.
 
 ### Code Snipet 1
-
-``x = 5
+```python
+x = 5
 print(x > 0 and x < 10)
 hasil :
-True``
-
+True
+```
 
 ### Code Snipet 2
-``x = 5
+```python
+x = 5
 print(x < 5 or x > 10)
 hasil :
-False``
-
+False
+```
 ### Code Snipet 3
-``x = 5
+```python
+x = 5
 print(not(x > 3 and x < 10))
 hasil :
-False``
-
+False
+```
 ### Code Snipet 4
-``x = 8
+```python
+x = 8
 print(x > 5 and x < 10)
 hasil :
-True``
-
+True
+```
 ### Code Snipet 5
-``x = 12
+```python
+x = 12
 print(not(x < 5 or x > 10))
 hasil :
-False``
-
+False
+```
 ## Security and Privacy
 Contoh kode tidak menggunakan data pribadi atau informasi sensitif.
 
