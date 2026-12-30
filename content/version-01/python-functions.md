@@ -1,11 +1,11 @@
 ---
 date: 2026-12-29T09:00:00+07:00
-title: Functions
-group: Python
+title: "Functions"
+group: "Python"
 sorts: 1
-terms: database
-owner: Renayla Nawwaf Putri Marenda
-description: Dasar pembuatan dan pemanggilan fungsi di Python
+terms: "programming"
+owner: "Renayla Nawwaf Putri Marenda"
+description: "Dasar pembuatan dan pemanggilan fungsi di Python"
 ---
 
 ---
