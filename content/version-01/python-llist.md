@@ -1,5 +1,5 @@
 ---
-date: 2026-12-30 08:00:00 +0700
+date: 2026-12-30T08:00:00+07:00
 title: python-lists
 group: Python-lists
 sorts: 1
@@ -56,28 +56,35 @@ Contoh berikut menunjukkan pembuatan List, penggunaan item duplikat, fungsi `len
 
 ### Code Snipet 1
 
-``buah = ["apel", "pisang", "ceri"]
+```python
+buah = ["apel", "pisang", "ceri"]
 print(buah) 
 Hasil: text
-['apel', 'pisang', 'ceri']``
+['apel', 'pisang', 'ceri']
+``` 
 
 ### Code Snipet 2
 
-``buah = ["apel", "pisang", "ceri", "apel"]
+```python
+buah = ["apel", "pisang", "ceri", "apel"]
 print(buah)
 Hasil: text
-['apel', 'pisang', 'ceri', 'apel']``
+['apel', 'pisang', 'ceri', 'apel']
+```
 
 ### Code Snipet 3
 
-``buah = ["apel", "pisang", "ceri"]
+```python
+buah = ["apel", "pisang", "ceri"]
 print(len(buah))
 Hasil:text
-3``
+3
+```
 
 ### Code Snipet 4
 
-``daftar1 = ["apel", "pisang", "ceri"]
+```python
+daftar1 = ["apel", "pisang", "ceri"]
 daftar2 = [1, 5, 7, 9, 3]
 daftar3 = [True, False, False]
 print(daftar1)
@@ -86,29 +93,30 @@ print(daftar3)
 Hasil: text
 ['apel', 'pisang', 'ceri']
 [1, 5, 7, 9, 3]
-[True, False, False]``
+[True, False, False]
+```
 
 ### Code Snipet 5
-
-``daftar = ["abc", 34, True, 40, "laki-laki"]
+```python
+daftar = ["abc", 34, True, 40, "laki-laki"]
 print(daftar)
 Hasil: text
-['abc', 34, True, 40, 'laki-laki']``
-
+['abc', 34, True, 40, 'laki-laki']
+```
 ### Code Snipet 6
-
-``daftar = ["apel", "pisang", "ceri"]
+```python
+daftar = ["apel", "pisang", "ceri"]
 print(type(daftar))
 Hasil: text
-<class 'list'>``
-
+<class 'list'>
+```
 ### Code Snipet 7
-
-``daftar = list(("apel", "pisang", "ceri"))
+```python
+daftar = list(("apel", "pisang", "ceri"))
 print(daftar)
 Hasil:text
-['apel', 'pisang', 'ceri']``
-
+['apel', 'pisang', 'ceri']
+```
 ## Security and Privacy
 Contoh kode hanya menggunakan data berupa nama buah, hewan, warna, benda, dan angka. Tidak menggunakan data pribadi atau informasi sensitif.
 
