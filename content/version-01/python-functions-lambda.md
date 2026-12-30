@@ -1,11 +1,11 @@
 ---
 date: 2026-12-29T09:00:00+07:00
-title: Functions – Lambda
-group: Python
+title: "Functions-Lambda"
+group: "Python"
 sorts: 6
-terms: database
-owner: Renayla Nawwaf Putri Marenda
-description: Fungsi singkat tanpa nama
+terms: "programming"
+owner: "Renayla Nawwaf Putri Marenda"
+description: "Fungsi singkat tanpa nama"
 ---
 
 ---
