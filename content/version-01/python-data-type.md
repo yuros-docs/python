@@ -5,8 +5,7 @@ group: "Python Data Types"
 sorts: 19
 terms: "programming"
 owner: ZakiiH
-description: "Latihan singkat mengecek tipe data variabel di Python pakai fungsi type()"
----
+description: "A quick exercise on checking the data type of a variable in Python using the type() function.”
 
 ## General
 Bagian ini isinya latihan praktik dari W3Schools buat ngetes apakah kita sudah bisa membedakan tipe data dasar di Python. Kita cuma diminta bikin beberapa variabel (kayak angka bulat, desimal, teks, daftar/list, sampai pasangan data/dict), lalu mengecek jenisnya pakai perintah `type()`.
@@ -63,4 +62,5 @@ print(type(biodata))
 | Cek Tipe Data | `type(x)` | `typeof x` | Ditulis manual di awal | Di Python tipe data ngikutin isinya |
 
 ## Reference
-- W3Schools - [Python Data Types](https://w3schools.com)
+
+W3Schools. (n.d.). Python data types. w3schools.com
