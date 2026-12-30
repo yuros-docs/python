@@ -17,7 +17,7 @@ description: "Documentation about variables challenge in the python language"
 ## Example
 
 ###  code snipet 1
-    
+```python  
     # Exercises tentang variable
     # Tuliskan 5 kode tentang variables dengan benar lalu dijelaskan dengan comment
 
@@ -36,7 +36,7 @@ description: "Documentation about variables challenge in the python language"
 ###  code snipet 5
     # Exercises tentang Global variabel
     # Tuliskan 5 kode variabel global lalu jelaskan dengan benar
-
+```
 ## Security and Privacy
 
 None
