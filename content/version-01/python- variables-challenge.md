@@ -20,20 +20,26 @@ description: "Documentation about variables challenge in the python language"
 ```python  
     # Exercises tentang variable
     # Tuliskan 5 kode tentang variables dengan benar lalu dijelaskan dengan comment
+```
 
 ###  code snipet 2
+```python
     # Exercises tentang variabel nama
     # Tuliskan 5 kode tentang variables nama dengan benar
+```
 
 ###  code snipet 3
+```python
     # Exercises tentang variabel multiple
     # Tuliskan 5 kode tentang variable multiples dengan benar
+```
 
 ###  code snipet 4
     # Exercises tentang output dari variable
     # Tuliskan 5 kode variable lalu jelaskan outputnya
 
 ###  code snipet 5
+```python
     # Exercises tentang Global variabel
     # Tuliskan 5 kode variabel global lalu jelaskan dengan benar
 ```
