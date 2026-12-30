@@ -1,0 +1,104 @@
+
+---
+date: 2026-12-30T02:10:00+07:00
+title: python-bitwise-operators
+group: bitwise-operators
+sorts: 1
+terms: Documentation
+owner: Eka Resha Agustine
+description: Dokumentasi Python Bitwise Operators yang membahas penggunaan operator bitwise untuk melakukan operasi perbandingan dan manipulasi angka dalam bentuk biner.
+---
+## General 
+
+Operator bitwise digunakan untuk membandingkan dan melakukan operasi pada angka dalam bentuk biner. Python memiliki enam operator bitwise:
+
+| Operator | Nama | Deskripsi | Contoh |
+| :--- | :--- | :--- | :--- |
+| `&` | AND | Mengatur setiap bit menjadi 1 jika kedua bit bernilai 1. | `x & y` |
+| `\|` | OR | Mengatur setiap bit menjadi 1 jika salah satu atau kedua bit bernilai 1. | `x \| y` |
+| `^` | XOR | Mengatur setiap bit menjadi 1 jika hanya salah satu bit yang bernilai 1. | `x ^ y` |
+| `~` | NOT | Membalikkan seluruh bit. | `~x` |
+| `<<` | Zero Fill Left Shift | Menggeser bit ke kiri dengan memasukkan angka nol dari kanan. | `x << 2` |
+| `>>` | Signed Right Shift | Menggeser bit ke kanan dengan mempertahankan bit paling kiri. | `x >> 2` |
+
+## Attribute
+Bitwise Operators  
+AND Operator (`&`)  
+OR Operator (`|`)  
+XOR Operator (`^`)  
+NOT Operator (`~`)  
+Zero Fill Left Shift (`<<`)  
+Signed Right Shift (`>>`)  
+Binary Numbers  
+Bit Manipulation
+
+## Example
+Contoh penggunaan Python Bitwise Operators dalam Python meliputi operasi AND, OR, dan XOR untuk membandingkan setiap bit dari dua angka biner serta menghasilkan nilai dalam bentuk desimal.
+
+### Code Snipet 1
+```python
+print(6 | 3) 
+hasil : 2 
+```
+
+### Code Snipet 2
+```python
+print(6 ^ 3) 
+hasil : 
+```
+### Code Snipet 3
+```python
+x = 6
+y = 3
+print(x & y)
+hasil : 2
+```
+### Code Snipet 4
+```python
+x = 6
+y = 3
+print(x | y)
+print(x ^ y) 
+hasil : 7
+5
+```
+### Code Snipet 5
+```python
+x = 12
+y = 10
+print(x & y)
+print(x | y)
+print(x ^ y)
+hasil :
+8
+14
+6
+```
+## Security and Privacy
+Contoh kode tidak menggunakan data pribadi atau informasi sensitif.
+
+## Technical Summary
+Python Bitwise Operators digunakan untuk melakukan operasi pada angka dalam bentuk biner. Operator yang tersedia meliputi AND (`&`), OR (`|`), XOR (`^`), NOT (`~`), Left Shift (`<<`), dan Right Shift (`>>`). Setiap operator memiliki fungsi berbeda dalam membandingkan atau memanipulasi bit.
+
+## Spesifications
+Menggunakan enam operator bitwise, yaitu `&`, `|`, `^`, `~`, `<<`, dan `>>`, angka biner, operasi manipulasi bit, nilai numerik, serta fungsi `print()` untuk menampilkan hasil operasi.
+
+## Compability
+| Komponen | Keterangan |
+|---|---|
+| Bahasa Pemrograman | Python |
+| Versi | Python 3.x |
+| Jenis Operator | Bitwise Operators |
+| Operator AND | `&` |
+| Operator OR | `\|` |
+| Operator XOR | `^` |
+| Operator NOT | `~` |
+| Left Shift | `<<` |
+| Right Shift | `>>` |
+| Sistem Bilangan | Biner |
+| Tipe Nilai | Integer |
+| Fungsi Pendukung | `print()` |
+| Editor | IDLE, VS Code, PyCharm, dan editor Python lainnya |
+
+## Reference
+W3Schools. (n.d.). *Python bitwise operators*. https://www.w3schools.com/python/python_operators_bitwise.asp

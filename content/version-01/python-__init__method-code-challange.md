@@ -1,9 +1,9 @@
 ---
-date: 2026-12-28 03.00 WIB
+date: 2026-12-26T013:00:00+07:00
 title: "python challenges __init__ method"
-group: "1"
+group: "python"
 sorts: 142
-terms: "documentating"
+terms: "programing"
 owner: fauzan fajri
 description: "this is documentation from the w3schools website about the __init__ method code challenge in the python programming language"
 ---

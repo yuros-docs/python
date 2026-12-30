@@ -1,9 +1,9 @@
 ---
-date: 2026-12-28 03.00 WIB
+date: 2026-12-26T10:15:00+07:00
 title: "python classes/objects"
-group: "1"
+group: "python"
 sorts: 139
-terms: "documentating"
+terms: "programing"
 owner: fauzan fajri
 description: "this is documentation from the w3schools website about classes and objects in the python programming language"
 ---
