@@ -23,8 +23,6 @@ Pernyataan "pass" berguna dalam beberapa situasi:
 
 ## Example
 
-Conain of example of code
-
 ###  code snipet 1
 ```
 a = 33
