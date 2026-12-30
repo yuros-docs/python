@@ -10,7 +10,7 @@ description: "tantangan menulis kode tentang tuple di python"
 ## General
 
 ### Code Challenge
-Code Challenge ini buat latihan nulis kode tentang tuple. Coba kerjain dulu sendiri, habis itu baru cocokin sama jawabannya.
+Code Challenge ini buat latihan nulis kode tentang tuple. Coba kerjain dulu sendiri, habis itu baru di cocokan dengan jawabannya.
 
 ## Attribute
 | Fungsi | Pengertian |
