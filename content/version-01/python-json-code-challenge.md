@@ -1,5 +1,5 @@
 ---
-2026-12-28T21:00:00+07:00
+date: 2026-12-28T21:00:00+07:00
 title: Python JSON - Code Challenge
 group: Python
 sorts: 9
