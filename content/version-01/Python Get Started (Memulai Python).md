@@ -1,5 +1,5 @@
 ---
-date: 2026-12-27 14:14:00 +0700
+date: 2026-12-24T13:00:00 +0700
 title: "Python Get Started (Memulai Python)"
 group: "Python"
 sorts: 2
