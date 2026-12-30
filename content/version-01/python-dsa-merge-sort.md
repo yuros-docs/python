@@ -1,5 +1,5 @@
 ---
-date: 2026-12-29
+date: 2026-12-29T14:25+07:00
 title: "python-dsa-merge-sort"
 group: "DSA"
 sorts: 252
@@ -167,7 +167,7 @@ Dan Kompleksitas Waktunya Lumayan Sama Dengan Berbagai Tipe Array. Sebuah Algori
 Di Gambar Sumber Terkait Ditunjukkan Kompleksitas Waktu Untuk Merge Sort Ynag Menampilkan Waktu Yang Bertambah  Sepanjang Jumlah Nilai Yang Ikut Bertambah.
 Merge Sort Bekerja Hampir Sama Seriap Saat Karen aArraynay Dipisah, Dan Digabung Menggunakan Perbandingan, Baik Jika Arraynya Sudah Disusun Atau Belum.
 
-   Attribute
+## Attribute
 Komponen | Keterangan |
 |:--- |:--- |
 | result = [] | menampung hasil akhir penggabungan |
@@ -295,10 +295,13 @@ print(merge_by_length(["a", "cat", "apple"], ["to", "dog", "banana"]))
 None
 ## Technical Summary
 None
-## Specifications
+## Spesifications
 None
 ## Compability
-Basic Desktop Computer
+|Komponen|Keterangan|
+|---|---|
+|perangkat|Basic Desktop Computer (Windows, macOS, Linux)|
+|runtime|python 3.x|
 
 ## Reference
 - W3Schools. (n.d.). Python - Merge sort. https://www.w3schools.com/python/python_dsa_mergesort.asp (Diakses pada 29 Desember 2026).
