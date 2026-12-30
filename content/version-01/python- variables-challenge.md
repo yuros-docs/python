@@ -35,8 +35,10 @@ description: "Documentation about variables challenge in the python language"
 ```
 
 ###  code snipet 4
+```python
     # Exercises tentang output dari variable
     # Tuliskan 5 kode variable lalu jelaskan outputnya
+```
 
 ###  code snipet 5
 ```python
