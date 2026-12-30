@@ -1,203 +1,201 @@
 ---
-date: 2026-12-28T22:20:00+07:00
-title: "python sqlite - create table"
-group: "python sqlite"
-sorts: 255
-terms: "programing"
-owner: muhammad fathir fauzan
-description: "documentation about python sqlite - create table on w3schools website."
+date: 2026-12-29T09:00:00+07:00
+title: "python-sqlite-create-table"
+group: "DSA"
+sorts: 254
+terms: "Python Documentation"
+owner: Tiara Nurul Ajri
+description: "Python SQLite- Intro-create-table-Translation"
 ---
+
 ## General
-Tabel digunakan untuk menyimpan data dalam bentuk baris dan kolom, seperti spreadsheet. Setiap kolom memiliki nama, sedangkan setiap baris berisi satu catatan data. 
 
-Untuk membuat tabel di SQLite, gunakan pernyataan CREATE TABLE, kemudian tuliskan nama tabel dan kolom-kolomnya di dalam tanda kurung. 
+        Membuat Sebuah Tabel
+Sebuah Tabel Menyimpan Data Dalam Baris Dan Kolom, Seperti Lembar Kerja (Spreadsheet). Setiap Kolom Memiliki Nama, Dan Setiap Baris Merupakan Satu Rekaman (Record).
 
-Setiap kolom harus memiliki nama dan tipe data. Tipe data menunjukkan jenis nilai yang disimpan dalam kolom tersebut.
-
-## Attribute
-- CREATE TABLE: Pernyataan SQL untuk membuat tabel baru.
-- Column: Bagian tabel yang menyimpan jenis data tertentu dan memiliki nama.
-- TEXT: Tipe data untuk menyimpan teks.
-- INTEGER: Tipe data untuk menyimpan bilangan bulat.
-- REAL: Tipe data untuk menyimpan bilangan desimal.
-- sqlite_master: Tabel khusus SQLite yang menyimpan informasi mengenai tabel dalam database.
-- IF NOT EXISTS: Klausa untuk membuat tabel hanya jika tabel tersebut belum ada.
-- INTEGER PRIMARY KEY: Kolom bilangan bulat yang berfungsi sebagai identitas unik setiap baris. SQLite akan memberikan nomor secara otomatis.
-
-## Example
-
-###  code snipet 1 - Membuat Tabel Sederhana
+Gunakan Pernyataan 'CREATE TABLE' Untuk Membuat Tabel. Tuliskan Nama Tabel, Lalu Cantumkan Kolom-Kolomnya Di Dalam Tanda Kurung:
+### Contoh : 
+Membuat Sebuah Tabel Nama-Nama Pemain:
+```python
+        cur.execute("""
+      CREATE TABLE players
+      (name TEXT, score INTEGER)
+    """)
 ```
-import sqlite3
+Tabelnya Telah Memiliki Dua Kolom, 'Name Dan 'Score'. Tetapi Belum Ada Baris, Kamu Akan Menambahkan Baris Di Bab Selanjutnya.
 
-con = sqlite3.connect(":memory:") 
-cur = con.cursor()
-
-cur.execute("""
-  CREATE TABLE students
-  (name TEXT, age INTEGER)
-""") 
-
-cur.execute("""
-  SELECT name FROM sqlite_master
+Sebuah Contoh Di Halaman Ini Hanya Menunjukkan KOde Untuk Pernyataan SQL. Klik "Try It Youself" Untuk Melihat Kode Lengkapnya, Dengan 'import sqlite3' Dan 'CONNECT()'.
+### Tipe Tipe Data 
+Setelah Setiap Kolom Nama, Tulis Tipe Data Dari Kolom. Sebuah Tipe Data Meberi Tahu Jenis Data Apa Yang Kolom Simpan.
+```python
+Data Type|Gunakan Itu Untuk|Nilai Contoh|
+TEXT|Text|Emil|
+Integer|Seluruh nomor|120|
+REAL|Nomor Desimal|9.5|
+Di SQL, Nilai Teks Ditulis Di Tanda Kutip Tunggal, Seperti'Emil'
+```
+        Cek Jika Sebuah Ada 
+SQLite Menyimpan Sebuah list Dari Seluruh Tabel Di Tabel Spesial Bernama 'sqlite_master'. Pilih Dari Situ Untuk Melihat Nama Dari Tabelmu: 
+Contoh
+```
+    cur.execute("""
+      SELECT name FROM sqlite_master
+    """)
+    print(cur.fetchall())
+```
+    Setiap Baris Di hasil Adalah Tuple. Baris Ini Hanya mEMILIKI Sat Nilai, Sebuah Nama Tabel, Jadi Sebuah Tuple Ditulis Dengan Koma Di Ujungnya ('Players',).
+        Tabelnya Sudah Ada
+Jika Kamu Mencoba Membuat Sebuah Tabel Ynag Sudah Ada, Kamu Mendapat Sebuah Error:
+Contoh 
+Membuat Tabel Yang Sama Dua Kali:
+```python
+    cur.execute("""
+  CREATE TABLE players
+  (name TEXT, score INTEGER)
 """)
-print(cur.fetchall())
-```
-**Output:**
-```
-[('students',)]
-```
-**Penjelasan:** Membuat tabel students dengan dua kolom, yaitu name bertipe TEXT dan age bertipe INTEGER. Kemudian, nama tabel diperiksa melalui sqlite_master.
-
-###  code snipet 2 - Menggunakan Tipe Data REAL
-```
-import sqlite3
-
-con = sqlite3.connect(":memory:") 
-cur = con.cursor()
-
-cur.execute("""
-  CREATE TABLE products
-  (name TEXT, price REAL)
-""") 
-
-cur.execute("""
-  SELECT name FROM sqlite_master
+    cur.execute("""
+  CREATE TABLE players
+  (name TEXT, score INTEGER)
 """)
-print(cur.fetchall())
 ```
-**Output:**
-```
-[('products',)]
-```
-**Penjelasan:** Membuat tabel products dengan kolom name untuk teks dan price untuk angka desimal.
-
-###  code snipet 3 - Memeriksa beberapa Tabel
-```
-import sqlite3
-
-con = sqlite3.connect(":memory:") 
-cur = con.cursor()
-
-cur.execute("""
-  CREATE TABLE books
-  (title TEXT, year INTEGER)
-""") 
-
-cur.execute("""
-  CREATE TABLE authors
-  (name TEXT, country TEXT)
+        Jika Tabelnya Tidak Ada
+Tambahkan 'IF NOT EXISTS' Untuk Hanya Membuat Sebuah Tabel Jika Itu Tidak muncul:
+Contoh
+Tidak Error, Bahkan Jika Tabelnya Sudah Ada:
+```python
+    cur.execute("""
+  CREATE TABLE IF NOT EXISTS players
+  (name TEXT, score INTEGER)
 """)
-
 cur.execute("""
-  SELECT name FROM sqlite_master
+  CREATE TABLE IF NOT EXISTS players
+  (name TEXT, score INTEGER)
 """)
-print(cur.fetchall())
 ```
-**Output:**
-```
-[('books',), ('authors',)]
-```
-**Penjelasan:** Membuat dua tabel, yaitu books dan authors. Perintah SELECT name FROM sqlite_master menampilkan nama tabel yang tersedia dalam database.
+Kali Ini Tidak Ada Kesalahan. Pernyataan Kedua Tidak Melakukan Apa Pun Karena Tabel Tersebut Sudah Ada.
 
-###  code snipet 4 - Menggunakan IF NOT EXISTS
-```
-import sqlite3
-
-con = sqlite3.connect(":memory:") 
-cur = con.cursor()
-
-cur.execute("""
-  CREATE TABLE IF NOT EXISTS employees
-  (name TEXT, salary INTEGER)
-""") 
-
-cur.execute("""
-  CREATE TABLE IF NOT EXISTS employees
-  (name TEXT, salary INTEGER)
-""")
-
-cur.execute("""
-  SELECT name FROM sqlite_master
-""")
-print(cur.fetchall())
-```
-**Output:**
-```
-[('employees',)]
-```
-**Penjelasan:** Klausa IF NOT EXISTS mencegah kesalahan ketika tabel yang sama sudah tersedia. Perintah kedua tidak membuat tabel baru karena tabel employees telah dibuat sebelumnya.
-
-###  code snipet 5 - Menggunakan INTEGER PRIMARY KEY
-```
-import sqlite3
-
-con = sqlite3.connect(":memory:") 
-cur = con.cursor()
-
+Hal Ini Berguna Ketika Basis Data Disimpan Dalam Sebuah Berkas. Saat Program Dijalankan Untuk Pertama Kalinya, Tabel Akan Dibuat. Pada Kesempatan Berikutnya, Tabel Tersebut Sudah Tersedia, Sehingga Tidak Ada Tindakan Apa Pun Yang Terjadi. Anda Akan Melihat Hal Ini Dalam Bab Mengenai Penyimpanan Basis Data Sqlite Ke Dalam Berkas.
+### Beri Setiap Baris Sebuah ID/Pengenal
+Seringnya Berguna Untuk Memberi Setiap Baris Nomor Unik, Jadi Kamu Dapat Menemukan Barisnya Dengan Tepat nanti, Bahkan Jika 2 Baris Punya Nama Yang Sama.
+Tambahkan Sebuah kolom Dengan Tipe 'Integer Primary Key', SQLite Lalu  Memberi Setiap Baris Baru Nomor Selanjtnya Secara Otomatis:
+Contoh: Membuat Sebuah Tabel Dengan Kolom Id, Dan 2 Baris:
+```python
 cur.execute("""
   CREATE TABLE players (
     id INTEGER PRIMARY KEY,
     name TEXT,
     score INTEGER
   )
-""") 
+""")
+cur.execute("""
+  INSERT INTO players (name, score)
+  VALUES ('Emil', 120), ('Tobias', 95)
+""")
+con.commit()
+```
+
+Saat sebuah Tabel Mempunyai Banyak Kolom, Kodenya Lebih Mudah Dibaca Jika Kamu Menulis Tiap Kolom Barisny Sendiri, Seperti Di Contoh.
+Pernyataan 'Insert' Hanya Memberi Nilai Untuk 'Name Dan 'SKOR', Jadi SQLite Mengisi 'ID'. Kamu Akan Belajar Bagaimana Untuk Memasukkan Barisan Di Bab Selanjutnya.
+## Attribute
+Komponen | Keterangan |
+|:--- |:--- |
+|cur.execute |perintah di Python untuk menjalankan kueri SQL ke dalam database |
+
+## Example
+###  code snippet 1
+
+```python
+import sqlite3
+
+conn = sqlite3.connect('database.db')
+cur = conn.cursor()
 
 cur.execute("""
-  INSERT INTO players (name, score) 
-  VALUES ('Andi', 100), ('Budi', 85)
+    CREATE TABLE IF NOT EXISTS users (
+        id INTEGER PRIMARY KEY AUTOINCREMENT,
+        username TEXT,
+        age INTEGER
+    )
 """)
 
-con.commit()
+conn.commit()
+conn.close()
 
-cur.execute("SELECT * FROM players")
-print(cur.fetchall())
 ```
-**Output:**
+###  code snippet 2
+
+```python
+import sqlite3
+
+def tambah_banyak_produk(con, daftar_produk):
+    cur = con.cursor()
+    cur.executemany("INSERT INTO produk (nama, harga) VALUES (?, ?)", daftar_produk)
+    con.commit()
+
+# Contoh penggunaan
+con = sqlite3.connect(":memory:")
+con.execute("CREATE TABLE produk (nama TEXT, harga INTEGER)")
+
+data = [
+    ("Kopi Hitam", 15000),
+    ("Teh Tarik", 12000),
+    ("Roti Bakar", 18000)
+]
+tambah_banyak_produk(con, data)
+
+print(con.execute("SELECT * FROM produk").fetchall())
+# Output: [('Kopi Hitam', 15000), ('Teh Tarik', 12000), ('Roti Bakar', 18000)]
+
 ```
-[(1, 'Andi', 100), (2, 'Budi', 85)] 
+###  code snippet 3
+```python
+cur.execute("""
+    CREATE TABLE IF NOT EXISTS customers (
+        id INTEGER PRIMARY KEY AUTOINCREMENT,
+        email TEXT NOT NULL UNIQUE,
+        full_name TEXT NOT NULL,
+        phone TEXT
+    )
+""")
 ```
-**Penjelasan:** Membuat tabel players dengan kolom id sebagai INTEGER PRIMARY KEY. SQLite memberikan nomor ID secara otomatis untuk setiap baris yang ditambahkan.
+###  code snippet 4
+
+```Python
+cur.execute("""
+    CREATE TABLE IF NOT EXISTS articles (
+        id INTEGER PRIMARY KEY AUTOINCREMENT,
+        title TEXT NOT NULL,
+        status TEXT DEFAULT 'draft',
+        views INTEGER DEFAULT 0,
+        created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+    )
+""")
+
+```
+###  code snippet 5
+```Python
+cur.execute("""
+    CREATE TABLE IF NOT EXISTS products (
+        id INTEGER PRIMARY KEY AUTOINCREMENT,
+        product_name TEXT NOT NULL,
+        price REAL CHECK (price >= 0),
+        stock INTEGER CHECK (stock >= 0)
+    )
+""")
+```
 
 ## Security and Privacy
-
-Tidak ada.
-
+None
 ## Technical Summary
-- CREATE TABLE digunakan untuk membuat tabel baru.
-- Nama kolom dan tipe datanya ditentukan saat tabel dibuat.
-- SQLite menyediakan tipe data seperti TEXT, INTEGER, dan REAL.
-- sqlite_master dapat digunakan untuk melihat nama tabel dalam database.
-- IF NOT EXISTS mencegah kesalahan ketika tabel sudah tersedia.
-- INTEGER PRIMARY KEY memberikan identitas unik pada setiap baris secara otomatis.
-
-
+None
 ## Spesifications
-
-- Pernyataan utama: CREATE TAB
-- Tipe data yang dibahas: TEXT, INTEGER, dan REAL.
-- Pemeriksaan tabel: sqlite_master.
-- Pencegahan pembuatan tabel berulang: IF NOT EXISTS.
-- Identitas unik baris: INTEGER PRIMARY KEY.
-
+Basic Desktop Computer
 ## Compability
+|Komponen|Keterangan|
+|---|---|
+|perangkat|Basic Desktop Computer (Windows, macOS, Linux)|
+|runtime|python 3.x|
 
-| Teknologi / Komponen | Hubungan dengan Create Table | Keterangan |
-|---|---|---|
-| Python | Bahasa pemrograman | Digunakan untuk menjalankan perintah SQL melalui modul SQLite. |
-| sqlite3 | Modul bawaan python | Digunakan untuk menghubungkan Python dengan database SQLite. |
-| sqlite3.connect | Fungsi model SQLite | Digunakan untuk membuat koneksi ke database SQLite. |
-| cursor() | Metode koneksi | Digunakan untuk membuat cursor yang menjalankan perintah SQL. |
-| execute() | Metode cursor | Digunakan untuk menjalankan pernyataan SQL, termasuk CREATE TABLE. |
-| CREATE TABLE | Pernyataan SQL | Digunakan untuk membuat tabel baru beserta kolom-kolomnya. |
-| TEXT, INTEGER dan REAL | Tipe data SQLite | Digunakan untuk menentukan jenis nilai yang disimpan dalam kolom. |
-| sqlite_master | Tabel sistem SQLite | Digunakan untuk memeriksa nama tabel yang tersedia dalam database. |
-| IF NOT EXISTS | Klausa SQL | Mencegah kesalahan ketika tabel yang akan dibuat sudah tersedia. |
-| INTEGER PRIMARY KEY | Penentu identitas unik | Digunakan untuk memberikan identitas unik pada setiap baris; SQLite dapat mengisi nomor secara otomatis. |
-| INSERT INTO | Pernyataan SQL | Digunakan untuk memasukkan data ke dalam tabel yang telah dibuat. |
-| commit() | Metode koneksi | Digunakan untuk menyimpan perubahan data ke database. |
 
-## Reference 
-- W3Schools. (n.d.). Python SQLite create table. https://www.w3schools.com/python/python_sqlite_create_table.asp
-- W3Schools. (n.d.). Python sqlite3 module reference. https://www.w3schools.com/python/ref_module_sqlite3.asp
-  
+## Reference
+- W3Schools. (n.d.). Python -SQLite Create Table.  https://www.w3schools.com/python/python_sqlite_create_table.asp (Diakses pada 29 Desember 2026).
