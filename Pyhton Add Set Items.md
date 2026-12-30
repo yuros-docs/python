@@ -1,24 +1,24 @@
 ---
 date: 2026-12-28 17:40:00 +0700
-title: Add Set Items
-group: Python Sets
+title: atambahkan item set
+group: python sets
 sorts: 70
 terms: programming
-owner: Tiara Sasa Sabilah
-description: Membahas cara menambahkan item ke dalam set di Python
+owner: tiara sasa sabilah
+description: membahas cara menambahkan item ke dalam set di python
 ---
-# General
-## Add Set Items
+## General
+**Add Set Items**   
 Item set yang sudah ada tidak bisa diganti, tapi kita bisa menambahkan item baru.
 
-# Attributes
+## Attributes
 | Fungsi | Pengertian |
 |---|---|
 | `add()` | Menambahkan satu item |
 | `update()` | Menambahkan banyak item dari set atau iterable lain |
 
-# Examples
-## Examples 1: Menambah Satu Item  
+## Examples
+**Examples 1: Menambah Satu Item**    
 thisset = {"apple", "banana", "cherry"}  
 thisset.add("orange")  
 print(thisset)  
@@ -48,7 +48,7 @@ titik = {(0, 0)}
 titik.add((1, 2))  
 print(titik)  
 
-## Examples 2: Menggabungkan Set Lain
+**Examples 2: Menggabungkan Set Lain**  
 thisset = {"apple", "banana", "cherry"}  
 tropical = {"pineapple", "mango", "papaya"}  
 thisset.update(tropical)  
@@ -70,7 +70,7 @@ x = {"a", "b"}
 x.update({"b", "c"})  
 print(x)  # "b" tidak dobel  
 
-**Example 2.4**
+**Example 2.4**  
 s = {1}  
 s.update({2}, {3})  
 print(s)  
@@ -80,7 +80,7 @@ warna = {"merah"}
 warna.update(set())  
 print(warna)  
 
-## Examples 3: Menambah dari Iterable Lain
+**Examples 3: Menambah dari Iterable Lain**  
 thisset = {"apple", "banana", "cherry"}  
 mylist = ["kiwi", "orange"]  
 thisset.update(mylist)  
@@ -111,17 +111,17 @@ s = {"id"}
 s.update({"nama": "Sari", "umur": 17})  
 print(s)  # hanya key yang masuk  
 
-# Security and Privacy
+## Security and Privacy
 Hati-hati jika memasukkan data dari pengguna, sebaiknya dicek dulu sebelum ditambahkan.
 
-# Technical Summary
+## Technical Summary
 `add()` rata-rata O(1). `update()` bergantung pada jumlah item yang ditambahkan.
 
-# Specifications
+## Specifications
 `add()` dan `update()` adalah method bawaan set.
 
-# Compatibility
+## Compatibility
 Semua contoh bisa dijalankan di Python 3.
 
-# References
+## References
 W3Schools: https://www.w3schools.com/python/python_sets_add.asp
