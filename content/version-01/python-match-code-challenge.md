@@ -21,11 +21,9 @@ match day:
 Menggabungkan inisialisasi day = 3 dengan blok match/case sehingga mencetak "Wednesday" karena cocok dengan case 3
 
 ## Attribute
--
+Catatan: Baris case dapat dilengkapi kondisi tambahan memakai if sehingga pola hanya dieksekusi bila nilainya cocok sekaligus memenuhi syarat logika tersebut.
 
 ## Example
-
-Conain of example of code
 
 ###  code snipet 1
 ```
