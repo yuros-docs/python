@@ -353,8 +353,9 @@ Optimal
 None
 
 ## Compability
-
-None
+| Komponen | Status Kompatibilitas | Catatan |
+|---|---|---|
+|Python| Kompitabel| None |
 
 ## Reference
 
