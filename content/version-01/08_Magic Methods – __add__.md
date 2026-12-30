@@ -115,6 +115,19 @@ print(m1 + m2)
 ```text
 85 + 90 = 175
 ```
+class Buah:
+    def __init__(self, nama, jumlah):
+        self.nama = nama
+        self.jumlah = jumlah
+
+    def __add__(self, other):
+        return self.jumlah + other.jumlah
+
+buah1 = Buah("Apel", 10)
+buah2 = Buah("Jeruk", 15)
+
+print(buah1 + buah2)
+25
 
 ## Security and Privacy
 
