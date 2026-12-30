@@ -12,30 +12,39 @@ description: "Documentation about syntax code challenge in the python language"
 `Syntax berguna untuk berjalannya suatu kode agar tidak error.`
 
 ## Attribute
-
+`isi snipet tersebut dengan kode anda`
 
 ## Example
 
 ###  code snipet 1
+```python
     # tuliskan statement yang akan menampilkan "Hello world""
+```
 
 ###  code snipet 2
+```python
     # tuliskan statement yang akan menampilkan "Hello dunia"
+```
 
 
 ###  code snipet 3
+```python
      # tuliskan statement yang akan menampilkan "Python!"
+```
 
 
 ###  code snipet 4
+```python
     # tuliskan statement yang akan menampilkan "susah?"
+```
 
 ###  code snipet 5
+```python
     # tuliskan statement yang akan menampilkan "Hello world!"
+```
 
 
 ## Security and Privacy
-
 None
 
 ## Technical Summary
@@ -43,11 +52,12 @@ Optimal
 
 
 ## Spesifications
-
 None
+
 ## Compability
-
-None
+| Komponen | Status Kompatibilitas | Catatan |
+|---|---|---|
+|Python| None| None |
 
 ## Reference
 
