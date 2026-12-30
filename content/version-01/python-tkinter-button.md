@@ -1,5 +1,5 @@
 ---
-date: 2026-12-28 10:50:00 +0700
+date: 2026-12-28T10:50:00+07:00
 title: tkinter button
 group: python
 sorts: 3
@@ -22,10 +22,11 @@ Bagian ini akan menambahkan 1 ke angka setiap kali diklik. Kemudian ada count ya
 Untuk membuat tombol yang menutup aplikasi, bisa menggunakan window.destroy untuk perintahnya.
 
 ## Attribute
-Contoh code dalam materi turtle colors di W3Schools 
+Contoh code dalam materi tkinter button di W3Schools 
 
 1. Buat tombol: Membuat tombol
 
+``` python
 import tkinter as tk
 
 window = tk.TK()  
@@ -35,9 +36,11 @@ button = tk.Button(window, text="Click me")
 button.pack()  
 
 window.mainloop()  
+```
 
 2. Lakukan sesuatu saat diklik: Menampilkan pesan saat tombol diklik
 
+``` python
 import tkinter as tk  
 
 window = tk.TK()  
@@ -54,11 +57,13 @@ label = tk.Label(window)
 label.pack()  
 
 window.mainloop()
+```
 
 - Tulis command=say_hello, tanpa menggunakan tanda kurung. Kalau menggunakan tanda kurung, fungsinya akan dijalankan sekali saat tombol dibuat, bukan saat diklik.
 
 3. Hitungan klik tombol: Hitung klik
 
+``` python
 import tkinter as tk  
 
 window = tk.TK()  
@@ -80,9 +85,11 @@ button = tk.Button(window, text="Add 1",
 button.pack()  
 
 window.mainloop() 
+```
 
 4. Tutup Jendela: Tutup jendela dengan sebuah tombol
 
+``` python
 import tkinter as tk  
 
 window = tk.TK()  
@@ -93,12 +100,14 @@ button = tk.Button(window, text="Quit",
 button.pack()  
 
 window.mainloop()
+```
 
 ## Example
 
 ###  code snipet 1
 - Buat tombol: Membuat tombol kapital
 
+``` python
 import tkinter as tk
 
 window = tk.TK()  
@@ -108,10 +117,12 @@ button = tk.Button(window, text="caps lock")
 button.pack()  
 
 window.mainloop() 
+```
 
 ###  code snipet 2
 - Buat tombol: Membuat tombol Gambar
 
+``` python
 import tkinter as tk
 
 window = tk.TK()  
@@ -121,10 +132,12 @@ button = tk.Button(window, text="insert")
 button.pack()  
 
 window.mainloop() 
+```
 
 ###  code snipet 3
 - Lakukan sesuatu saat diklik: Menampilkan pesan saat tombol diklik
 
+``` python
 import tkinter as tk  
 
 window = tk.TK()  
@@ -141,10 +154,12 @@ label = tk.Label(window)
 label.pack()  
 
 window.mainloop()
+```
 
 ###  code snipet 4
 - Hitungan klik tombol: Hitung klik
 
+``` python
 import tkinter as tk  
 
 window = tk.TK()  
@@ -166,10 +181,12 @@ button = tk.Button(window, text="Add i",
 button.pack()  
 
 window.mainloop()
+``` 
 
 ###  code snipet 5
 - Tutup Jendela: Tutup jendela dengan sebuah tombol
 
+``` python
 import tkinter as tk  
 
 window = tk.TK()  
@@ -180,6 +197,7 @@ button = tk.Button(window, text="shut down",
 button.pack()  
 
 window.mainloop()
+```
 
 ## Security and Privacy
 
@@ -201,7 +219,7 @@ Button merupakan bagian dari kelas widget pada modul tkinter. Saat tombol diklik
 | **Sistem Operasi** | **Dukungan** | **Catatan** | 
 |---|---|---|
 | Windows | Mendukung | Tkinter disertakan pada installer python.org |
-| MacOS | Mendukung | Tkinter disertakan pada installer pythom.org | 
+| MacOS | Mendukung | Tkinter disertakan pada installer python.org | 
 | Linux | Mendukung | Beberapa distribusi lain mengemas tkinter secara terpisah |
 
 ## Reference
