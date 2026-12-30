@@ -5,7 +5,7 @@ group: "DSA"
 sorts: 245
 terms: "Python Documentation"
 owner: Tiara Nurul Ajri
-description: "Python DSA -- Linear search Translation"
+description: "Python DSA - Linear search Translation"
 ---
 
 ## General
