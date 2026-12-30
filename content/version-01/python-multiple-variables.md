@@ -17,43 +17,51 @@ description: "Documentation about multiples variables value in the python langua
 ## Example
 
 ###  code snipet 1
+```python
     x, y = "kita", "Bisa"   # Catatan: Jika ingin print harus sesuai urutan, agar tidak memunculkan error
     print(x)
     print(y) # Jika di jalankan kodenya akan menampilkan hasil yaitu Kita Bisa
+```
 ###  code snipet 2
+```python
     x = y = z = 'Jeruk'
     print(x)
     print(y)
     prinz(z)  # Output yang akan muncul adalah Jeruk Jeruk Jeruk, karena ketiga variable tersebut isinya sama
+```
 ###  code snipet 3
+```python
      x, y = 4, 5   # Catatan: Jika ingin print harus sesuai urutan, agar tidak memunculkan error
     print(x)
     print(y) # Jika di jalankan kodenya akan menampilkan hasil yaitu 4 5
+```
 
 ###  code snipet 4
+```python
     Nama ["ali", "Jaki", "Aziz"]
     x, y, z = Nama
     print(x)
     print(y)
     print(z) # Tambahan: kita bisa dengan metode unpack, yaitu dengan mengeluarkan nama nama yang ada di dalam kurung menjadi variable yang bisa kita tampilkan dengan alur seperti itu, dan outputnya akan tampil 3 nama tersebut
+```
 ###  code snipet 5
+```python
      Nama ["ali", "Jaki", "Aziz"]
     x, y, z = Nama
     print(x)
     print(y) # Outputnya yang hanya keluar adalah ali Jaki, karena kita hanya print x dan z saja
+```
 
 ## Security and Privacy
-
 None
+
 ## Technical Summary
 Optimal
 
-
 ## Spesifications
-
 None
-## Compability
 
+## Compability
 None
 
 ## Reference
