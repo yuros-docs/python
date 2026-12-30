@@ -1,17 +1,17 @@
 ---
 date: 2026-12-28 20:00:00 +0700
-title: Frozenset
-group: Python Sets
+title: frozenset
+group: python sets
 sorts: 74
 terms: programming
-owner: Tiara Sasa Sabilah
+owner: tiara sasa sabilah
 description: Membahas frozenset, yaitu set yang tidak bisa diubah di Python
 ---
-# General
-## Frozenset
+##General
+**Frozenset**  
 Frozenset adalah versi set yang *immutable*. Isinya unik dan tidak berurutan seperti set, tapi tidak bisa ditambah atau dihapus setelah dibuat.
 
-# Attributes
+## Attributes
 | Fungsi | Pengertian |
 |---|---|
 | `frozenset()` | Membuat frozenset |
@@ -20,8 +20,8 @@ Frozenset adalah versi set yang *immutable*. Isinya unik dan tidak berurutan sep
 | `issuperset()` | Mengecek apakah berisi semua item set lain |
 | `isdisjoint()` | Mengecek apakah tidak ada item yang sama |
 
-# Examples
-## Examples 1: Membuat Frozenset 
+## Examples
+**Examples 1: Membuat Frozenset**   
 x = frozenset({"apple", "banana", "cherry"})  
 print(x)  
 print(type(x))  
@@ -42,7 +42,7 @@ print(frozenset(range(4)))
 kosong = frozenset()  
 print(len(kosong))  
 
-## Examples 2: Tidak Bisa Diubah
+**Examples 2: Tidak Bisa Diubah**  
 x = frozenset({1, 2})  
 try:  
     x.add(3)  
@@ -71,7 +71,7 @@ dalam = frozenset({1})
 luar = {dalam, frozenset({2})}  
 print(len(luar))  
 
-## Examples 3: Operasi Himpunan  
+**Examples 3: Operasi Himpunan**    
 a = frozenset({1, 2, 3})  
 b = frozenset({3, 4})  
 print(a.union(b))  
@@ -96,7 +96,7 @@ print(a.copy())
 a = frozenset({"x"})  
 print(a.union(["y", "z"]))  
 
-## Examples 4: Method Pengecekan
+**Examples 4: Method Pengecekan**  
 a = frozenset({1, 2})  
 b = frozenset({1, 2, 3})  
 print(a.issubset(b))  
@@ -116,17 +116,17 @@ print(frozenset({1, 2}) < {1, 2})
 **Example 4.5**  
 print(frozenset({5, 6}) > {5})  
 
-# Security and Privacy
+## Security and privacy
 Frozenset mencegah isinya diubah, tapi tidak mengenkripsi data.
 
-# Technical Summary
+## Technical summary
 Karena tidak bisa diubah, frozenset bisa dipakai sebagai key dictionary atau item di dalam set, cek item rata-rata O(1).
 
-# Specifications
+## Specifications
 Frozenset adalah tipe data bawaan Python.
 
-# Compatibility
+## Compatibility
 Semua contoh bisa dijalankan di Python 3.
 
-# References
+## References
 W3Schools: https://www.w3schools.com/python/python_frozenset.asp
