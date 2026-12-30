@@ -46,7 +46,6 @@ description: "Documentation about variables challenge in the python language"
     # Tuliskan 5 kode variabel global lalu jelaskan dengan benar
 ```
 ## Security and Privacy
-
 None
 
 ## Technical Summary
