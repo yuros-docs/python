@@ -101,5 +101,5 @@ List adalah urutan yang dapat diubah (mutable). Akses di luar batas menimbulkan 
 | NumPy | Library terpisah | Perlu dipasang |
 
 ## Reference
-W3Schools. (n.d.). Python arrays code challenge. Retrieved December 30, 2026, from https://www.w3schools.com/python/python_challenges_arrays.asp
+W3Schools. (n.d.). Python arrays code challenge. Retrieved December 28, 2026, from https://www.w3schools.com/python/python_challenges_arrays.asp
 
