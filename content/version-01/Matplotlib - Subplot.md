@@ -1,170 +1,164 @@
 ---
-date: 2026-12-30T18:31:00+07:00
-title: "Matplotlib Scatter"
-group: "matplotlib"
-sorts: 455
+date: 2026-12-30T18:28:00+07:00
+title: "Matplotlib Subplot"
+group: "Python"
+sorts: 454
 terms: "programing"
 owner: Ahmad Faqih
-description: "How to draw scatter plots and set marker color, colormap, size, and transparency"
+description: "Cara menggambar beberapa grafik dalam satu figure Matplotlib dan memberinya judul"
 ---
 
 ## General
 
-A scatter plot draws one marker for each observation, which helps show the relationship between two variables. In `matplotlib.pyplot`, use `scatter()` with x and y arrays of the same length.
-
-The examples use the age (x) and speed (y) of passing cars. In this small sample, newer cars tend to be faster. This is a pattern in the data, not proof that age causes the difference.
+Satu figure dapat memuat beberapa grafik yang disusun dalam kisi. `plt.subplot()` memilih satu sel kisi, lalu perintah plot berikutnya digambar di sel tersebut.
 
 ## Attribute
 
-| Parameter | Purpose | Value |
-|---|---|---|
-| `x`, `y` | Point positions | Arrays of the same length |
-| `color` | Marker color | A color, such as `'hotpink'` or `'#88c999'` |
-| `c` | Color per point | A color, a list of colors, or a list of numbers |
-| `cmap` | Maps numbers in `c` to colors | Colormap name, such as `'viridis'` |
-| `s` | Marker size in points squared | A number or one value per point |
-| `alpha` | Transparency | `0` (invisible) to `1` (opaque) |
+`plt.subplot(nrows, ncols, index)`
 
-A colormap is scaled to the smallest and largest values in `c` by default. The values do not have to run from 0 to 100; use `vmin` and `vmax` to fix the range.
-
-Common colormaps (add `_r` to reverse one):
-
-| Type | Examples |
+| Argumen | Fungsi |
 |---|---|
-| Sequential | `viridis`, `plasma`, `inferno`, `magma`, `cividis`, `Blues` |
-| Diverging | `coolwarm`, `RdBu`, `Spectral`, `seismic` |
-| Qualitative | `tab10`, `tab20`, `Set1`, `Paired` |
-| Cyclic | `twilight`, `hsv` |
+| `nrows` | Jumlah baris kisi |
+| `ncols` | Jumlah kolom kisi |
+| `index` | Posisi grafik, dimulai dari 1 dan dihitung dari kiri ke kanan, lalu atas ke bawah |
+
+| Fungsi | Kegunaan |
+|---|---|
+| `plt.title()` | Judul grafik yang sedang aktif |
+| `plt.suptitle()` | Judul seluruh figure |
+| `plt.tight_layout()` | Mengatur jarak agar tidak bertumpuk |
 
 ## Example
 
-Each snippet runs on its own.
+Setiap potongan kode dapat dijalankan sendiri.
 
-###  Code snippet 1: basic scatter plot
+###  Potongan kode 1: bersebelahan
 
 ```python
 import matplotlib.pyplot as plt
 import numpy as np
 
-x = np.array([5, 7, 8, 7, 2, 17, 2, 9, 4, 11, 12, 9, 6])
-y = np.array([99, 86, 87, 88, 111, 86, 103, 87, 94, 78, 77, 85, 86])
+x = np.array([0, 1, 2, 3])
+y1 = np.array([3, 8, 1, 10])
+y2 = np.array([10, 20, 30, 40])
 
-plt.scatter(x, y)
+plt.subplot(1, 2, 1)
+plt.plot(x, y1)
+
+plt.subplot(1, 2, 2)
+plt.plot(x, y2)
 plt.show()
 ```
 
-###  Code snippet 2: compare two datasets
+###  Potongan kode 2: bertumpuk
 
 ```python
 import matplotlib.pyplot as plt
 import numpy as np
 
-x = np.array([5, 7, 8, 7, 2, 17, 2, 9, 4, 11, 12, 9, 6])
-y = np.array([99, 86, 87, 88, 111, 86, 103, 87, 94, 78, 77, 85, 86])
+x = np.array([0, 1, 2, 3])
+y1 = np.array([3, 8, 1, 10])
+y2 = np.array([10, 20, 30, 40])
 
-x2 = np.array([2, 2, 8, 1, 15, 8, 12, 9, 7, 3, 11, 4, 7, 14, 12])
-y2 = np.array([100, 105, 84, 105, 90, 99, 90, 95, 94, 100, 79, 112, 91, 80, 85])
+plt.subplot(2, 1, 1)
+plt.plot(x, y1)
 
-plt.scatter(x, y, color='hotpink', label='Day 1')
-plt.scatter(x2, y2, color='#88c999', label='Day 2')
-plt.legend()
+plt.subplot(2, 1, 2)
+plt.plot(x, y2)
 plt.show()
 ```
 
-###  Code snippet 3: color for each point
+###  Potongan kode 3: enam grafik
 
 ```python
 import matplotlib.pyplot as plt
 import numpy as np
 
-x = np.array([5, 7, 8, 7, 2, 17, 2, 9, 4, 11, 12, 9, 6])
-y = np.array([99, 86, 87, 88, 111, 86, 103, 87, 94, 78, 77, 85, 86])
-colors = ["red", "green", "blue", "yellow", "pink", "black", "orange",
-          "purple", "beige", "brown", "gray", "cyan", "magenta"]
+x = np.array([0, 1, 2, 3])
+y1 = np.array([3, 8, 1, 10])
+y2 = np.array([10, 20, 30, 40])
 
-plt.scatter(x, y, c=colors)
+for i in range(1, 7):
+    plt.subplot(2, 3, i)
+    plt.plot(x, y1 if i % 2 else y2)
 plt.show()
 ```
 
-###  Code snippet 4: colormap with color bar
+###  Potongan kode 4: judul tiap grafik
 
 ```python
 import matplotlib.pyplot as plt
 import numpy as np
 
-x = np.array([5, 7, 8, 7, 2, 17, 2, 9, 4, 11, 12, 9, 6])
-y = np.array([99, 86, 87, 88, 111, 86, 103, 87, 94, 78, 77, 85, 86])
-values = np.array([0, 10, 20, 30, 40, 45, 50, 55, 60, 70, 80, 90, 100])
+x = np.array([0, 1, 2, 3])
+y1 = np.array([3, 8, 1, 10])
+y2 = np.array([10, 20, 30, 40])
 
-plt.scatter(x, y, c=values, cmap='viridis')
-plt.colorbar()
+plt.subplot(1, 2, 1)
+plt.plot(x, y1)
+plt.title("PENJUALAN")
+
+plt.subplot(1, 2, 2)
+plt.plot(x, y2)
+plt.title("PENDAPATAN")
 plt.show()
 ```
 
-###  Code snippet 5: size and transparency
+###  Potongan kode 5: judul figure
 
 ```python
 import matplotlib.pyplot as plt
 import numpy as np
 
-x = np.array([5, 7, 8, 7, 2, 17, 2, 9, 4, 11, 12, 9, 6])
-y = np.array([99, 86, 87, 88, 111, 86, 103, 87, 94, 78, 77, 85, 86])
-sizes = np.array([20, 50, 100, 200, 500, 1000, 60, 90, 10, 300, 600, 800, 75])
+x = np.array([0, 1, 2, 3])
+y1 = np.array([3, 8, 1, 10])
+y2 = np.array([10, 20, 30, 40])
 
-plt.scatter(x, y, s=sizes, alpha=0.5)
-plt.show()
-```
+plt.subplot(1, 2, 1)
+plt.plot(x, y1)
+plt.title("PENJUALAN")
 
-###  Code snippet 6: color, size, and transparency combined
+plt.subplot(1, 2, 2)
+plt.plot(x, y2)
+plt.title("PENDAPATAN")
 
-```python
-import matplotlib.pyplot as plt
-import numpy as np
-
-rng = np.random.default_rng(42)
-x = rng.integers(0, 100, 100)
-y = rng.integers(0, 100, 100)
-colors = rng.integers(0, 100, 100)
-sizes = 10 * rng.integers(1, 100, 100)
-
-plt.scatter(x, y, c=colors, s=sizes, alpha=0.5, cmap='nipy_spectral')
-plt.colorbar()
+plt.suptitle("TOKO SAYA")
+plt.tight_layout()
 plt.show()
 ```
 
 ## Security and Privacy
 
-- Each marker can represent one person or record. Outliers may be identifiable even without names.
-- Anonymize or aggregate sensitive data before sharing a scatter plot.
-- Saved vector files (SVG, PDF) store point positions, so original values can be estimated closely.
+- Figure berisi banyak grafik dapat menggabungkan data yang mengungkap lebih banyak hal daripada jika terpisah. Tinjau seluruh figure sebelum dibagikan.
+- Hapus atau anonimkan nilai rahasia, seperti penjualan dan pendapatan, jika penerimanya tidak berwenang melihatnya.
 
 ## Technical Summary
 
-- `plt.scatter()` returns a `PathCollection` object.
-- Each separate `scatter()` call takes the next color in the color cycle unless a color is set.
-- For many points with one size and color, `plt.plot(x, y, 'o')` is usually faster.
-- Use a fixed random seed to make random examples repeatable.
+- `plt.subplot()` mengembalikan objek `Axes` untuk sel yang dipilih.
+- `plt.subplot(121)` adalah bentuk singkat `plt.subplot(1, 2, 1)` dan berlaku jika tiap angka kurang dari 10.
+- Untuk membuat seluruh kisi sekaligus, gunakan `fig, axes = plt.subplots(nrows, ncols)`.
+- `sharex` dan `sharey` membuat grafik memakai skala sumbu yang sama.
 
 ## Specifications
 
-| Item | Detail |
+| Item | Keterangan |
 |---|---|
-| Language | Python 3.11 or later (for Matplotlib 3.11) |
-| Library | Matplotlib 3.11 |
-| Main module | `matplotlib.pyplot` |
-| Size unit | Points squared |
+| Bahasa | Python 3.11 atau lebih baru (untuk Matplotlib 3.11) |
+| Pustaka | Matplotlib 3.11 |
+| Modul utama | `matplotlib.pyplot` |
+| Penomoran indeks | Dimulai dari 1 |
 
 ## Compatibility
 
-| Technology | Compatibility | Note |
+| Teknologi | Kompatibilitas | Catatan |
 |---|---|---|
-| NumPy | Yes | Arrays can be plotted directly |
-| pandas | Yes | `DataFrame` columns can be passed as x and y |
-| Jupyter Notebook | Yes | Charts appear inside the notebook |
-| PNG, PDF, SVG | Yes | Charts can be saved with `savefig()` |
+| NumPy | Ya | Array dapat diplot langsung |
+| pandas | Ya | Berikan objek `Axes` dengan `df.plot(ax=ax)` |
+| Jupyter Notebook | Ya | Figure tampil di dalam notebook |
+| PNG, PDF, SVG | Ya | Semua grafik dalam figure tersimpan bersama |
 
 ## Reference
 
-- Matplotlib Development Team. (n.d.). *matplotlib.pyplot.scatter*. Matplotlib. Retrieved December 30, 2026, from https://matplotlib.org/stable/api/_as_gen/matplotlib.pyplot.scatter.html
-- Matplotlib Development Team. (n.d.). *Choosing colormaps in Matplotlib*. Matplotlib. Retrieved December 30, 2026, from https://matplotlib.org/stable/users/explain/colors/colormaps.html
-- W3Schools. (n.d.). *Matplotlib scatter*. Retrieved December 30, 2026, from https://www.w3schools.com/python/matplotlib_scatter.asp
+- Matplotlib Development Team. (t.t.). *matplotlib.pyplot.subplot*. Matplotlib. Diakses 30 Desember 2026, dari https://matplotlib.org/stable/api/_as_gen/matplotlib.pyplot.subplot.html
+- Matplotlib Development Team. (t.t.). *matplotlib.pyplot.suptitle*. Matplotlib. Diakses 30 Desember 2026, dari https://matplotlib.org/stable/api/_as_gen/matplotlib.pyplot.suptitle.html
+- W3Schools. (t.t.). *Matplotlib subplot*. Diakses 30 Desember 2026, dari https://www.w3schools.com/python/matplotlib_subplot.asp
