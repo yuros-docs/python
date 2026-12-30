@@ -2,15 +2,15 @@
 date: 2026-12-29
 title: "python-sqlite-where"
 group: "DSA"
-sorts: 
+sorts: 257
 terms: "Python Documentation"
 owner: Tiara Nurul Ajri
 description: "Python SQLite-where-Translation"
 ---
 
 ## General
-## Menyaring Barisan/ Filter Rows
-Gunakan WHERE Untuk Memilih Barisan Yang Hanya Coock Dengan Suatu Kondisi.
+  Menyaring Barisan/ Filter Rows
+Gunakan WHERE Untuk Memilih Barisan Yang Hanya Cocok Dengan Suatu Kondisi.
 Salah Satu Contoh Di Halaman Ini Menggunakan Tabel Player: 
 |Nama| Skor|
 |:--- |:--- |
@@ -30,13 +30,14 @@ for row in cur.fetchall():
   ```
 ### Operators
   Kamu Dapat Menggunakan Operator Berikut Di Kondisi WHERE:
-OPerator|Deskripsi
-=|Sebanding|
-!=|Tidak Sebanding|
->|Lebih Besar Dari|
-<|Lebih Kecil Dari|
->=|Lebih Besar Atau Sebanding|
-<=|Kurang Daripada Atau Sebanding|
+|Operator|Deskripsi|
+|---|---|
+|=|Sebanding|
+|!=|Tidak Sebanding|
+|>|Lebih Besar Dari|
+|<|Lebih Kecil Dari|
+|>=|Lebih Besar Atau Sebanding|
+|<=|Kurang Daripada Atau Sebanding|
 Catatan: Di SQL, Sebanding Ditulis Dengan Satu =. Di Python, Ditulis Dengan dua:==.
 
 ### Menemukan Text
@@ -50,7 +51,7 @@ cur.execute("""
 print(cur.fetchall())
 ```
 ### Menggunakan Sebuah Nilai Dari Sebuah Variabel
-Gunakan Sebuah ? Penampung, Seperti Yang Kmau Pelajari Di SQLite Insert Chapter:
+Gunakan Sebuah ? Penampung, Seperti Yang Kamu Pelajari Di SQLite Insert Chapter:
  Contoh: Pilih Pemain Dengan NAMA Di Variabel Nama:
  ```python
 name = "Linus"
@@ -60,12 +61,12 @@ cur.execute(
   (name,)
 )
 print(cur.fetchall())
-```python 
+```
 #### Catatan: 
 Nilai-Nilainya Harus Berupa *Tuple*, Meskipun Hanya Terdapat Satu Nilai. *Tuple* Dengan Satu Nilai Memerlukan Tanda Koma: `(Name,)`. Tanpa Tanda Koma Tersebut, `(Name)` Hanyalah Sebuah *String* Di Dalam Tanda Kurung, Yang Akan Menyebabkan Munculnya *Error*.
 ### AND and OR
-Gunakan AND Saat Kedau Kondisi Harus Benar, Dan OR Saat Salah Satunya Cukup:
-Contoh: Pilih Pemain Dengan Skor Between AND 130:
+Gunakan AND Saat Kedua Kondisi Harus Benar, Dan OR Saat Salah Satunya Cukup:
+Contoh: Pilih Pemain Dengan Skor Antara 90 Dan 130:
 ```python 
 cur.execute("""
   SELECT * FROM players
@@ -73,10 +74,11 @@ cur.execute("""
 """)
 for row in cur.fetchall():
   print(row)
+  ```
 ### Cari Dengan LIKE
 Gunakan LIKE Untuk Mencari Sebuah pola Di Teks. Simbol % Berarti Nomor Apapun Di Karakter 
 Contoh: Pilih Satu Players Yang Namanya Mulai Dari L:
-```python 
+```
 cur.execute("""
   SELECT * FROM players
   WHERE name LIKE 'L%'
@@ -85,14 +87,14 @@ for row in cur.fetchall():
   print(row)
 ```
   Variabel 'L%' Mencocokkan Teks Yang Muai Dari Huruf L, Dan '%s' Mencocokkan teks Yang Berakhir Dengan s.
-  Di SQLite, LIKE Tidak Peduli Dengan Huruf Besar Dan Huruf kecil Untuk Huruf Huruf Bahasa Inggris, Jadi '1%' Memeberikan Hasil Yang Sama
+  Di SQLite, LIKE Tidak Peduli Dengan Huruf Besar Dan Huruf kecil Untuk Huruf Huruf Bahasa Inggris, Jadi '1%' Memberikan Hasil Yang Sama
 ## Attribute
 Komponen | Keterangan |
 |:--- |:--- |
 |cur.Fetchall | mengambil semua sisa baris data hasil eksekusi perintah SQL |
 
 ## Example
-###  code snipet 1
+###  code snippet 1
 Pencarian Basic
 ```python
 import sqlite3
@@ -107,7 +109,7 @@ print(cur.fetchall())
 # Output: [('Sari', 250)]
 
 ```
-###  code snipet 2
+###  code snippet 2
 
 ```python
 import sqlite3
@@ -130,22 +132,20 @@ print(cur.fetchall())
 ```python
 import sqlite3
 
-con = sqlite3.connect(":memory:")
-con.execute("CREATE TABLE buku (judul TEXT, penulis TEXT)")
-con.executemany("INSERT INTO buku VALUES (?, ?)", [
-    ("Belajar Python Dasar", "Andi"),
-    ("Mahir SQLite dan Python", "Budi"),
-    ("Desain Web Modern", "Citra")
-])
+conn = sqlite3.connect('database.db')
+cursor = conn.cursor()
 
-kata_kunci = "Python"
-cur = con.cursor()
-cur.execute("SELECT * FROM buku WHERE judul LIKE ?", (f"%{kata_kunci}%",))
-print(cur.fetchall())
-# Output: [('Belajar Python Dasar', 'Andi'), ('Mahir SQLite dan Python', 'Budi')]
+# Menggunakan placeholder (?) untuk keamanan
+cursor.execute("SELECT * FROM users WHERE age >= ?", (25,))
+rows = cursor.fetchall()
+
+for row in rows:
+    print(row)
+
+conn.close()
 
 ```
-###  code snipet 4
+###  code snippet 4
 
 ```Python
 import sqlite3
@@ -164,10 +164,9 @@ cur.execute("SELECT * FROM buku WHERE judul LIKE ?", (f"%{kata_kunci}%",))
 print(cur.fetchall())
 # Output: [('Belajar Python Dasar', 'Andi'), ('Mahir SQLite dan Python', 'Budi')]
 
-
 ```
-###  code snipet 5
-```Python
+###  code snippet 5
+```python
 
 import sqlite3
 
