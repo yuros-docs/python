@@ -181,11 +181,23 @@ Tidak ada.
 - Identitas unik baris: INTEGER PRIMARY KEY.
 
 ## Compability
-Materi ini menggunakan modul sqlite3 bawaan Python untuk menjalankan perintah SQL pada database SQLite.
+
+| Teknologi / Komponen | Hubungan dengan Selection Sort | Keterangan |
+|---|---|---|
+| Python | Bahasa pemrograman | Digunakan untuk menjalankan perintah SQL melalui modul SQLite. |
+| sqlite3 | Modul bawaan python | Digunakan untuk menghubungkan Python dengan database SQLite. |
+| sqlite3.connect | Fungsi model SQLite | Digunakan untuk membuat koneksi ke database SQLite. |
+| cursor() | Metode koneksi | Digunakan untuk membuat cursor yang menjalankan perintah SQL. |
+| execute() | Metode cursor | Digunakan untuk menjalankan pernyataan SQL, termasuk CREATE TABLE. |
+| CREATE TABLE | Pernyataan SQL | Digunakan untuk membuat tabel baru beserta kolom-kolomnya. |
+| TEXT, INTEGER dan REAL | Tipe data SQLite | Digunakan untuk menentukan jenis nilai yang disimpan dalam kolom. |
+| sqlite_master | Tabel sistem SQLite | Digunakan untuk memeriksa nama tabel yang tersedia dalam database. |
+| IF NOT EXISTS | Klausa SQL | Mencegah kesalahan ketika tabel yang akan dibuat sudah tersedia. |
+| INTEGER PRIMARY KEY | Penentu identitas unik | Digunakan untuk memberikan identitas unik pada setiap baris; SQLite dapat mengisi nomor secara otomatis. |
+| INSERT INTO | Pernyataan SQL | Digunakan untuk memasukkan data ke dalam tabel yang telah dibuat. |
+| commit() | Metode koneksi | Digunakan untuk menyimpan perubahan data ke database. |
 
 ## Reference 
-- Python SQLite Create Table
-  https://www.w3schools.com/python/python_sqlite_create_table.asp
-- Python sqlite3 Module Reference
-  https://www.w3schools.com/python/ref_module_sqlite3.asp
+- W3Schools. (n.d.). Python SQLite create table. https://www.w3schools.com/python/python_sqlite_create_table.asp
+- W3Schools. (n.d.). Python sqlite3 module reference. https://www.w3schools.com/python/ref_module_sqlite3.asp
   
