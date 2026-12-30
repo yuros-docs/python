@@ -17,19 +17,24 @@ description: "Documentation about comment challenge in the python language"
 ## Example
 
 ###  code snipet 1
+```python
     # Jelaskan kode tersebut menggunakan komen ""
    print(saya) 
+```
 
 
 ###  code snipet 2
+```python
     x = 1 
     y = 2
     z = 3
     print(x)
     print(y)
     prinz(z)  # Jelaskan kode tersebut dengan #
+```
 
 ###  code snipet 3
+```python 
     """
 
     """
@@ -38,8 +43,10 @@ description: "Documentation about comment challenge in the python language"
     print (x)
     print (y) 
     # Jelaskan kode diatas dengan mengisi kolom komen "" ""
+```
 
 ###  code snipet 4
+```python
     """
     
     """
@@ -48,14 +55,16 @@ description: "Documentation about comment challenge in the python language"
     print(x)  
 
     # Isi bagian komen tersebut dengan penjelasan dan outputnya
+```
 ###  code snipet 5
+```python
     x = 4
     X = "Sally" # Jelaskan dengan rinci alur program tersebut dengan komen ini "" ""
     print(x)
     print(X)
+```
 
 ## Security and Privacy
-
 None
 
 ## Technical Summary
@@ -63,12 +72,12 @@ Optimal
 
 
 ## Spesifications
-
 None
 
 ## Compability
-
-None
+| Komponen | Status Kompatibilitas | Catatan |
+|---|---|---|
+|Python| None| None |
 
 ## Reference
 
