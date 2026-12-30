@@ -31,32 +31,34 @@ Boolean Values (`True` dan `False`)
 Contoh penggunaan Python Membership Operators dalam Python meliputi pemeriksaan keberadaan suatu nilai dalam list dan string menggunakan operator `in` dan `not in`.
 
 ### Code Snipet 1
-
-``buah = ["mangga", "jeruk", "anggur"]
+```python
+buah = ["mangga", "jeruk", "anggur"]
          print("jeruk" in buah)
          hasil :
-         True``
-
+         True
+```
 
 ### Code Snipet 2
-``Code Snippet 4**
+```python
       buah = ["apel", "pisang", "ceri"]
          print("nanas" not in buah)
          hasil :
-         True``
-
+         True
+```
 ### Code Snipet 3
-``teks = "Halo Dunia"
+```python
+teks = "Halo Dunia"
       print("H" in teks)
       print("halo" in teks)
       print("z" not in teks)
       hasil :
       True
       False
-      True``
-
+      True
+```
 ### Code Snipet 4
-``teks = "Perpustakaan"
+```python
+teks = "Perpustakaan"
          print("P" in teks)
          print("buku" in teks)
          print("z" not in teks)
@@ -64,18 +66,19 @@ Contoh penggunaan Python Membership Operators dalam Python meliputi pemeriksaan 
          True
          False
          True
-``
+```
 
 ### Code Snipet 5
-``teks : "Bunga Mawar"
+```python
+teks : "Bunga Mawar"
          print("M" in teks)
          print("melati" in teks)
          print("z" not in teks)
          hasil :
          True
          False
-         True``
-
+         True
+```
 ## Security and Privacy
 Contoh kode tidak menggunakan data pribadi atau informasi sensitif.
 
