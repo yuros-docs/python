@@ -170,7 +170,7 @@ print(s)  # hanya key yang masuk
 ```
 
 ## Security and Privacy
-Hati-hati kalau masukin data dari pengguna, mending dicek dulu sebelum ditambahin.
+Hati-hati jika masukin data dari pengguna, mending dicek dulu sebelum ditambahin.
 
 ## Technical Summary
 `add()` rata-rata waktunya O(1). Kalau `update()`, tergantung seberapa banyak isi yang ditambahin.
