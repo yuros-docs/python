@@ -1,128 +1,109 @@
-## Python Operators Code Challenge (Python Operators Code Challenge)
-|                |                                      |
-|----------------|--------------------------------------|
-| date           | 2026-12-29 08:43:00 +0700            |
-| title          | Python Operators                     |
-| group          |                                      |
-| sorts          | 1                                    |
-| terms          | Python, Operators                    |
-| owner          | Eka Resha Agustine                   |
-| description    | Python Operators                     |
+---
+date: 2026-12-30T07:10:00+07:00
+title: python-operators-basic-code-challenge
+group: python-operators
+sorts: 1
+terms: Programming
+owner: Eka Resha Agustine
+description: Challenge untuk menguji pemahaman tentang penggunaan operator aritmetika dan penugasan dalam Python.
+---
 
-### General
-Permasalahan
-Buatlah program Python dengan ketentuan berikut:
-1. Buat dua variabel, yaitu a = 15 dan b = 4.
-2. Tampilkan hasil modulus (%) dari a dibagi b.
-3. Tampilkan hasil floor division (//) dari a dibagi b.
-4. Tampilkan hasil perpangkatan (**) dari a pangkat b.
-5. Gunakan operator penugasan += untuk menambahkan nilai 10 ke variabel a
+## General 
+Challenge ini bertujuan untuk menguji pemahaman tentang penggunaan operator aritmetika dan penugasan dalam Python melalui lima instruksi pemrograman sederhana.
 
-### Attribute
-null
+## Attribute
+Arithmetic Operators (%, //, dan **).
+Assignment Operator (+=).
+Variables (a dan b).
+Numeric Values (15, 4, dan 10).
 
-### Example
+## Example
+Contoh penyelesaian Python Operators Code Challenge meliputi penggunaan operator modulus, floor division, perpangkatan, dan assignment untuk melakukan operasi aritmetika serta memperbarui nilai variabel.
 
-# Code Snippet 1
+### Code Snippet 1
+
+``python
 a = 15
 b = 4
+print(a % b)``
 
-print(a % b)
-print(a // b)
-print(a ** b)
+Output:
+``text
+3``
 
-a += 10
-print(a)
+### Code Snippet 2
 
-# Output:
-# 3
-# 3
-# 50625
-# 25
-
-
-# Code Snippet 2
-a = 20
-b = 6
-
-print(a % b)
-print(a // b)
-print(a ** b)
-
-a += 5
-print(a)
-
-# Output:
-# 2
-# 3
-# 64000000
-# 25
-
-
-# Code Snippet 3
-a = 12
-b = 5
-
-print(a % b)
-print(a // b)
-print(a ** b)
-
-a += 8
-print(a)
-
-# Output:
-# 2
-# 2
-# 248832
-# 20
-
-
-# Code Snippet 4
-a = 18
-b = 3
-
-print(a % b)
-print(a // b)
-print(a ** b)
-
-a += 7
-print(a)
-
-# Output:
-# 0
-# 6
-# 5832
-# 25
-
-
-# Code Snippet 5
-a = 25
+``python
+a = 15
 b = 4
+print(a // b)``
 
+Output:
+``text
+3``
+
+### Code Snippet 3
+
+``python
+a = 15
+b = 4
+print(a ** b)``
+
+Output:
+``text
+50625``
+
+### Code Snippet 4
+
+``python
+a = 15
+a += 10
+print(a)``
+
+Output:
+``text
+25``
+
+### Code Snippet 5
+
+``python
+a = 15
+b = 4
 print(a % b)
 print(a // b)
 print(a ** b)
+a += 10
+print(a)``
 
-a += 15
-print(a)
+Output:
+``text
+3
+3
+50625
+25``
 
-# Output:
-# 1
-# 6
-# 390625
-# 40
+## Security and Privacy
+Contoh kode tidak menggunakan data pribadi atau informasi sensitif.
 
-### Security and Privacy
-null
+## Technical Summary
+Mempelajari penggunaan operator aritmetika untuk melakukan modulus, pembagian bulat, dan perpangkatan, serta operator penugasan untuk memperbarui nilai variabel.
 
-### Technical Summary
-null
+## Spesifications
+Menggunakan variabel, nilai numerik, operator modulus (%), floor division (//), perpangkatan (**), dan assignment (+=).
 
-### Specifications
-null
+## Compability
+| Komponen | Keterangan |
+|---|---|
+| Bahasa Pemrograman | Python |
+| Versi | Python 3.x |
+| Variabel | `a` dan `b` |
+| Nilai Variabel | `15` dan `4` |
+| Operator Modulus | `%` |
+| Operator Floor Division | `//` |
+| Operator Perpangkatan | `**` |
+| Operator Assignment | `+=` |
+| Fungsi | `print()` |
+| Editor | IDLE, VS Code, PyCharm, dan editor Python lainnya |
 
-### Compatibility
-null
-
-### Reference
-null
+## Reference
+W3Schools. (n.d.). *Python operators code challenge*. https://www.w3schools.com/python/python_challenges_operators_basics.asp
