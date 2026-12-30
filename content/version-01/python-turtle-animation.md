@@ -1,5 +1,5 @@
 ---
-date: 2026-12-28 12:25:00 +0700
+date: 2026-12-28T12:25:00+07:00
 title: turtle animation
 group: python 
 sorts: 10
@@ -21,10 +21,11 @@ Gunakan tracer(0) untuk mematikan animasi, dan update() untuk menampilkan gambar
 contoh ini menggabungkan dua turtle, sebuah fungsi yang membuat mereka, dan langkah acak dari modul random.
 
 ## Attribute
-Contoh code dalam materi turtle shapes di W3Schools   
+Contoh code dalam materi turtle animation di W3Schools   
 
 1. Lebih dari satu turtle: Dua turtle
 
+``` python
 import turtle  
 
 red = turtle.Turtle()  
@@ -38,11 +39,13 @@ red.forward(100)
 blue.forward(100)  
 
 turtle.done()  
+```
 
 - Setiap turtle disimpan di variablenya sendiri, merah dan biru
 
 2. Bergerak sendiri: Turtle yang berjalan sendiri
 
+``` python
 import turtle  
 
 t = turtle.Turtle()  
@@ -56,11 +59,13 @@ def move():
 move()  
 
 turtle.done() 
+```
 
 - move() menggerakkan turtle sedikit, dan meminta untuk dijalankan lagi setelah 50 milidetik. Itu sekitar 20 kali per detik, yang terlihat seperti gerakan yang mulus. 
 
 3. Gambar semua sekligus:  Gambar 36 garis sekaligus
 
+``` python
 import turtle  
 
 t = turtle.Turtle()  
@@ -76,9 +81,11 @@ for i in range(36):
 screen.update()  
 
 turtle.done()  
+```
 
 4. Balapan turtle: Balapan dua kura-kura
 
+``` python
 import turtle  
 import random  
 
@@ -99,6 +106,7 @@ for i in range(25):
     blue.forward(random.randint(1, 10))  
 
 turtle.done()  
+```
 
 - racer() membuat seekor kura-kura, memindahkannya ke garis start, dan mengembalikannya. Pada setiap putaran loop, kedua kura-kura bergerak maju sejumlah pixel secara acak, dari 1 sampai 10.
 
@@ -107,6 +115,7 @@ turtle.done()
 ###  code snipet 1
 - Lebih dari satu turtle: Tiga turtle
 
+``` python
 import turtle  
 
 purple = turtle.Turtle()  
@@ -125,10 +134,12 @@ gray.forward(100)
 gold.forward(100)
 
 turtle.done()  
+```
   
 ###  code snipet 2
 - Bergerak sendiri: Turtle yang berjalan sendiri
 
+``` python
 import turtle  
 
 t = turtle.Turtle()  
@@ -142,10 +153,12 @@ def move():
 move()  
 
 turtle.done()  
+```
 
 ###  code snipet 3
 -Gambar semua sekligus:  Gambar 20 garis sekaligus
 
+``` python
 import turtle  
 
 t = turtle.Turtle()  
@@ -161,10 +174,12 @@ for i in range(20):
 screen.update()  
 
 turtle.done() 
+```
 
 ###  code snipet 4
 - Balapan turtle: Balapan tiga kura-kura
 
+``` python
 import turtle  
 import random  
 
@@ -187,10 +202,12 @@ for i in range(25):
     green.forward(random.randint(1, 10))
 
 turtle.done() 
+```
 
 ###  code snipet 5
 - Balapan turtle: Balapan dua kelinci
 
+``` python
 import turtle  
 import random  
 
@@ -211,6 +228,7 @@ for i in range(25):
     purple.forward(random.randint(1, 10))  
 
 turtle.done() 
+```
 
 ## Security and Privacy
 
@@ -234,7 +252,7 @@ Modul turtle menggunakan tkinter. Animasi dibuat dengan memperbarui posisi turtl
 | **Sistem Operasi** | **Dukungan** | **Catatan** | 
 |---|---|---|
 | Windows | Mendukung | Tkinter disertakan pada installer python.org |
-| MacOS | Mendukung | Tkinter disertakan pada installer pythom.org | 
+| MacOS | Mendukung | Tkinter disertakan pada installer python.org | 
 | Linux | Mendukung | Beberapa distribusi lain mengemas tkinter secara terpisah | 
 
 ## Reference
