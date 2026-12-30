@@ -15,53 +15,6 @@ description: "Cara mengirim data ke fungsi Python"
 ## General
 *Argument* itu data yang dikirim ke fungsi. *Parameter* adalah nama penampungnya di `def`, sedangkan argument adalah nilai aslinya. Jumlahnya harus pas, kecuali ada nilai default.
 
-Argument posisi harus ditulis sebelum keyword argument. Fungsi juga bisa mengembalikan tipe apa saja, misalnya list, tuple, atau dictionary.
-
-## Contoh 1: Satu argument
-```python
-def sapa(nama):
-    print("Halo", nama)---
-
-sapa("Sinta")
-```
-
-## Contoh 2: Nilai default
-```python
-def asal(kota="Bogor"):
-    print("Dari", kota)
-
-asal()
-asal("Depok")
-```
-
-## Contoh 3: Keyword argument (urutan bebas)
-```python
-def hewan(jenis, nama):
-    print(jenis, nama)
-
-hewan(nama="Mochi", jenis="kucing")
-```
-
-## Contoh 4: Mengirim list
-```python
-def tampil(buah):
-    for b in buah:
-        print(b)
-
-tampil(["apel", "jeruk"])
-```
-
-## Contoh 5: Hanya posisi (/) dan hanya keyword (*)
-```python
-def hitung(a, b, /, *, c):
-    return a + b + c
-
-print(hitung(1, 2, c=3))  # 6
-```
-
-Argument posisi harus ditulis sebelum keyword argument. Fungsi juga bisa mengembalikan tipe apa saja, misalnya list, tuple, atau dictionary.
-
-
 ## Attribute
 | Atribut | Keterangan |
 |---|---|
@@ -156,4 +109,4 @@ Jenis parameter: posisi saja, posisi atau keyword, `*args`, keyword saja, dan `*
 | Parameter posisi saja (/) | 3.8 | Error sintaks di versi lama |
 
 ## Reference
-https://www.w3schools.com/python/default.asp
+W3Schools. (n.d.). Python arguments. Retrieved December 28, 2026, from https://www.w3schools.com/python/python_arguments.asp
