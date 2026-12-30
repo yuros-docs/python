@@ -19,46 +19,75 @@ description: "Documentation python output in the python language"
 # Output Print Text
 
 ###  code snipet 1
+```python
    print("Hello, World!") # Output yang akan muncul adalah Hello World!
+```
 ###  code snipet 2
+```python
     print("Saya!") # Output yang akan muncul adalah Saya
+```
 ###  code snipet 3
+```python
     print("Saya Belajar Python!") # Output yang akan muncul adalah Saya Belajar
                                     Python!
+```
 ###  code snipet 4
+```python
     print("Have a good day.") # Output yang akan muncul adalah Have a good day
+```
 ###  code snipet 5
+```python
    print("Hello, World!", end=" ")
    print(" Salam kenal semuanya.!") # Output yang akan muncul adalah Hello, World!   Salam kenal Semuanya
+```
 
 # Output Print Numbers
 
 ###  code snipet 1
+```python
     print(10) # Output yang akan muncul adalah 10
+```
 ###  code snipet 2
+```python
     print(10 + 20) # Output yang akan muncul adalah hasil dari penjumlahan tersebut yaitu 30
+```
 ###  code snipet 3
+```python
     print(20 - 10) # Output yang akan muncul adalah hasil dari pengurangan tersebut yaitu 10
+```
 ###  code snipet 4 
+```python
     print(10 * 20) # Output yang akan muncul adalah hasil dari Perkalian tersebut yaitu 200
+```
 ###  code snipet 5
+```python
     print(23999) # Output yang akan muncul adalah 239999
+```
     
 # Challenge
 
 ###  code snipet 1
+```python
     # Berikan kode print nama dan jelaskan outputnya
+```
 ###  code snipet 2
+```python
     # Berikan kode print nama dan jelaskan outputnya
+```
 ###  code snipet 3
+```python
     # Berikan kode print nama dan angka dan jelaskan outputnya
+```
 ###  code snipet 4 
+```python
     # Berikan kode print matematika dan jelaskan outputnya
+```
 ###  code snipet 5
+```python
     # Berikan kode print angka dan jelaskan outputnya
+```
 
 ## Security and Privacy
-
 None
 
 ## Technical Summary
@@ -66,11 +95,12 @@ Optimal
 
 
 ## Spesifications
-
 None
 
 ## Compability
-None
+| Komponen | Status Kompatibilitas | Catatan |
+|---|---|---|
+|Python| None| None |
 
 ## Reference
 
