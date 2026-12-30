@@ -17,34 +17,41 @@ description: "Documentation about global variables in the python languages"
 ## Example
 
 ###  code snipet 1
+```python 
     x = 4 # ini global variabelnya
     def myfunc()
         print(5 + x) # akan memunculkan hasil pertambahan 5 + 4 yaitu 9
-###  code snipet 2
+```
+### code snippet 2
+``` 
      x = "keren" # Ini global variabel ke 2
     def myfunc():
       x = 10  # ini variabel ke 1 tetapi di fungsi yang berbeda
       print(10 * x) # jadi jika dijalankan adalah hasil dari perkalian 10 * 10 yang hasilnya 100
+```
 
 
 
 ###  code snipet 4
+```python
     def myfunc():
      global x # Jika menggunakan kata global di dalam fungsi yang memiliki variabel lokal, maka variabel tersebut akan menjadi global, dan bisa digunakan dimana saja
      x = "fantastic"
 
     myfunc()
     print("Python is " + x)  # hasilnya adalah Python is fantastic
-
+```
 ###  code snipet 5
+```python
     x = "menyenangkan" # Variabel global
     def myfunc():
     x = "seru" # Variabel lokal
      print("Python tidak " + x) # jika di jalankan akan menampilkan Python tidak seru
     myfunc()
     print("Python itu sangat " + x) # akan mengeprint variabel global, yang akan menampilkan Python itu sangat seru
+```
+    
 ## Security and Privacy
-
 None
 
 ## Technical Summary
@@ -52,11 +59,9 @@ Optimal
 
 
 ## Spesifications
-
 None
 
 ## Compability
-
 None
 
 ## Reference
