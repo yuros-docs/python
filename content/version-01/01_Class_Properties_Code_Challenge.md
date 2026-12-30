@@ -1,5 +1,5 @@
 ---
-date: 2026-12-28 09:00:00 +0700
+date: 2026-12-28T09:00:00+07:00
 title: "Class Properties – Code Challenge"
 group: Python
 sorts: 1
@@ -27,7 +27,10 @@ Materi lengkap, terjemahan, penjelasan, latihan, tabel, dan pembahasan dari file
 Contoh kode yang terdapat pada materi sumber:
 
 ```python
-# Membuat class Student
+
+# contoh 1
+
+Membuat class Student
 class Student:
     def __init__(self, name, grade):
         self.name = name
@@ -47,9 +50,66 @@ print(s1.grade)
 ```
 
 ```text
+contoh ke 2 
+
 A
 B
 ```
+# contoh ke 2 
+class Mahasiswa:
+    def __init__(self, nama, jurusan):
+        self.nama = nama
+        self.jurusan = jurusan
+
+m1 = Mahasiswa("Nadine", "Ilmu Perpustakaan")
+
+print(m1.nama)
+
+m1.nama = "Alya"
+
+print(m1.nama)
+
+output 
+Nadine
+Alya
+
+# contoh 3 
+
+class Barang:
+    def __init__(self, nama, harga):
+        self.nama = nama
+        self.harga = harga
+
+b1 = Barang("Laptop", 5000000)
+
+print(b1.harga)
+
+b1.harga = 4500000
+
+print(b1.harga)
+
+output
+5000000
+4500000
+
+# contoh 4
+
+class Person:
+    def __init__(self, nama, umur):
+        self.nama = nama
+        self.umur = umur
+
+p1 = Person("Andi", 20)
+
+print(p1.umur)
+
+p1.umur = 21
+
+print(p1.umur)
+
+output
+20
+21
 
 ## Security and Privacy
 
@@ -62,7 +122,7 @@ Materi sumber tidak membahas aspek keamanan dan privasi secara khusus. Karena it
 - Bentuk implementasi: class, object, property, method, dan/atau operasi khusus objek sesuai topik.
 - Rincian teknis dan penjelasan kode mengikuti materi sumber.
 
-## Specifications
+## Spesifications
 
 | Aspek | Keterangan |
 |---|---|
@@ -72,7 +132,7 @@ Materi sumber tidak membahas aspek keamanan dan privasi secara khusus. Karena it
 | Notasi kode | Sintaks Python |
 | Materi acuan | Materi yang disediakan dalam file `pyhton.md` |
 
-## Compatibility
+## Compability
 
 Materi sumber tidak memberikan daftar versi Python, sistem operasi, atau teknologi lain yang diuji kompatibilitasnya. Informasi tersebut tidak dapat dipastikan hanya dari materi yang diberikan.
 
@@ -92,58 +152,4 @@ File materi yang diberikan pengguna: `pyhton.md` (materi pembelajaran dan terjem
 
 ---
 
-## Materi Sumber
 
-# MATERI (1) Challenge: Class Properties
-
-Uji pemahaman tentang properti class dengan menyelesaikan tantangan pemrograman berikut.
-
-## Instruksi
-
-1. Buat class bernama `Student` dengan metode `__init__` yang menerima parameter `name` dan `grade`, kemudian simpan keduanya sebagai properti.
-2. Buat objek `s1` dengan nama `"Anna"` dan nilai `"A"`.
-3. Cetak nilai (`grade`) dari objek `s1`.
-4. Ubah nilai (`grade`) dari `s1` menjadi `"B"`.
-5. Cetak kembali nilai yang sudah diperbarui.
-
-## Jawaban Kode Python
-
-```python
-# Membuat class Student
-class Student:
-    def __init__(self, name, grade):
-        self.name = name
-        self.grade = grade
-
-# Membuat objek
-s1 = Student("Anna", "A")
-
-# Mencetak nilai
-print(s1.grade)
-
-# Mengubah nilai
-s1.grade = "B"
-
-# Mencetak nilai yang diperbarui
-print(s1.grade)
-```
-
-## Output
-
-```text
-A
-B
-```
-
-## Penjelasan
-
-| Kode | Keterangan |
-|---|---|
-| `class Student:` | Membuat class Student. |
-| `__init__()` | Metode konstruktor untuk menginisialisasi objek. |
-| `self.name = name` | Menyimpan nama mahasiswa. |
-| `self.grade = grade` | Menyimpan nilai mahasiswa. |
-| `s1 = Student("Anna", "A")` | Membuat objek s1. |
-| `print(s1.grade)` | Menampilkan nilai A. |
-| `s1.grade = "B"` | Mengubah nilai menjadi B. |
-| `print(s1.grade)` | Menampilkan nilai terbaru, yaitu B. |
