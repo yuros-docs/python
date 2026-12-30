@@ -185,7 +185,14 @@ program ini berjalan Optimal
 ## Spesifications
 none
 ## Compability
-Metode `__init__()` merupakan fitur inti class yang didukung di seluruh versi Python 3, serta sudah tersedia pada Python 2 meskipun versi tersebut tidak lagi didukung secara resmi. Contoh pada bagian `Example` menggunakan `f-string`, sehingga memerlukan Python 3.6 ke atas agar seluruh kode dapat berjalan tanpa error. Kode ini dapat dijalankan di Windows, macOS, dan Linux sesuai interpreter Python yang terpasang.
+| Teknologi / Versi | Dukungan `__init__()` & Parameter | Dukungan `f-string` | Keterangan |
+| :--- | :---: | :---: | :--- |
+| Python 3.6 ke atas | Ya | Ya | Metode `__init__()`, nilai bawaan parameter, banyak parameter, argumen bernama, `pass`, serta seluruh contoh pada bagian `Example` berjalan tanpa error. |
+| Python 3.0 – 3.5 | Ya | Tidak | Seluruh konsep `__init__()` didukung penuh, tetapi `code snipet` 1, 3, 4, dan 5 memakai `f-string` sehingga perlu diubah ke `.format()` agar tidak menghasilkan *SyntaxError*. |
+| Python 2 (tidak lagi didukung resmi) | Ya | Tidak | Metode `__init__()` sudah tersedia (disarankan mewarisi `object` untuk perilaku *new-style class*), namun `f-string` belum tersedia, pemanggilan `print(a, b)` akan mencetak *tuple* tanpa `from __future__ import print_function`, dan versi ini sudah tidak lagi didukung resmi. |
+| Sistem Operasi (Windows, macOS, Linux) | Ya | Ya | Bergantung pada versi interpreter Python yang terpasang. |
+| Framework & Library Python (Django, Flask, Pandas, NumPy) | Ya | Ya | Merupakan fitur inti Python, sehingga dapat digunakan bersama pustaka lain pada versi Python yang sesuai. |
+
 ## Reference
 
-- https://www.w3schools.com/python/python_class_init.asp
+W3Schools. (n.d.). *Python \_\_init\_\_() method*. https://www.w3schools.com/python/python_class_init.asp
