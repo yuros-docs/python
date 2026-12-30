@@ -1,16 +1,15 @@
-## Python Operator Precedence (Prioritas Operator Python)
-|                |                                      |
-|----------------|--------------------------------------|
-| date           | 2026-12-29 08:43:00 +0700            |
-| title          | Python Operators                     |
-| group          |                                      |
-| sorts          | 1                                    |
-| terms          | Python, Operators                    |
-| owner          | Eka Resha Agustine                   |
-| description    | Python Operators                     |
+---
+date: 2026-12-30T07:10:00+07:00
+title: python-operator-predence
+group: python-operators
+sorts: 1
+terms: Documentation
+owner: Eka Resha Agustine
+description: Dokumentasi Python Operator Precedence yang membahas urutan prioritas operator dalam menentukan pelaksanaan operasi pada ekspresi Python.
+---
 
+## General 
 
-### General
 Operator Precedence (Prioritas Operator)
 Prioritas operator menjelaskan urutan pelaksanaan operasi.
 Precedence Order (Urutan Prioritas)
@@ -34,79 +33,67 @@ Urutan prioritas dijelaskan dalam tabel di bawah ini, dimulai dengan prioritas t
 Left-to-Right Evaluation(Evaluasi Kiri-ke-Kanan)
 Jika dua operator memiliki prioritas yang sama, ekspresi dievaluasi dari kiri ke kanan.
 
-### Attribute
-null
 
-### Example
-**Contoh / Solusi**
-Tanda kurung memiliki prioritas tertinggi, artinya ekspresi di dalam tanda kurung harus dievaluasi terlebih dahulu:
+## Attribute
+Operator Precedence  
+Precedence Order  
+Left-to-Right Evaluation  
+Arithmetic Operators  
+Comparison Operators  
+Logical Operators  
+Bitwise Operators  
+Identity Operators  
+Membership Operators
 
-**Code Snippet 1**
-print((6 + 3) - (6 + 3))
-hasil : 0
+## Example
+Contoh penggunaan Python Operator Precedence dalam Python meliputi operasi aritmetika dan penggunaan tanda kurung untuk menentukan urutan pelaksanaan operasi serta menghasilkan nilai akhir dari suatu ekspresi.
+### Code Snipet 1
 
-**Code Snippet 2**
-print((4 + 3) - (9 + 3))
-hasil : -5
-
-**Code Snippet 3**
-print((5 + 2) - (5 + 1))
-hasil : 1
-Perkalian *memiliki prioritas lebih tinggi daripada penjumlahan +, dan oleh karena itu perkalian dievaluasi sebelum penjumlahan
-
-**Code Snippet 4**
-print(100 + 5 * 3)
-hasil : 115
-
-**Code Snippet 5**
-print(200 + 9 * 2)
-hasil : 218
+``print((6 + 3) - (6 + 3))
+hasil : 0``
 
 
-**Contoh / Solusi**
-Penjumlahan +dan pengurangan -memiliki prioritas yang sama, oleh karena itu kita mengevaluasi ekspresi dari kiri ke kanan
-**Code Snippet 1**
+### Code Snipet 2
+``print(100 + 5 * 3)
+hasil : 115``
 
-print(6 + 3 - 4 + 2)
+### Code Snipet 3
+``print(200 + 9 * 2)
+hasil : 218``
 
+### Code Snipet 4
+``print(10 + 2 - 5 + 3)
 hasil :
-7
+10``
 
-**Code Snippet 2**
-print(8 + 5 - 6 + 4)
-
+### Code Snipet 5
+``print(9 + 4 - 8 + 2)
 hasil :
-11
+7``
 
-**Code Snippet 3**
-print(10 + 2 - 5 + 3)
+## Security and Privacy
+Contoh kode tidak menggunakan data pribadi atau informasi sensitif.
 
-hasil :
-10
+## Technical Summary
+Python Operator Precedence menentukan urutan pelaksanaan operator dalam suatu ekspresi. Operator dengan prioritas lebih tinggi dikerjakan terlebih dahulu. Jika memiliki prioritas yang sama, evaluasi umumnya dilakukan dari kiri ke kanan, dengan beberapa pengecualian seperti operator perpangkatan (`**`).
 
-**Code Snippet 4**
-print(7 + 6 - 3 + 5)
+## Spesifications
+Menggunakan urutan prioritas operator Python, tanda kurung (`()`), operator aritmetika, operator perbandingan, operator logika, operator bitwise, operator identitas, dan operator keanggotaan untuk menentukan urutan pelaksanaan ekspresi.
 
-hasil :
-15
+## Compability
+| Komponen | Keterangan |
+|---|---|
+| Bahasa Pemrograman | Python |
+| Versi | Python 3.x |
+| Jenis Materi | Operator Precedence |
+| Pengaturan Prioritas | Precedence Order |
+| Evaluasi Ekspresi | Left-to-Right Evaluation |
+| Operator Aritmetika | `+`, `-`, `*`, `/`, `//`, `%`, `**` |
+| Operator Bitwise | `&`, `\|`, `^`, `~`, `<<`, `>>` |
+| Operator Perbandingan | `==`, `!=`, `>`, `<`, `>=`, `<=` |
+| Operator Logika | `not`, `and`, `or` |
+| Fungsi Pendukung | `print()` |
+| Editor | IDLE, VS Code, PyCharm, dan editor Python lainnya |
 
-**Code Snippet 5**
-print(9 + 4 - 8 + 2)
-
-hasil :
-7
-
-### Security and Privacy
-null
-
-### Technical Summary
-null
-
-### Specifications
-null
-
-### Compatibility
-null
-
-### Reference
-null
+## Reference
+W3Schools. (n.d.). *Python operator precedence*. https://www.w3schools.com/python/python_operators_precedence.asp
