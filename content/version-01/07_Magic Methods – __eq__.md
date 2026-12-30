@@ -1,5 +1,5 @@
 ---
-date: 2026-12-28 
+date: 2026-12-28T09:00:00+07:00
 title: "Magic Methods – __eq__"
 group: Python
 sorts: 7
@@ -133,7 +133,7 @@ Materi sumber tidak membahas aspek keamanan dan privasi secara khusus. Karena it
 - Bentuk implementasi: class, object, property, method, dan/atau operasi khusus objek sesuai topik.
 - Rincian teknis dan penjelasan kode mengikuti materi sumber.
 
-## Specifications
+## Spesifications
 
 | Aspek | Keterangan |
 |---|---|
@@ -143,7 +143,7 @@ Materi sumber tidak membahas aspek keamanan dan privasi secara khusus. Karena it
 | Notasi kode | Sintaks Python |
 | Materi acuan | Materi yang disediakan dalam file `pyhton.md` |
 
-## Compatibility
+## Compability
 
 Materi sumber tidak memberikan daftar versi Python, sistem operasi, atau teknologi lain yang diuji kompatibilitasnya. Informasi tersebut tidak dapat dipastikan hanya dari materi yang diberikan.
 
