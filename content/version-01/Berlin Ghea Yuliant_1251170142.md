@@ -109,14 +109,14 @@ import mysql.connector
 
 ### Instalasi MySQL Connector
 
-Sebelum menggunakan MySQL dengan Python, pasang MySQL Connector terlebih dahulu. Buka terminal atau CMD, lalu jalankan:
+### Code snippet 1: data siswa
 
 sql = "DELETE FROM customers WHERE name = %s"
 nama = ("John",)
 
 mycursor.execute(sql, nama)
 
-Setelah instalasi selesai, MySQL Connector sudah bisa digunakan dalam program Python. Lima contoh berikut menguji apakah connector terpasang dan dapat terhubung. Contoh 3 sampai 5 memerlukan server MySQL yang sedang berjalan.
+Output:
 
 print(mycursor.rowcount, "record(s) deleted")
 ```
@@ -126,7 +126,13 @@ print(mycursor.rowcount, "record(s) deleted")
 #### Menghapus data dengan kondisi alamat tertentu
 
 ```python
-import mysql.connector
+import sqlite3
+
+con = sqlite3.connect(":memory:")
+cur = con.cursor()
+
+cur.execute("CREATE TABLE buku (judul TEXT, harga INTEGER)")
+cur.execute("INSERT INTO buku VALUES ('Novel', 50000)")
 
 mydb = mysql.connector.connect(
     host="localhost",
@@ -139,7 +145,7 @@ mycursor = mydb.cursor()
 
 sql = "DELETE FROM customers WHERE address = 'Park Lane 38'"
 
-### Code snippet 2: Memeriksa versi connector
+#### Menambahkan jumlah peminjaman buku
 
 mydb.commit()
 
@@ -149,7 +155,10 @@ print(mycursor.rowcount, "record(s) deleted")
 #### Menghapus data berdasarkan alamat tertentu dengan parameter
 
 ```python
-import mysql.connector
+import sqlite3
+
+con = sqlite3.connect(":memory:")
+cur = con.cursor()
 
 mydb = mysql.connector.connect(
     host="localhost",
@@ -175,13 +184,15 @@ print(mycursor.rowcount, "record(s) deleted")
 #### Menghapus data berdasarkan nama lainnya
 
 ```python
-import mysql.connector
+import sqlite3
 
-koneksi = mysql.connector.connect(
-    host="localhost",
-    user="root",
-    password=""
-)
+con = sqlite3.connect(":memory:")
+cur = con.cursor()
+
+cur.execute("CREATE TABLE buku (judul TEXT, harga INTEGER)")
+cur.executemany("INSERT INTO buku VALUES (?, ?)", [
+    ("Novel", 50000), ("Komik", 20000), ("Kamus", 25000)
+])
 
 mycursor = mydb.cursor()
 
@@ -189,7 +200,9 @@ sql = "DELETE FROM customers WHERE name = 'Peter'"
 
 mycursor.execute(sql)
 
-### Code snippet 4: Memeriksa status koneksi
+### Code snippet 3: data barang
+
+#### Mengubah stok barang
 
 print(mycursor.rowcount, "record(s) deleted")
 ```
@@ -197,13 +210,14 @@ print(mycursor.rowcount, "record(s) deleted")
 #### Menghapus data berdasarkan alamat menggunakan input
 
 ```python
-import mysql.connector
+import sqlite3
 
-koneksi = mysql.connector.connect(
-    host="localhost",
-    user="root",
-    password=""
-)
+con = sqlite3.connect(":memory:")
+cur = con.cursor()
+
+cur.execute("CREATE TABLE barang (nama TEXT, stok INTEGER)")
+cur.execute("INSERT INTO barang VALUES ('Pensil', 20)")
+cur.execute("INSERT INTO barang VALUES ('Buku', 50)")
 
 mycursor = mydb.cursor()
 
@@ -213,7 +227,8 @@ sql = "DELETE FROM customers WHERE address = %s"
 
 mycursor.execute(sql, (alamat,))
 
-koneksi.close()
+cur.execute("SELECT * FROM barang")
+print(cur.fetchall())
 ```
 
 print(mycursor.rowcount, "record(s) deleted")
@@ -224,16 +239,241 @@ print(mycursor.rowcount, "record(s) deleted")
 #### Menghapus data berdasarkan nama dan alamat
 
 ```python
-import mysql.connector
+import sqlite3
 
-try:
-    koneksi = mysql.connector.connect(
-        host="localhost",
-        user="root",
-        password=""
-    )
+con = sqlite3.connect(":memory:")
+cur = con.cursor()
 
-    print("Koneksi berhasil")
+cur.execute("CREATE TABLE barang (nama TEXT, stok INTEGER)")
+cur.execute("INSERT INTO barang VALUES ('Pensil', 20)")
+
+cur.execute("UPDATE barang SET stok = stok + 5 WHERE nama = 'Pensil'")
+
+cur.execute("SELECT * FROM barang")
+print(cur.fetchall())
+```
+
+Output:
+
+```text
+[('Pensil', 25)]
+```
+
+#### Menghitung data berubah: stok di bawah 15
+
+```python
+import sqlite3
+
+con = sqlite3.connect(":memory:")
+cur = con.cursor()
+
+cur.execute("CREATE TABLE barang (nama TEXT, stok INTEGER)")
+cur.executemany("INSERT INTO barang VALUES (?, ?)", [
+    ("Pensil", 10), ("Buku", 50), ("Pulpen", 12)
+])
+
+cur.execute("UPDATE barang SET stok = 20 WHERE stok < 15")
+
+print(cur.rowcount, "data berhasil diubah")
+```
+
+Output:
+
+```text
+2 data berhasil diubah
+```
+
+### Code snippet 4: data anggota dan tabungan
+
+#### Mengubah umur anggota
+
+```python
+import sqlite3
+
+con = sqlite3.connect(":memory:")
+cur = con.cursor()
+
+cur.execute("CREATE TABLE anggota (nama TEXT, umur INTEGER)")
+cur.execute("INSERT INTO anggota VALUES ('Andi', 18)")
+cur.execute("INSERT INTO anggota VALUES ('Rina', 20)")
+
+cur.execute("UPDATE anggota SET umur = 19 WHERE nama = 'Andi'")
+
+cur.execute("SELECT * FROM anggota")
+print(cur.fetchall())
+```
+
+Output:
+
+```text
+[('Andi', 19), ('Rina', 20)]
+```
+
+#### Mengubah umur anggota dengan variabel
+
+```python
+import sqlite3
+
+con = sqlite3.connect(":memory:")
+cur = con.cursor()
+
+cur.execute("CREATE TABLE anggota (nama TEXT, umur INTEGER)")
+cur.execute("INSERT INTO anggota VALUES ('Dina', 18)")
+
+nama = "Dina"
+umur = 19
+
+cur.execute("UPDATE anggota SET umur = ? WHERE nama = ?", (umur, nama))
+
+cur.execute("SELECT * FROM anggota")
+print(cur.fetchall())
+```
+
+Output:
+
+```text
+[('Dina', 19)]
+```
+
+#### Menambahkan saldo tabungan
+
+```python
+import sqlite3
+
+con = sqlite3.connect(":memory:")
+cur = con.cursor()
+
+cur.execute("CREATE TABLE tabungan (nama TEXT, saldo INTEGER)")
+cur.execute("INSERT INTO tabungan VALUES ('Dina', 100000)")
+
+cur.execute("UPDATE tabungan SET saldo = saldo + 50000 WHERE nama = 'Dina'")
+
+cur.execute("SELECT * FROM tabungan")
+print(cur.fetchall())
+```
+
+Output:
+
+```text
+[('Dina', 150000)]
+```
+
+#### Menghitung data berubah: umur di bawah 20 tahun
+
+```python
+import sqlite3
+
+con = sqlite3.connect(":memory:")
+cur = con.cursor()
+
+cur.execute("CREATE TABLE anggota (nama TEXT, umur INTEGER)")
+cur.executemany("INSERT INTO anggota VALUES (?, ?)", [
+    ("Andi", 18), ("Rina", 22), ("Doni", 19)
+])
+
+cur.execute("UPDATE anggota SET umur = 20 WHERE umur < 20")
+
+print(cur.rowcount, "data berhasil diubah")
+```
+
+Output:
+
+```text
+2 data berhasil diubah
+```
+
+### Code snippet 5: data koleksi dan pemain
+
+#### Mengubah tahun terbit buku
+
+```python
+import sqlite3
+
+con = sqlite3.connect(":memory:")
+cur = con.cursor()
+
+cur.execute("CREATE TABLE koleksi (judul TEXT, tahun INTEGER)")
+cur.execute("INSERT INTO koleksi VALUES ('Bumi', 2014)")
+cur.execute("INSERT INTO koleksi VALUES ('Hujan', 2016)")
+
+cur.execute("UPDATE koleksi SET tahun = 2015 WHERE judul = 'Bumi'")
+
+cur.execute("SELECT * FROM koleksi")
+print(cur.fetchall())
+```
+
+Output:
+
+```text
+[('Bumi', 2015), ('Hujan', 2016)]
+```
+
+#### Mengubah tahun terbit dengan variabel
+
+```python
+import sqlite3
+
+con = sqlite3.connect(":memory:")
+cur = con.cursor()
+
+cur.execute("CREATE TABLE koleksi (judul TEXT, tahun INTEGER)")
+cur.execute("INSERT INTO koleksi VALUES ('Bumi', 2014)")
+
+judul = "Bumi"
+tahun = 2018
+
+cur.execute("UPDATE koleksi SET tahun = ? WHERE judul = ?", (tahun, judul))
+
+cur.execute("SELECT * FROM koleksi")
+print(cur.fetchall())
+```
+
+Output:
+
+```text
+[('Bumi', 2018)]
+```
+
+#### Menambahkan poin permainan
+
+```python
+import sqlite3
+
+con = sqlite3.connect(":memory:")
+cur = con.cursor()
+
+cur.execute("CREATE TABLE pemain (nama TEXT, skor INTEGER)")
+cur.execute("INSERT INTO pemain VALUES ('Andi', 50)")
+
+cur.execute("UPDATE pemain SET skor = skor + 20 WHERE nama = 'Andi'")
+
+cur.execute("SELECT * FROM pemain")
+print(cur.fetchall())
+```
+
+Output:
+
+```text
+[('Andi', 70)]
+```
+
+#### Menghitung data berubah: skor di bawah 100
+
+```python
+import sqlite3
+
+con = sqlite3.connect(":memory:")
+cur = con.cursor()
+
+cur.execute("CREATE TABLE pemain (nama TEXT, skor INTEGER)")
+cur.executemany("INSERT INTO pemain VALUES (?, ?)", [
+    ("Andi", 80), ("Rani", 120), ("Doni", 90)
+])
+
+cur.execute("UPDATE pemain SET skor = skor + 10 WHERE skor < 100")
+
+print(cur.rowcount, "data berhasil diubah")
+```
 
 sql = """
 DELETE FROM customers
