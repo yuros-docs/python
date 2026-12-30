@@ -17,26 +17,27 @@ description: "Documentation about data types in the python language"
 ## Example
 
 ###  code snipet 1
-    
+```python
     # Text types : Agar bisa menampilkan huruf, type datanya itu string
     # Contoh Kode Text Types : 
-    x = "Hello World"
+    x = "Hello World" # Kode 1
     print(x)  
      # Jika (x) di print akan tertampil type  data string yaitu Hello World,
 
-    x = 'Hello World!'
+    x = 'Hello World!'  # Kode 2
     print(x)
 
-    x = "Juna"
+    x = "Juna" # Kode 3
     print(x)
 
-    x = "Algoritma"
+    x = "Algoritma" # Kode 4
     print(x)
 
-    x = "Python"
+    x = "Python" # Kode 5
     print(x)
-
+```
 ###  code snipet 2
+```python 
     # Numeric Types : agar bisa menampilkan angka, type datanya itu ada Integer, Float, dan Complex
     # Contoh kode:
         Int : #Angka real
@@ -59,19 +60,43 @@ description: "Documentation about data types in the python language"
 
         float : #Desimal
         x = 20.4
+        print(X)
+        
         x = 20.5
+        print(x)
+        
         x = 20.6
+        print(x)
+        
         x = 20.7
+        print(x)
+        
         x = 20.8
+        print(x)
+
+        # Jika fungsi print dijalankan, akan menampilkan bilangan float/desimal
 
         Complex : # Gabungan antara angka real dan imajinari
         x = 1j
+        print(x)
+        
         x = 2j
+        print(x)
+        
         x = 3j
+        print(x)
+        
         x = 4j
+        print(x)
+        
         x = 5j
+        print(x)
+
+        # Jika fungsi print dijalankan, akan menampilkan bilangan kompleks
+```
 
 ###  code snipet 3
+```python
     # Sequence types : berisikan urutan
     # Contoh kode: 
         List: # Menggunakan []
@@ -98,27 +123,31 @@ description: "Documentation about data types in the python language"
         x = range(0,9)
         x = range(0,10)
         # Jika di bawah masing masing variabel ditambah dengan fungsi print, maka akan menampilkan data berurutan dari yang kita minta, misal 0,5, yang berarti akan muncul data dari 0 sampai 5
-
+```
 
 ###  code snipet 4
+```python
     # Mapping types: Mencari data melalui pasangan
     # Contoh Kode: 
     x = {"name" : "John", "age" : 36}
     print (x) # Akan memanggil semua yang ada di data x
     
-    x = {"name": kira}
+    x = {"name" :"kira"}
     print(x)
 
     x = {"age" : 36}
     print(x)
 
-    x = {"name"}
+    x = {"name" : "Rasya" }
     print(x)
 
+    x("name" : "rapik", "Umur" : 20)
+    print(x)
     # Mapping types ini alurnya seperti kata kunci dan valuenya, misal variabel x yang paling atas, name itu berdiri sebagai kata kunci dan john itu sebagai valuenya, seterusnya age itu kata kunci dan valuenya itu 36, mapping types akan memanggil berurutan dari kata kunci dan valuenya, jika ditambah fungsi print
-
+```
 
 ###  code snipet 5
+```python
     # Set Types: Mencari data lalu membuang duplikat
     # Contoh Kode: 
     Set: # Menggunakan Kurawal
@@ -148,8 +177,10 @@ description: "Documentation about data types in the python language"
     print(x)
 
     # Frozenset itu seperti Frozen, atau beku yang berarti elemen di dalam frozenset itu tidak bisa diubah ubah seperti add elemen dan remove, dan frozenset juga bisa membuat elemen berjalan tanpa ada perubahan
+```
 
 ### code snipet 6
+```python
     # Boolean type : Berisikan hanya tentang true atau false
     # Contoh Kode:
 
@@ -175,20 +206,18 @@ description: "Documentation about data types in the python language"
         print(type(x))
 
         # Maksud dari kode diatas itu akan print type data bool yang hanya berisi true atau false, dan print(type(x)) itu akan menampilkan kelas dari kode tersebut yaitu booelan 
+```
 
 
 # code snipet 7
+  ```python  
      # Binary Types : Berisikan bytes, bytearray, memoryview
       # Contoh Kode:
         # Bytes: 
-        
-        
          data_bytes = b"Halo Python"
         print(data_bytes)        # Output: b'Halo Python'
         print(type(data_bytes))  # Output: <class 'bytes'>
 
-      
-      
         teks_asli = data_bytes.decode("utf-8")
         print(teks_asli)  
         bagian1 = b"Belajar "
@@ -198,14 +227,10 @@ description: "Documentation about data types in the python language"
         # Output: b'Belajar Python'
         
        
-       
         bagian1 = b"Belajar "
         bagian2 = b"Python"
         potongan = gabungan[0:7]
         print(potongan)          # Output: b'Belajar'
-
-
-
 
 
         nama = "Budi Santoso"
@@ -214,22 +239,45 @@ description: "Documentation about data types in the python language"
         print(nama_bytes)        # Output: b'Budi Santoso'
         print(type(nama_bytes))  # Output: class bytes
 
+       
+        data = bytes ([1,2,3])
+        print(list(data)) # Ini akan mengeprint semua data yang ada di data = bytes
+        print(data[0]) # Ini akan menampilkan data yang berada di paling kiri yaitu 1
+        print(len(data)) # Ini akan menampilkan jumlah datanya, yaitu ada 3 angka 
 
             
             
             
     #ByteArray:
-     # Membuat bytearray kosong dengan kapasitas 4 byte
+        # Membuat bytearray kosong dengan kapasitas 4 byte
         data_kosong = bytearray(4)
         print(data_kosong)  
         # Output: bytearray(b'\x00\x00\x00\x00')
         # Bedanya bytearray dengan memoryview adalah, data byte array itu bisa diubah, tidak seperti memoryview yang tidak bisa diubah/tetap
 
-    # Mengisi elemen pertama dan terakhir
+        # Mengisi elemen pertama dan terakhir
         data_kosong[0] = 65  # Huruf 'A'
         data_kosong[3] = 90  # Huruf 'Z'
         print(data_kosong) 
          # Output: bytearray(b'A\x00\x00Z')
+
+        data = bytearray ([1,2,3])
+        data [0] = 99 # Data ke 1 akan menjadi nomor 99
+        print(list(data)) # Akan menampilkan 99, 2, 3
+
+        data = bytearray([10,20])
+        data.append(30) # Untuk menambahkan 30 ke posisi paling terakhir
+        print(list(data)) # akan menampilkan list data 10-30
+
+        data = bytearray ([10,20,30])
+        data.pop()      # untuk menghapus data terakhir
+        print(list(data)) # akan menghapus angka paling belakang yaitu 30
+
+        
+
+
+        
+    
 
         
      # Memory View:
@@ -254,11 +302,12 @@ description: "Documentation about data types in the python language"
         print(type(x)) # Output <class 'memoryview'>
         
     # Maksud dari kode itu adalah kita membuat contoh variabel x paling atas, objek 5 bytes/ bytes(5) dan bytes itu bersifat immutable, atau tidak bisa diubah
-
+```
 ### Code snipet 8
+```python
     # None Types : Di Python, NoneType adalah tipe data dari objek None yang dipakai untuk menandakan "tidak ada nilai" atau "belum diisi" (mirip null di bahasa lain).
 
-     # Menyiapkan variabel kosong
+    # Menyiapkan variabel kosong
     hasil_ujian = None
     print(hasil_ujian)        # Output: None
     print(type(hasil_ujian))  # Output: <class 'NoneType'>
@@ -267,15 +316,15 @@ description: "Documentation about data types in the python language"
 
     data_user = None
     if data_user is None:
-        print(data_user)  
-        # Output: None #Outputnya none dikarenakan belum diisi/none
+    print(data_user)  
+    # Output: None #Outputnya none dikarenakan belum diisi/none
    
     
     
     def buat_profil(nama, hobi=None): # Jika hobinya none, maka akan menampilkan text kosong/none
-     print(f"Nama: {nama}")
-     if hobi is not None:
-     print(f"Hobi: {hobi}")
+    print(f"Nama: {nama}")
+    if hobi is not None:
+    print(f"Hobi: {hobi}")
     buat_profil("Siti")             # Hanya mencetak Nama
     buat_profil("Budi", "tidur")    # Mencetak Nama dan Hobi
 
@@ -288,7 +337,7 @@ description: "Documentation about data types in the python language"
     # Tetapi saat statusnya diubah menjadi none, outputnya menjadi tidak ada/none
     status = None
     print(status)  # Output: None
-
+```
 
 
 
