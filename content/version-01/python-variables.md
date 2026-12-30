@@ -46,7 +46,6 @@ description: "Documentation variables in the python language"
     print(X)
 
 ## Security and Privacy
-
 None
 
 ## Technical Summary
@@ -54,12 +53,12 @@ Optimal
 
 
 ## Spesifications
-
 None
 
 ## Compability
-
-None
+| Komponen | Status Kompatibilitas | Catatan |
+|---|---|---|
+|Python| None| None |
 
 ## Reference
 
