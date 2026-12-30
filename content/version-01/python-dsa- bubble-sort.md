@@ -1,5 +1,5 @@
 ---
-date: 2026-12-29T13:39+07:00
+date: 2026-12-29T13:39:00+07:00
 title: "python-dsa-bubble-sort"
 group: "DSA"
 sorts: 246
