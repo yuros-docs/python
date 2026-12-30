@@ -1,5 +1,5 @@
 ---
-date: 2026-12-29
+date: 2026-12-29T14:23+07:00
 title: "python-sqlite-intro"
 group: "DSA"
 sorts: 253
@@ -170,10 +170,13 @@ for baris in cur.fetchall():
 None
 ## Technical Summary
 None
-## Specifications
+## Spesifications
 None
 ## Compability
-Basic Desktop Computer
+|Komponen|Keterangan|
+|---|---|
+|perangkat|Basic Desktop Computer (Windows, macOS, Linux)|
+|runtime|python 3.x|
 
 ## Reference
 - W3Schools. (n.d.). Python -SQLite Intro part. https://www.w3schools.com/python/python_sqlite.asp  (Diakses pada 29 Desember 2026).
