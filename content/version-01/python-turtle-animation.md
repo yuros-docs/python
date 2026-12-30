@@ -2,7 +2,7 @@
 date: 2026-12-28T12:25:00+07:00
 title: turtle animation
 group: python 
-sorts: 10
+sorts: 67
 terms: programing
 owner: Nadiya Noviana Lestari
 description: Mengatur kecepatan dan gerak animasi
