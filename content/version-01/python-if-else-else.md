@@ -22,8 +22,6 @@ Catatan: Pernyataan else harus berada di akhir. Anda tidak dapat menggunakan eli
 
 ## Example
 
-Conain of example of code
-
 ###  code snipet 1 - Pernyataan else
 ```
 a = 200
