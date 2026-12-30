@@ -1,17 +1,17 @@
 ---
 date: 2026-12-28 16:00:00 +0700
-title: Python Sets
-group: Python Sets
+title: himpunan Python
+group: python sets
 sorts: 68
 terms: programming
-owner: Tiara Sasa Sabilah
-description: Membahas pengertian dan cara membuat set di Python
+owner: tiara sasa sabilah
+description: membahas pengertian dan cara membuat set di python
 ---
-# General
-## Sets
+## General
+**Sets**  
 Set dipakai untuk menyimpan beberapa nilai dalam satu variabel, set tidak berurutan, tidak punya indeks, dan tidak boleh ada nilai ganda. Item yang sudah ada tidak bisa diganti, tapi kita bisa menambah atau menghapus item.
 
-# Attributes
+## Attributes
 | Fungsi/Perintah | Pengertian |
 |---|---|
 | `{}` | Membuat set yang ada isinya |
@@ -19,8 +19,8 @@ Set dipakai untuk menyimpan beberapa nilai dalam satu variabel, set tidak beruru
 | `len()` | Menghitung jumlah item |
 | `type()` | Melihat tipe data |
 
-# Examples
-## Examples 1: Membuat Set  
+## Examples
+**Examples 1: Membuat Set**    
 thisset = {"apple", "banana", "cherry"}  
 print(thisset)  
 
@@ -44,7 +44,7 @@ print(nilai)
 hari = {"Senin", "Selasa"}    
 print("Senin" in hari)  
 
-## Examples 2: Tidak Boleh Duplikat
+**Examples 2: Tidak Boleh Duplikat**  
 thisset = {"apple", "banana", "cherry", "apple"}  
 print(thisset)  
 
@@ -66,7 +66,7 @@ print({True, 1, 2})  # True dan 1 dianggap sama
 **Example 2.5**  
 print({False, 0})  # False dan 0 dianggap sama  
 
-## Examples 3: Panjang Set  
+**Examples 3: Panjang Set**     
 thisset = {"apple", "banana", "cherry"}  
 print(len(thisset))  
 
@@ -86,7 +86,7 @@ print(len({9, 9, 9}))
 **Example 3.5**  
 print(len(set("banana")))  
 
-## Examples 4: Tipe Data dalam Set  
+**Examples 4: Tipe Data dalam Set**    
 set1 = {"abc", 34, True, 40, "male"}  
 print(set1)  
 print(type(set1))  
@@ -106,7 +106,7 @@ print({(1, 2), (3, 4)})  # tuple boleh
 **Example 4.5**  
 print({"Sari", 17, 3.5})  
 
-## Examples 5: Constructor set()  
+**Examples 5: Constructor set()**    
 thisset = set(("apple", "banana", "cherry"))  
 print(thisset)  
 
@@ -119,7 +119,6 @@ print(set("halo"))
 **Example 5.3**  
 print(set(range(5)))  
 
-
 **Example 5.4**  
 kosong = set()  
 print(type(kosong))  
@@ -128,17 +127,17 @@ print(type(kosong))
 t = ("x", "y", "x")  
 print(set(t))  
 
-# Security and Privacy
+## Security and Privacy
 Tidak ada dampak khusus. Set tidak mengenkripsi data.
 
-# Technical Summary
+## Technical Summary
 Mengecek apakah suatu item ada di dalam set rata-rata membutuhkan waktu O(1) dan urutan tampilan set bisa berbeda-beda.
 
-# Specifications
+## Specifications
 Set adalah tipe data bawaan Python.
 
-# Compatibility
+## Compatibility
 Semua contoh bisa dijalankan di Python 3.
 
-# References
+## References
 W3Schools: https://www.w3schools.com/python/python_sets.asp
