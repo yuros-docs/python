@@ -1,425 +1,144 @@
 ---
-date: 2026-12-27T20:04:00+07:00
-title: "python mysql select from"
+date: 2026-12-27T13:04:00+07:00
+title: "python sqlite save to file"
 group: "python"
-sorts: 114
+sorts: 108
 terms: "programming"
 owner: Berlin Ghea Yuliant
-description: "Mempelajari cara mengambil dan menampilkan data dari tabel MySQL menggunakan Python dan MySQL Connector."
+description: "Materi tentang cara menyimpan database ke dalam sebuah file agar data yang telah dibuat tidak hilang ketika program ditutup dan dapat digunakan kembali saat dibutuhkan."
 ---
 
 ## General
 
-Materi ini membahas cara mengambil data yang tersimpan dalam tabel database MySQL menggunakan Python. Proses pengambilan data dilakukan dengan perintah SQL SELECT melalui fungsi execute() pada MySQL Connector. Hasil pencarian dapat ditampilkan menggunakan fetchall() untuk mengambil seluruh baris data atau fetchone() untuk mengambil satu baris data. Pengguna juga dapat memilih kolom tertentu sesuai kebutuhan.
+Materi tentang cara menyimpan database SQLite ke dalam sebuah file menggunakan Python. Dengan memberikan nama file pada `sqlite3.connect()`, data tetap tersimpan setelah program ditutup dan dapat dibuka, ditambah, diubah, atau dihapus kembali.
 
 ## Attribute
 
 | Attribute | Pengertian | Fungsi |
 |---|---|---|
-| Data Selection | Proses mengambil data dari tabel database. | Menampilkan data yang tersimpan dalam tabel. |
-| SELECT | Perintah SQL untuk mengambil data. | Memilih data dari satu atau beberapa kolom tabel. |
-| SELECT * | Perintah untuk mengambil seluruh kolom dalam tabel. | Menampilkan semua kolom dari data yang dipilih. |
-| fetchall() | Metode untuk mengambil seluruh baris hasil query. | Mengambil semua data yang sesuai dengan perintah SELECT. |
-| fetchone() | Metode untuk mengambil satu baris hasil query. | Mengambil satu data dari hasil pencarian. |
-| execute() | Fungsi untuk menjalankan perintah SQL melalui Python. | Menjalankan query SELECT pada database. |
-| Security and Privacy | Aspek keamanan dan privasi dalam pengambilan data. | Membatasi pengambilan data sesuai kebutuhan dan menggunakan parameter query untuk menghindari SQL Injection. |
+| Security and Privacy | Aspek keamanan dan privasi data yang disimpan dalam file database. | Melindungi file database agar tidak diakses, disalin, atau diubah oleh pihak yang tidak berwenang. |
+| Data Integrity | Aspek yang berkaitan dengan keutuhan dan ketepatan data dalam database. | Memastikan data yang tersimpan tetap utuh dan sesuai, termasuk dengan menyimpan perubahan melalui commit(). |
+| Query Safety | Aspek keamanan dalam penulisan dan penggunaan perintah SQL. | Mengurangi risiko SQL Injection dengan menggunakan parameter (?) untuk nilai dari input pengguna. |
 
 ## Example
 
-Contoh memakai tabel `customers` dengan kolom `name` dan `address` yang sudah berisi data. Jika setelah fetchone() masih ada baris tersisa dan akan menjalankan query lain, gunakan `mydb.cursor(buffered=True)`.
+Jalankan snippet secara berurutan. Jika snippet 1 atau 2 dijalankan berulang, data yang sama akan tersimpan lebih dari sekali.
 
-### Code snippet 1: seluruh data dan kolom
-
-#### Menampilkan seluruh data pelanggan
+### Code snippet 1: menyimpan database ke file perpustakaan.db
 
 ```python
-import mysql.connector
+import sqlite3
 
-mydb = mysql.connector.connect(
-    host="localhost",
-    user="yourusername",
-    password="yourpassword",
-    database="mydatabase"
-)
+koneksi = sqlite3.connect("perpustakaan.db")
+kursor = koneksi.cursor()
 
-mycursor = mydb.cursor()
-mycursor.execute("SELECT * FROM customers")
+kursor.execute("CREATE TABLE IF NOT EXISTS buku (judul TEXT)")
+kursor.execute("INSERT INTO buku VALUES ('Katalogisasi')")
 
-myresult = mycursor.fetchall()
-
-for data in myresult:
-    print(data)
-
-mydb.close()
+koneksi.commit()
+koneksi.close()
 ```
 
-#### Menampilkan kolom nama dan alamat
+### Code snippet 2: menyimpan beberapa data buku
 
 ```python
-import mysql.connector
+import sqlite3
 
-mydb = mysql.connector.connect(
-    host="localhost",
-    user="yourusername",
-    password="yourpassword",
-    database="mydatabase"
-)
+koneksi = sqlite3.connect("perpustakaan.db")
+kursor = koneksi.cursor()
 
-mycursor = mydb.cursor()
-mycursor.execute("SELECT name, address FROM customers")
+kursor.execute("CREATE TABLE IF NOT EXISTS buku (judul TEXT)")
+kursor.execute("INSERT INTO buku VALUES ('Kearsipan')")
+kursor.execute("INSERT INTO buku VALUES ('Metadata')")
 
-hasil = mycursor.fetchall()
-
-for data in hasil:
-    print(data)
-
-mydb.close()
+koneksi.commit()
+koneksi.close()
 ```
 
-#### Mengambil satu baris data
+### Code snippet 3: membuka database dan menampilkan data
 
 ```python
-import mysql.connector
+import sqlite3
 
-mydb = mysql.connector.connect(
-    host="localhost",
-    user="yourusername",
-    password="yourpassword",
-    database="mydatabase"
-)
+koneksi = sqlite3.connect("perpustakaan.db")
+kursor = koneksi.cursor()
 
-mycursor = mydb.cursor()
-mycursor.execute("SELECT * FROM customers")
+kursor.execute("SELECT * FROM buku")
+hasil = kursor.fetchall()
 
-myresult = mycursor.fetchone()
+print(hasil)
 
-print(myresult)
-
-mydb.close()
+koneksi.close()
 ```
 
-### Code snippet 2: variabel dan kolom nama
+Output (setelah snippet 1 dan 2 dijalankan sekali):
 
-#### Menampilkan data menggunakan variabel
-
-```python
-import mysql.connector
-
-mydb = mysql.connector.connect(
-    host="localhost",
-    user="yourusername",
-    password="yourpassword",
-    database="mydatabase"
-)
-
-mycursor = mydb.cursor()
-
-query = "SELECT * FROM customers"
-mycursor.execute(query)
-
-hasil = mycursor.fetchall()
-
-for data in hasil:
-    print(data)
-
-mydb.close()
+```text
+[('Katalogisasi',), ('Kearsipan',), ('Metadata',)]
 ```
 
-#### Menampilkan kolom nama saja
+### Code snippet 4: mengubah data buku yang tersimpan
 
 ```python
-import mysql.connector
+import sqlite3
 
-mydb = mysql.connector.connect(
-    host="localhost",
-    user="yourusername",
-    password="yourpassword",
-    database="mydatabase"
+koneksi = sqlite3.connect("perpustakaan.db")
+kursor = koneksi.cursor()
+
+kursor.execute(
+    "UPDATE buku SET judul = ? WHERE judul = ?",
+    ("Pengolahan Informasi", "Katalogisasi")
 )
 
-mycursor = mydb.cursor()
-mycursor.execute("SELECT name FROM customers")
-
-hasil = mycursor.fetchall()
-
-for data in hasil:
-    print(data[0])
-
-mydb.close()
+koneksi.commit()
+koneksi.close()
 ```
 
-#### Mengambil satu nama pelanggan
+### Code snippet 5: menghapus data buku tertentu
 
 ```python
-import mysql.connector
+import sqlite3
 
-mydb = mysql.connector.connect(
-    host="localhost",
-    user="yourusername",
-    password="yourpassword",
-    database="mydatabase"
+koneksi = sqlite3.connect("perpustakaan.db")
+kursor = koneksi.cursor()
+
+kursor.execute(
+    "DELETE FROM buku WHERE judul = ?",
+    ("Metadata",)
 )
 
-mycursor = mydb.cursor()
-mycursor.execute("SELECT name FROM customers")
-
-hasil = mycursor.fetchone()
-
-if hasil:
-    print("Nama pelanggan:", hasil[0])
-else:
-    print("Data tidak ditemukan")
-
-mydb.close()
-```
-
-### Code snippet 3: perulangan dan kolom alamat
-
-#### Menampilkan data menggunakan perulangan
-
-```python
-import mysql.connector
-
-mydb = mysql.connector.connect(
-    host="localhost",
-    user="yourusername",
-    password="yourpassword",
-    database="mydatabase"
-)
-
-mycursor = mydb.cursor()
-mycursor.execute("SELECT * FROM customers")
-
-for data in mycursor.fetchall():
-    print("Data pelanggan:", data)
-
-mydb.close()
-```
-
-#### Menampilkan kolom alamat saja
-
-```python
-import mysql.connector
-
-mydb = mysql.connector.connect(
-    host="localhost",
-    user="yourusername",
-    password="yourpassword",
-    database="mydatabase"
-)
-
-mycursor = mydb.cursor()
-mycursor.execute("SELECT address FROM customers")
-
-hasil = mycursor.fetchall()
-
-for data in hasil:
-    print(data[0])
-
-mydb.close()
-```
-
-#### Mengambil satu alamat pelanggan
-
-```python
-import mysql.connector
-
-mydb = mysql.connector.connect(
-    host="localhost",
-    user="yourusername",
-    password="yourpassword",
-    database="mydatabase"
-)
-
-mycursor = mydb.cursor()
-mycursor.execute("SELECT address FROM customers")
-
-hasil = mycursor.fetchone()
-
-if hasil:
-    print("Alamat:", hasil[0])
-else:
-    print("Data tidak ditemukan")
-
-mydb.close()
-```
-
-### Code snippet 4: format tampilan dan variabel query
-
-#### Menampilkan data dengan format tertentu
-
-```python
-import mysql.connector
-
-mydb = mysql.connector.connect(
-    host="localhost",
-    user="yourusername",
-    password="yourpassword",
-    database="mydatabase"
-)
-
-mycursor = mydb.cursor()
-mycursor.execute("SELECT name, address FROM customers")
-
-hasil = mycursor.fetchall()
-
-for data in hasil:
-    print("Nama:", data[0])
-    print("Alamat:", data[1])
-    print("----------------")
-
-mydb.close()
-```
-
-#### Menggunakan variabel query
-
-```python
-import mysql.connector
-
-mydb = mysql.connector.connect(
-    host="localhost",
-    user="yourusername",
-    password="yourpassword",
-    database="mydatabase"
-)
-
-mycursor = mydb.cursor()
-
-query = "SELECT name, address FROM customers"
-mycursor.execute(query)
-
-for data in mycursor.fetchall():
-    print("Nama dan alamat:", data)
-
-mydb.close()
-```
-
-#### Menampilkan nama dan alamat dari satu baris
-
-```python
-import mysql.connector
-
-mydb = mysql.connector.connect(
-    host="localhost",
-    user="yourusername",
-    password="yourpassword",
-    database="mydatabase"
-)
-
-mycursor = mydb.cursor()
-mycursor.execute("SELECT name, address FROM customers")
-
-hasil = mycursor.fetchone()
-
-if hasil:
-    print("Nama:", hasil[0])
-    print("Alamat:", hasil[1])
-else:
-    print("Data tidak ditemukan")
-
-mydb.close()
-```
-
-### Code snippet 5: jumlah data dan daftar nama
-
-#### Menghitung jumlah data pelanggan
-
-```python
-import mysql.connector
-
-mydb = mysql.connector.connect(
-    host="localhost",
-    user="yourusername",
-    password="yourpassword",
-    database="mydatabase"
-)
-
-mycursor = mydb.cursor()
-mycursor.execute("SELECT * FROM customers")
-
-hasil = mycursor.fetchall()
-
-print("Jumlah data pelanggan:", len(hasil))
-
-mydb.close()
-```
-
-#### Menampilkan nama pelanggan dalam daftar
-
-```python
-import mysql.connector
-
-mydb = mysql.connector.connect(
-    host="localhost",
-    user="yourusername",
-    password="yourpassword",
-    database="mydatabase"
-)
-
-mycursor = mydb.cursor()
-mycursor.execute("SELECT name FROM customers")
-
-daftar_nama = mycursor.fetchall()
-
-for nama in daftar_nama:
-    print("Nama pelanggan:", nama[0])
-
-mydb.close()
-```
-
-#### Mengambil data satu per satu
-
-```python
-import mysql.connector
-
-mydb = mysql.connector.connect(
-    host="localhost",
-    user="yourusername",
-    password="yourpassword",
-    database="mydatabase"
-)
-
-mycursor = mydb.cursor()
-mycursor.execute("SELECT * FROM customers")
-
-data1 = mycursor.fetchone()
-data2 = mycursor.fetchone()
-
-print("Data pertama:", data1)
-print("Data kedua:", data2)
-
-mydb.close()
+koneksi.commit()
+koneksi.close()
 ```
 
 ## Security and Privacy
 
-- Ambil hanya kolom yang diperlukan, terutama jika tabel berisi data pribadi.
-- Jika query memakai input pengguna, gunakan parameter %s.
-- Berikan hak SELECT saja kepada akun yang hanya perlu membaca data.
-- Jangan menyimpan password database langsung di dalam kode yang dibagikan.
+- Simpan file database di folder yang aksesnya terbatas. SQLite bawaan tidak mengenkripsi file maupun menyediakan akun pengguna.
+- Cadangkan file database secara berkala.
+- Jangan mengunggah file database berisi data pribadi ke repositori publik.
 
 ## Technical Summary
 
-Pengambilan data menggunakan Python dilakukan dengan perintah SQL SELECT. Metode fetchall() digunakan untuk mengambil seluruh baris hasil query, sedangkan fetchone() digunakan untuk mengambil satu baris data. Pengguna juga dapat menentukan kolom tertentu agar hanya data yang dibutuhkan saja yang ditampilkan.
+Materi ini menggunakan modul sqlite3 pada Python untuk membuat dan mengakses database SQLite dalam bentuk file. Nama file ditentukan melalui fungsi `sqlite3.connect()`. Perintah `commit()` digunakan untuk menyimpan perubahan, sedangkan `close()` digunakan untuk menutup koneksi setelah selesai.
 
 ## Spesifications
 
 - Bahasa pemrograman: Python 3
-- Pustaka: MySQL Connector/Python
-- Database: MySQL Server
-- Kebutuhan: server MySQL aktif, database `mydatabase`, dan tabel `customers`
+- Modul: sqlite3 (bagian dari pustaka standar Python)
+- Database: SQLite, disimpan dalam file `perpustakaan.db`
+- Lokasi file: path relatif dihitung dari folder kerja saat program dijalankan
 
 ## Compability
 
 | Teknologi | Kompatibilitas | Keterangan |
 |---|---|---|
-| Python | Didukung | Menjalankan perintah pengambilan data. |
-| MySQL Connector/Python | Didukung | Menghubungkan program dengan database. |
-| MySQL Server | Didukung | Memproses query dan mengembalikan hasil. |
-| MySQL Workbench | Didukung | Memeriksa data yang diambil. |
+| Python 3 | Didukung | Menggunakan modul bawaan sqlite3. |
+| DB Browser for SQLite | Didukung | Dapat membuka dan mengelola file database. |
+| Windows, macOS, Linux | Didukung | Format file SQLite dapat dipindahkan antarsistem operasi. |
+| Aplikasi lain yang mendukung SQLite | Didukung | File yang sama dapat digunakan kembali. |
 
 ## Reference
 
-- Oracle. (n.d.). *MySQL Connector/Python developer guide*. https://dev.mysql.com/doc/connector-python/en/
-- Oracle. (n.d.). *SELECT statement*. MySQL. https://dev.mysql.com/doc/refman/8.4/en/select.html
-- W3Schools. (n.d.). *Python MySQL select from*. https://www.w3schools.com/python/python_mysql_select.asp
+- Python Software Foundation. (n.d.). *sqlite3 — DB-API 2.0 interface for SQLite databases*. https://docs.python.org/3/library/sqlite3.html
+- SQLite. (n.d.). *Database file format*. https://www.sqlite.org/fileformat.html
+- W3Schools. (n.d.). *Python SQLite file*. https://www.w3schools.com/python/python_sqlite_file.asp
