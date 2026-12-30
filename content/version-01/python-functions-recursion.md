@@ -1,11 +1,11 @@
 ---
 date: 2026-12-29T09:00:00+07:00
-title: Functions – Recursion
-group: Python
+title: "Functions–Recursion"
+group: "Python"
 sorts: 7
-terms: database
-owner: Renayla Nawwaf Putri Marenda
-description: Fungsi yang memanggil dirinya sendiri
+terms: "programming"
+owner: "Renayla Nawwaf Putri Marenda"
+description: "Fungsi yang memanggil dirinya sendiri"
 ---
 
 ---
