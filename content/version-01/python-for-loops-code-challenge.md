@@ -28,11 +28,9 @@ for fruit in fruits:
 Menggabungkan pembuatan list fruits, perulangan for yang berhenti saat "pisang" memakai break, perulangan berbasis range(3), serta perulangan for yang melewati "pisang" memakai continue.
 
 ## Attribute
--
+Catatan: for loops biasanya mengaitkan perulangan dengan penghentian dini (break), dan pelompatan iterasi (continue),
 
 ## Example
-
-Conain of example of code
 
 ###  code snipet 1
 ```
