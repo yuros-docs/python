@@ -1,11 +1,11 @@
 ---
 date: 2026-12-29T09:00:00+07:00
-title: Arrays
-group: Python
+title: "Arrays"
+group: "Python"
 sorts: 12
-terms: database
-owner: Renayla Nawwaf Putri Marenda
-description: Menyimpan banyak nilai dengan list sebagai array
+terms: "programming"
+owner: "Renayla Nawwaf Putri Marenda"
+description: "Menyimpan banyak nilai dengan list sebagai array"
 ---
 
 ---
