@@ -5,7 +5,7 @@ group: python
 sorts: 108
 terms: programming
 owner: Berlin Ghea Yuliant
-description:  Materi tentang cara menyimpan database ke dalam sebuah file agar data yang telah dibuat tidak hilang ketika program ditutup dan dapat digunakan kembali saat dibutuhkan.
+description:  materi tentang cara menyimpan database ke dalam sebuah file agar data yang telah dibuat tidak hilang ketika program ditutup dan dapat digunakan kembali saat dibutuhkan.
 ---
 
 ## General
