@@ -182,7 +182,7 @@ Tidak ada.
 
 ## Compability
 
-| Teknologi / Komponen | Hubungan dengan Selection Sort | Keterangan |
+| Teknologi / Komponen | Hubungan dengan Create Table | Keterangan |
 |---|---|---|
 | Python | Bahasa pemrograman | Digunakan untuk menjalankan perintah SQL melalui modul SQLite. |
 | sqlite3 | Modul bawaan python | Digunakan untuk menghubungkan Python dengan database SQLite. |
