@@ -1,19 +1,19 @@
 ---
 date: 2026-12-28 13:00:00 +0700
-title: Mengurai Tuple
-group: Tuple Python
+title: mengurai tuple
+group: tuple python
 sorts: 61
 terms: programming
-owner: Tiara Sasa Sabilah
-description: Membahas cara membongkar isi tuple ke dalam variabel di Python
+owner: tiara sasa sabilah
+description: membahas cara membongkar isi tuple ke dalam variabel di python
 ---
-# General 
-## Unpack Tuples
+## General 
+**Unpack Tuples**   
 Waktu membuat tuple, kita memasukkan beberapa nilai ke satu variabel. Ini disebut *packing*.sedangkan *Unpacking* adalah mengeluarkan nilai-nilai itu ke beberapa variabel yang berbeda.
 Dengan *unpacking*, setiap item dalam tuple bisa langsung digunakan melalui variabel masing-masing, jumlah variabel yang digunakan harus sesuai dengan jumlah item di dalam tuple. Namun, kita juga bisa menggunakan tanda * untuk menampung sisa item jika jumlah variabel lebih sedikit.
 
  
-# Attributes
+## Attributes
 | Fungsi/Perintah | Pengertian |
 |---|---|
 | Packing | Memasukkan beberapa nilai ke dalam satu tuple |
@@ -22,7 +22,7 @@ Dengan *unpacking*, setiap item dalam tuple bisa langsung digunakan melalui vari
 | `print()` | Menampilkan hasil ke layar |
  
 # Examples
-## Examples 1: Unpacking Tuple  
+**Examples 1: Unpacking Tuple**   
 fruits = ("apple", "banana", "cherry")
 (green, yellow, red) = fruits
  
@@ -45,17 +45,17 @@ warna = ("merah", "hijau", "biru")
 a, b, c = warna  
 print(c, b, a)
 
-**Example 1.4**
+**Example 1.4**  
 a, b = (1, 2)  
 a, b = b, a  # tukar nilai  
 print(a, b)
  
-**Example 1.5**  
+**Example 1.5**   
 tanggal = (28, 12, 2026)  
 hari, bulan, tahun = tanggal  
 print(f"{hari}/{bulan}/{tahun}")
  
-## Examples 2: Asterisk (*) di Akhir
+**Examples 2: Asterisk (*) di Akhir**   
 fruits = ("apple", "banana", "cherry", "strawberry", "raspberry")
 (green, yellow, *red) = fruits
  
@@ -83,12 +83,12 @@ antrian = ("A", "B", "C", "D")
 pertama, kedua, *menunggu = antrian  
 print(menunggu)
 
-**Example 2.5**
+**Example 2.5**  
 x = (1, 2)  
 a, b, *c = x  
 print(c)  # list kosong: []
  
-## Examples 3: Asterisk (*) di Tengah atau Awal
+**Examples 3: Asterisk (*) di Tengah atau Awal**   
 fruits = ("apple", "mango", "papaya", "pineapple", "cherry")  
 (green, *tropic, red) = fruits
  
@@ -96,7 +96,7 @@ print(green)
 print(tropic)  
 print(red)  
 
-**Example 3.1**  
+**Example 3.1**   
 angka = (1, 2, 3, 4, 5)  
 awal, *tengah, akhir = angka  
 print(tengah)  
