@@ -1,5 +1,5 @@
 ---
-date: 2026-12-28
+date: 2026-12-30T15:05:00+07:00
 title: "Python Strings"
 group: "Python"
 sorts: 24
@@ -70,4 +70,4 @@ print("expensive" not in txt)
 | Cek Kata dalam Teks | `"kata" in txt` | `txt.includes("kata")` | `txt.contains("kata")` | Peka huruf besar dan kecil (case-sensitive) |
 
 ## Reference
-- W3Schools - [Python Strings](https://www.w3schools.com/python/python_strings.asp)
+-  W3Schools - [Python Strings](https://www.w3schools.com/python/python_strings.asp)
