@@ -1,5 +1,5 @@
 ---
-date: 2026-12-29
+date: 2026-12-29T14:31+07:00
 title: "python-dsa-Counting Sort"
 group: "DSA"
 sorts: 250
@@ -212,7 +212,10 @@ None
 ## Spesifications
 None
 ## Compability
-Basic Desktop Computer
+|Komponen|Keterangan|
+|---|---|
+|perangkat|Basic Desktop Computer (Windows, macOS, Linux)|
+|runtime|python 3.x|
 
 ## Reference
 - W3Schools. (n.d.). Python - Counting Sort. https://www.w3schools.com/python/python_dsa_countingsort.asp (Diakses pada 29 Desember 2026).
