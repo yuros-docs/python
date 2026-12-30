@@ -1,5 +1,5 @@
 ---
-date: 2026-12-28 11:14:00 +0700
+date: 2026-12-28T11:14:00+07:00
 title: tkinter entry
 group: python
 sorts: 4
@@ -21,10 +21,11 @@ Jika pengguna mengetik sesuatu tidak dengan angka bulat, int() akan memberikan e
 Gunakan delete() untuk menghapus teks dari kolom teks.
 
 ## Attribute
-Contoh code dalam materi turtle colors di W3Schools  
+Contoh code dalam materi tkinter entry di W3Schools  
 
 1. Kolom teks: Membuat kolom teks
 
+``` python
 import tkinter as tk  
 
 window = tk.TK()  
@@ -34,9 +35,11 @@ entry = tk.Entry(window)
 entry.pack()  
 
 window.mainloop() 
+```
 
 2. Dapatkan teks: Menyapa pengguna
 
+``` python
 import tkinter as tk  
 
 window = tk.TK()  
@@ -57,11 +60,13 @@ label = tk.Label(window)
 label.pack()  
 
 window.mainloop()
+```
 
 - entry.get() digunakan untuk mengembalikan teks du bidang teks, sebagai string.
 
 3. Dapatkan angka: Menggandakan sebuah angka
 
+``` python
 import tkinter as tk  
 
 window = tk.TK()  
@@ -82,9 +87,11 @@ label = tk.Label(window)
 label.pack()  
 
 window.mainloop()
+```
 
 4. Bersihkan kolom teks: Bersihkan kolom teks setelah salam
 
+``` python
 import tkinter as tk  
 
 window = tk.Tk()  
@@ -106,6 +113,7 @@ label = tk.Label(window)
 label.pack()  
 
 window.mainloop() 
+```
 
 - delete(o, tk.END) untuk menghapus semuanya, dari karakter pertama (0) hingga akhir (tk.END).  
 
@@ -114,6 +122,7 @@ window.mainloop()
 ###  code snipet 1
 - Kolom teks: Membuat kolom teks
 
+``` python
 import tkinter as tk  
 
 window = tk.TK()  
@@ -123,10 +132,12 @@ entry = tk.Entry(window)
 entry.pack()  
 
 window.mainloop() 
+```
 
 ###  code snipet 2
 - Dapatkan teks: Menyapa pengguna
 
+``` python
 import tkinter as tk  
 
 window = tk.TK()  
@@ -147,10 +158,12 @@ label = tk.Label(window)
 label.pack()  
 
 window.mainloop()
+```
 
 ###  code snipet 3
 - Dapatkan teks: Keterangan pengguna
 
+``` python
 import tkinter as tk  
 
 window = tk.TK()  
@@ -171,10 +184,12 @@ label = tk.Label(window)
 label.pack()  
 
 window.mainloop()
+```
 
 ###  code snipet 4
 - Dapatkan angka: Menggandakan 3 sebuah angka 
 
+``` python
 import tkinter as tk  
 
 window = tk.TK()  
@@ -195,10 +210,12 @@ label = tk.Label(window)
 label.pack()  
 
 window.mainloop()
+```
 
 ###  code snipet 5 
 - Bersihkan kolom teks: Bersihkan kolom teks setelah salam
 
+``` python
 import tkinter as tk  
 
 window = tk.Tk()  
@@ -220,6 +237,7 @@ label = tk.Label(window)
 label.pack()  
 
 window.mainloop()  
+```
 
 ## Security and Privacy
 
@@ -246,7 +264,7 @@ Entry merupakan bagian kelas widget pada modul tkinter untuk teks satu baris. Is
 | **Sistem Operasi** | **Dukungan** | **Catatan** | 
 |---|---|---|
 | Windows | Mendukung | Tkinter disertakan pada installer python.org |
-| MacOS | Mendukung | Tkinter disertakan pada installer pythom.org | 
+| MacOS | Mendukung | Tkinter disertakan pada installer python.org | 
 | Linux | Mendukung | Beberapa distribusi lain mengemas tkinter secara terpisah |
 
 ## Reference
