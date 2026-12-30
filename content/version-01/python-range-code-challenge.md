@@ -1,11 +1,11 @@
 ---
 date: 2026-12-29T09:00:00+07:00
-title: Range – Latihan Kode
-group: Python
+title: "Range–Latihan Kode"
+group: "Python"
 sorts: 11
-terms: database
-owner: Renayla Nawwaf Putri Marenda
-description: Latihan kode materi range
+terms: "programming"
+owner: "Renayla Nawwaf Putri Marenda"
+description: "Latihan kode materi range"
 ---
 
 ---
