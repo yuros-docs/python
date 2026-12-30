@@ -1,5 +1,5 @@
 ---
-date: 2026-12-24 
+date: 2026-12-24T09:00:00+0700
 title: Python Inheritance
 group: python
 sorts: 14
