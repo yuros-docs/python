@@ -1,11 +1,11 @@
 
 date: 2026-12-29T09:00:00+07:00
-title: Functions – Arguments
+title: "Functions-Arguments"
 group: Python
 sorts: 2
-terms: database
-owner: Renayla Nawwaf Putri Marenda
-description: Cara mengirim data ke fungsi Python
+terms: "programming"
+owner: "Renayla Nawwaf Putri Marenda"
+description: "Cara mengirim data ke fungsi Python"
 ---
 
 ---
