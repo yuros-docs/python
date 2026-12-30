@@ -1,17 +1,17 @@
 ---
 date: 2026-12-28 17:59:00 +0700
-title: Remove Set Items
-group: Python Sets
+title: hapus item set
+group: python sets
 sorts: 71
 terms: programming
-owner: Tiara Sasa Sabilah
-description: Membahas cara menghapus item set di Python
+owner: tiara sasa sabilah
+description: membahas cara menghapus item set di python
 ---
-# General
-## Remove Set Items
+## General
+**Remove Set Items**  
 Untuk menghapus item set bisa pakai `remove()`, `discard()`, atau `pop()`. Kalau mau mengosongkan set pakai `clear()`, dan kalau mau menghapus set-nya pakai `del`.
 
-# Attributes
+## Attributes
 | Fungsi/Perintah | Pengertian |
 |---|---|
 | `remove()` | Menghapus item, error kalau tidak ada |
@@ -20,8 +20,8 @@ Untuk menghapus item set bisa pakai `remove()`, `discard()`, atau `pop()`. Kalau
 | `clear()` | Mengosongkan set |
 | `del` | Menghapus set sepenuhnya |
 
-# Examples
-## Examples 1: remove()  
+## Examples
+**Examples 1: remove()**    
 thisset = {"apple", "banana", "cherry"}  
 thisset.remove("banana")  
 print(thisset)  
@@ -54,7 +54,7 @@ try:
 except KeyError:  
     print("Item tidak ada")  
 
-## Examples 2: discard()
+**Examples 2: discard()**  
 thisset = {"apple", "banana", "cherry"}  
 thisset.discard("banana")  
 print(thisset)  
@@ -85,28 +85,28 @@ for n in (2, 4, 6):
     s.discard(n)  
 print(s)  
 
-## Examples 3: pop()
+**Examples 3: pop()**  
 thisset = {"apple", "banana", "cherry"}  
 x = thisset.pop()  
 print(x)  
 print(thisset)  
 
-**Example 3.1**  
+**Example 3.1**   
 a = {10, 20}  
 print(a.pop())  
 print(a)  
 
-**Example 3.2**  
+**Example 3.2**   
 s = {"satu"}  
 item = s.pop()  
 print(item, s)  
 
-**Example 3.3**  
+**Example 3.3**   
 s = {1, 2, 3}  
 s.pop()  
 print(len(s))  
 
-**Example 3.4**  
+**Example 3.4**   
 s = {4, 5, 6}  
 while s:  
     print(s.pop())  
@@ -118,7 +118,7 @@ try:
 except KeyError:  
     print("Set kosong")  
 
-## Examples 4: clear()  
+**Examples 4: clear()**    
 thisset = {"apple", "banana", "cherry"}  
 thisset.clear()  
 print(thisset)  
@@ -150,7 +150,7 @@ b = a
 a.clear()  
 print(b)  # ikut kosong  
 
-## Examples 5: del 
+**Examples 5: del**  
 thisset = {"apple", "banana", "cherry"}  
 del thisset  
 print(thisset)  # NameError  
@@ -182,17 +182,17 @@ try:
 except NameError:  
     print("Set sudah dihapus")  
 
-# Security and Privacy
+## Security and Privacy
 `del` dan `clear()` tidak menjamin data benar-benar hilang dari memori jadi jangan diandalkan untuk menghapus data rahasia.
 
-# Technical Summary
+## Technical Summary
 `remove()`, `discard()`, dan `pop()` rata-rata O(1). `clear()` O(n).
 
-# Specifications
+## Specifications
 `remove()`, `discard()`, `pop()`, dan `clear()` adalah method bawaan set.
 
-# Compatibility
+## Compatibility
 Semua contoh bisa dijalankan di Python 3.
 
-# References
+## References
 W3Schools: https://www.w3schools.com/python/python_sets_remove.asp
