@@ -177,5 +177,6 @@ none
 | Python 3.0 – 3.5 | Ya | Tidak | Konsep OOP didukung penuh, tetapi `code snipet` 2, 3, dan 5 memakai `f-string` sehingga perlu diubah ke `.format()` agar tidak menghasilkan *SyntaxError*. |
 | Python 2 (tidak lagi didukung resmi) | Ya | Tidak | Fitur OOP sudah tersedia, namun `f-string` belum tersedia dan versi ini tidak lagi didukung resmi. |
 | Sistem Operasi (Windows, macOS, Linux) | Ya | Ya | Bergantung pada versi interpreter Python yang terpasang. |
-| Framework & Library Python (Django, Flask, Pandas, NumPy) | Ya | Ya | OOP merupakan fitur inti Python, sehingga dapat digunakan bersama pustaka lain pada versi Python yang sesuai. |## Reference
+| Framework & Library Python (Django, Flask, Pandas, NumPy) | Ya | Ya | OOP merupakan fitur inti Python, sehingga dapat digunakan bersama pustaka lain pada versi Python yang sesuai. |
+## Reference
 W3Schools. (n.d.). *Python OOP*. https://www.w3schools.com/python/python_oop.asp
