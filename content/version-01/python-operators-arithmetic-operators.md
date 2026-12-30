@@ -38,21 +38,22 @@ Mathematical Operations
 Contoh penggunaan Arithmetic Operators dalam Python meliputi operasi penjumlahan, pengurangan, perkalian, pembagian, modulo, perpangkatan, dan pembagian bulat menggunakan nilai numerik dan variabel.
 
 ### Code Snipet 1
-
-`` x = 5
+```python
+   x = 5
    y = 3
    print(x + y)
-   hasil : 8``
-
-
+   hasil : 8
+```
 ### Code Snipet 2
-``x = 5
+```python
+   x = 5
    y = 2
    print(x % y)
-   hasil : 1``
-
+   hasil : 1
+```
 ### Code Snipet 3
-``x = 15
+```python
+   x = 15
    y = 4
    print(x + y)
    print(x - y)
@@ -68,19 +69,22 @@ Contoh penggunaan Arithmetic Operators dalam Python meliputi operasi penjumlahan
    3.75
    3
    50625
-   3``
-
+   3
+```
 ### Code Snipet 4
-``x = 12
+```python
+   x = 12
    y = 5
    print(x / y)
-   hasil : 2.4``
-
+   hasil : 2.4
+```
 ### Code Snipet 5
-``x = 12
+```python
+   x = 12
    y = 5
    print(x // y)
-   hasil : 2``
+   hasil : 2
+```
 
 ## Security and Privacy
 Contoh kode tidak menggunakan data pribadi atau informasi sensitif.
