@@ -4,7 +4,7 @@ title: "Matplotlib Scatter"
 group: "matplotlib"
 sorts: 455
 terms: "programing"
-owner: your name
+owner: Ahmad Faqih
 description: "How to draw scatter plots and set marker color, colormap, size, and transparency"
 ---
 
