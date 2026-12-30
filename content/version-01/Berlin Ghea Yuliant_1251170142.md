@@ -1,35 +1,34 @@
 ---
-date: 2026-12-27T17:04:00+07:00
-title: "python mysql create table"
+date: 2026-12-27T17:49:00+07:00
+title: "python mysql create database"
 group: "python"
-sorts: 112
+sorts: 111
 terms: "programming"
 owner: Berlin Ghea Yuliant
-description: "Mempelajari cara membuat tabel baru di dalam database MySQL menggunakan Python dan MySQL Connector."
+description: "Mempelajari cara membuat database baru dan memeriksa keberadaan database MySQL menggunakan Python."
 ---
 
 ## General
 
-Materi ini membahas cara membuat tabel pada database MySQL menggunakan Python. Pembuatan tabel dilakukan dengan perintah SQL CREATE TABLE melalui fungsi execute() pada MySQL Connector. Tabel digunakan untuk menyimpan data dalam bentuk baris dan kolom. Setiap kolom dapat memiliki nama dan tipe data tertentu, serta dapat dilengkapi dengan aturan seperti PRIMARY KEY untuk menentukan identitas unik setiap data.
+Materi ini membahas cara membuat database MySQL melalui program Python menggunakan MySQL Connector. Pembuatan database dilakukan dengan perintah SQL CREATE DATABASE, sedangkan untuk memeriksa database yang tersedia dapat menggunakan perintah SHOW DATABASES. Selain itu, Python juga dapat mencoba menghubungkan diri ke database tertentu untuk memastikan database tersebut sudah tersedia.
 
 ## Attribute
 
 | Attribute | Pengertian | Fungsi |
 |---|---|---|
-| Table Creation | Proses membuat tabel baru dalam database. | Menyediakan struktur untuk menyimpan data. |
-| CREATE TABLE | Perintah SQL untuk membuat tabel. | Membuat tabel beserta kolom-kolomnya. |
-| Columns | Bagian tabel yang berisi nama dan tipe data. | Menentukan jenis informasi yang dapat disimpan. |
-| Data Types | Jenis data yang digunakan pada setiap kolom. | Mengatur bentuk data, seperti teks, angka, dan tanggal. |
-| PRIMARY KEY | Kunci utama yang memiliki nilai unik pada setiap baris. | Membedakan setiap data dalam tabel. |
-| Security and Privacy | Aspek keamanan dan privasi dalam pengelolaan tabel. | Mengatur hak akses agar data hanya dapat dikelola oleh pengguna yang berwenang. |
+| Database Creation | Proses membuat database baru di MySQL. | Menyediakan tempat untuk menyimpan dan mengelola data. |
+| CREATE DATABASE | Perintah SQL untuk membuat database. | Membuat database baru sesuai nama yang ditentukan. |
+| SHOW DATABASES | Perintah SQL untuk menampilkan daftar database. | Memeriksa database yang tersedia pada server MySQL. |
+| Database Connection | Hubungan antara Python dengan server MySQL. | Memungkinkan Python menjalankan perintah untuk membuat dan memeriksa database. |
+| Security and Privacy | Aspek keamanan akun dan akses database. | Melindungi username, password, dan hak akses database agar tidak digunakan oleh pihak yang tidak berwenang. |
 
 ## Example
 
-Setiap snippet berisi pembuatan tabel, pemeriksaan tabel, dan penerapan Primary Key. Contoh Primary Key memakai nama tabel yang sama dengan contoh pembuatan tabel. Karena itu, hapus dulu tabel lama (`DROP TABLE nama_tabel`) atau gunakan database latihan lain sebelum menjalankannya. `DROP TABLE` menghapus tabel beserta seluruh datanya.
+Setiap snippet berisi tiga langkah: membuat database, memeriksa daftar database, dan menghubungkan ke database. Ganti `yourusername` dan `yourpassword` dengan akun MySQL milik sendiri.
 
-### Code snippet 1: tabel customers
+### Code snippet 1: database dasar
 
-#### Membuat tabel customers
+#### Membuat database sederhana
 
 ```python
 import mysql.connector
@@ -37,23 +36,17 @@ import mysql.connector
 mydb = mysql.connector.connect(
     host="localhost",
     user="yourusername",
-    password="yourpassword",
-    database="mydatabase"
+    password="yourpassword"
 )
 
 mycursor = mydb.cursor()
-mycursor.execute("""
-CREATE TABLE customers (
-    name VARCHAR(255),
-    address VARCHAR(255)
-)
-""")
+mycursor.execute("CREATE DATABASE mydatabase")
 
-print("Tabel customers berhasil dibuat")
+print("Database berhasil dibuat")
 mydb.close()
 ```
 
-#### Memeriksa tabel customers
+#### Menampilkan semua database
 
 ```python
 import mysql.connector
@@ -61,21 +54,19 @@ import mysql.connector
 mydb = mysql.connector.connect(
     host="localhost",
     user="yourusername",
-    password="yourpassword",
-    database="mydatabase"
+    password="yourpassword"
 )
 
 mycursor = mydb.cursor()
-mycursor.execute("SHOW TABLES")
+mycursor.execute("SHOW DATABASES")
 
-for tabel in mycursor:
-    if tabel[0] == "customers":
-        print("Tabel customers ditemukan")
+for database in mycursor:
+    print(database)
 
 mydb.close()
 ```
 
-#### Membuat tabel customers dengan Primary Key
+#### Menghubungkan ke database
 
 ```python
 import mysql.connector
@@ -87,22 +78,13 @@ mydb = mysql.connector.connect(
     database="mydatabase"
 )
 
-mycursor = mydb.cursor()
-mycursor.execute("""
-CREATE TABLE customers (
-    id INT AUTO_INCREMENT PRIMARY KEY,
-    name VARCHAR(255),
-    address VARCHAR(255)
-)
-""")
-
-print("Tabel dengan Primary Key berhasil dibuat")
+print("Berhasil terhubung ke database")
 mydb.close()
 ```
 
-### Code snippet 2: tabel students
+### Code snippet 2: database perpustakaan
 
-#### Membuat tabel students
+#### Membuat database perpustakaan
 
 ```python
 import mysql.connector
@@ -110,24 +92,38 @@ import mysql.connector
 mydb = mysql.connector.connect(
     host="localhost",
     user="yourusername",
-    password="yourpassword",
-    database="mydatabase"
+    password="yourpassword"
 )
 
 mycursor = mydb.cursor()
-mycursor.execute("""
-CREATE TABLE students (
-    id INT,
-    name VARCHAR(100),
-    age INT
-)
-""")
+mycursor.execute("CREATE DATABASE perpustakaan")
 
-print("Tabel students berhasil dibuat")
+print("Database perpustakaan berhasil dibuat")
 mydb.close()
 ```
 
-#### Memeriksa keberadaan tabel students
+#### Memeriksa database perpustakaan
+
+```python
+import mysql.connector
+
+mydb = mysql.connector.connect(
+    host="localhost",
+    user="yourusername",
+    password="yourpassword"
+)
+
+mycursor = mydb.cursor()
+mycursor.execute("SHOW DATABASES")
+
+for database in mycursor:
+    if database[0] == "perpustakaan":
+        print("Database perpustakaan ditemukan")
+
+mydb.close()
+```
+
+#### Menghubungkan ke database perpustakaan
 
 ```python
 import mysql.connector
@@ -136,23 +132,58 @@ mydb = mysql.connector.connect(
     host="localhost",
     user="yourusername",
     password="yourpassword",
-    database="mydatabase"
+    database="perpustakaan"
+)
+
+print("Database perpustakaan berhasil diakses")
+mydb.close()
+```
+
+### Code snippet 3: database mahasiswa
+
+#### Membuat database mahasiswa
+
+```python
+import mysql.connector
+
+mydb = mysql.connector.connect(
+    host="localhost",
+    user="yourusername",
+    password="yourpassword"
 )
 
 mycursor = mydb.cursor()
-mycursor.execute("SHOW TABLES")
+mycursor.execute("CREATE DATABASE mahasiswa")
 
-daftar_tabel = [tabel[0] for tabel in mycursor.fetchall()]
+print("Database mahasiswa berhasil dibuat")
+mydb.close()
+```
 
-if "students" in daftar_tabel:
-    print("Tabel students tersedia")
+#### Memeriksa database mahasiswa
+
+```python
+import mysql.connector
+
+mydb = mysql.connector.connect(
+    host="localhost",
+    user="yourusername",
+    password="yourpassword"
+)
+
+mycursor = mydb.cursor()
+mycursor.execute("SHOW DATABASES")
+
+daftar_database = [db[0] for db in mycursor.fetchall()]
+
+if "mahasiswa" in daftar_database:
+    print("Database mahasiswa tersedia")
 else:
-    print("Tabel students tidak ditemukan")
+    print("Database mahasiswa tidak ditemukan")
 
 mydb.close()
 ```
 
-#### Membuat Primary Key pada tabel students
+#### Menghubungkan ke database mahasiswa
 
 ```python
 import mysql.connector
@@ -161,25 +192,16 @@ mydb = mysql.connector.connect(
     host="localhost",
     user="yourusername",
     password="yourpassword",
-    database="mydatabase"
+    database="mahasiswa"
 )
 
-mycursor = mydb.cursor()
-mycursor.execute("""
-CREATE TABLE students (
-    id INT AUTO_INCREMENT PRIMARY KEY,
-    name VARCHAR(100),
-    age INT
-)
-""")
-
-print("Primary Key pada tabel students berhasil dibuat")
+print("Database mahasiswa berhasil diakses")
 mydb.close()
 ```
 
-### Code snippet 3: tabel books
+### Code snippet 4: penanganan kondisi dan error
 
-#### Membuat tabel books
+#### Membuat database dengan IF NOT EXISTS
 
 ```python
 import mysql.connector
@@ -187,24 +209,17 @@ import mysql.connector
 mydb = mysql.connector.connect(
     host="localhost",
     user="yourusername",
-    password="yourpassword",
-    database="mydatabase"
+    password="yourpassword"
 )
 
 mycursor = mydb.cursor()
-mycursor.execute("""
-CREATE TABLE books (
-    id INT,
-    title VARCHAR(200),
-    author VARCHAR(100)
-)
-""")
+mycursor.execute("CREATE DATABASE IF NOT EXISTS akademik")
 
-print("Tabel books berhasil dibuat")
+print("Database akademik tersedia")
 mydb.close()
 ```
 
-#### Menampilkan semua tabel
+#### Menampilkan database menggunakan fetchall()
 
 ```python
 import mysql.connector
@@ -212,97 +227,82 @@ import mysql.connector
 mydb = mysql.connector.connect(
     host="localhost",
     user="yourusername",
-    password="yourpassword",
-    database="mydatabase"
+    password="yourpassword"
 )
 
 mycursor = mydb.cursor()
-mycursor.execute("SHOW TABLES")
-
-for tabel in mycursor:
-    print(tabel)
-
-mydb.close()
-```
-
-#### Membuat Primary Key dengan nama constraint
-
-```python
-import mysql.connector
-
-mydb = mysql.connector.connect(
-    host="localhost",
-    user="yourusername",
-    password="yourpassword",
-    database="mydatabase"
-)
-
-mycursor = mydb.cursor()
-mycursor.execute("""
-CREATE TABLE books (
-    id INT AUTO_INCREMENT,
-    title VARCHAR(200),
-    author VARCHAR(100),
-    CONSTRAINT pk_books PRIMARY KEY (id)
-)
-""")
-
-print("Primary Key berhasil dibuat")
-mydb.close()
-```
-
-### Code snippet 4: tabel employees
-
-#### Membuat tabel employees
-
-```python
-import mysql.connector
-
-mydb = mysql.connector.connect(
-    host="localhost",
-    user="yourusername",
-    password="yourpassword",
-    database="mydatabase"
-)
-
-mycursor = mydb.cursor()
-mycursor.execute("""
-CREATE TABLE employees (
-    id INT,
-    name VARCHAR(100),
-    position VARCHAR(100),
-    salary INT
-)
-""")
-
-print("Tabel employees berhasil dibuat")
-mydb.close()
-```
-
-#### Menampilkan tabel menggunakan fetchall()
-
-```python
-import mysql.connector
-
-mydb = mysql.connector.connect(
-    host="localhost",
-    user="yourusername",
-    password="yourpassword",
-    database="mydatabase"
-)
-
-mycursor = mydb.cursor()
-mycursor.execute("SHOW TABLES")
+mycursor.execute("SHOW DATABASES")
 
 hasil = mycursor.fetchall()
 
-for tabel in hasil:
-    print(tabel[0])
+for database in hasil:
+    print(database[0])
 
 mydb.close()
 ```
 
-#### Menambahkan Primary Key pada tabel yang sudah ada
+#### Menguji koneksi dengan try-except
+
+```python
+import mysql.connector
+
+try:
+    mydb = mysql.connector.connect(
+        host="localhost",
+        user="yourusername",
+        password="yourpassword",
+        database="mydatabase"
+    )
+
+    print("Koneksi database berhasil")
+    mydb.close()
+
+except mysql.connector.Error as error:
+    print("Koneksi gagal:", error)
+```
+
+### Code snippet 5: database inventaris dan pemeriksaan
+
+#### Membuat database inventaris
+
+```python
+import mysql.connector
+
+mydb = mysql.connector.connect(
+    host="localhost",
+    user="yourusername",
+    password="yourpassword"
+)
+
+mycursor = mydb.cursor()
+mycursor.execute("CREATE DATABASE inventaris")
+
+print("Database inventaris berhasil dibuat")
+mydb.close()
+```
+
+#### Menghitung jumlah database
+
+```python
+import mysql.connector
+
+mydb = mysql.connector.connect(
+    host="localhost",
+    user="yourusername",
+    password="yourpassword"
+)
+
+mycursor = mydb.cursor()
+mycursor.execute("SHOW DATABASES")
+
+daftar_database = mycursor.fetchall()
+
+print("Jumlah database:", len(daftar_database))
+
+mydb.close()
+```
+
+#### Memeriksa status koneksi database
 
 ```python
 import mysql.connector
@@ -314,129 +314,43 @@ mydb = mysql.connector.connect(
     database="mydatabase"
 )
 
-mycursor = mydb.cursor()
-mycursor.execute("""
-CREATE TABLE employees (
-    name VARCHAR(100),
-    position VARCHAR(100)
-)
-""")
+if mydb.is_connected():
+    print("Database berhasil terhubung")
+else:
+    print("Database tidak terhubung")
 
-mycursor.execute("""
-ALTER TABLE employees
-ADD COLUMN id INT AUTO_INCREMENT PRIMARY KEY
-""")
-
-print("Primary Key berhasil ditambahkan")
-mydb.close()
-```
-
-### Code snippet 5: tabel products
-
-#### Membuat tabel dengan IF NOT EXISTS
-
-```python
-import mysql.connector
-
-mydb = mysql.connector.connect(
-    host="localhost",
-    user="yourusername",
-    password="yourpassword",
-    database="mydatabase"
-)
-
-mycursor = mydb.cursor()
-mycursor.execute("""
-CREATE TABLE IF NOT EXISTS products (
-    id INT,
-    product_name VARCHAR(100),
-    price INT
-)
-""")
-
-print("Tabel products tersedia")
-mydb.close()
-```
-
-#### Menghitung jumlah tabel
-
-```python
-import mysql.connector
-
-mydb = mysql.connector.connect(
-    host="localhost",
-    user="yourusername",
-    password="yourpassword",
-    database="mydatabase"
-)
-
-mycursor = mydb.cursor()
-mycursor.execute("SHOW TABLES")
-
-daftar_tabel = mycursor.fetchall()
-
-print("Jumlah tabel:", len(daftar_tabel))
-
-mydb.close()
-```
-
-#### Menambahkan Primary Key pada tabel products
-
-```python
-import mysql.connector
-
-mydb = mysql.connector.connect(
-    host="localhost",
-    user="yourusername",
-    password="yourpassword",
-    database="mydatabase"
-)
-
-mycursor = mydb.cursor()
-mycursor.execute("""
-CREATE TABLE products (
-    product_name VARCHAR(100),
-    price INT
-)
-""")
-
-mycursor.execute("""
-ALTER TABLE products
-ADD COLUMN id INT AUTO_INCREMENT PRIMARY KEY
-""")
-
-print("Primary Key tabel products berhasil ditambahkan")
 mydb.close()
 ```
 
 ## Security and Privacy
 
 - Jangan menyimpan password langsung di dalam kode yang dibagikan. Gunakan variabel lingkungan atau file konfigurasi terpisah.
-- Berikan hak CREATE, ALTER, dan DROP hanya kepada akun yang memerlukannya.
-- Cadangkan data sebelum mengubah struktur atau menghapus tabel.
+- Berikan hak CREATE hanya kepada akun yang memang memerlukannya.
+- Jangan membuat nama database langsung dari input pengguna tanpa validasi.
 
 ## Technical Summary
 
-Pembuatan tabel menggunakan Python dilakukan melalui MySQL Connector dengan perintah SQL CREATE TABLE. Setiap tabel dapat memiliki beberapa kolom dengan tipe data yang berbeda, seperti VARCHAR untuk teks dan INT untuk angka. Untuk menentukan identitas unik setiap baris, dapat digunakan PRIMARY KEY dan AUTO_INCREMENT. Untuk memeriksa tabel yang tersedia digunakan SHOW TABLES, sedangkan ALTER TABLE digunakan untuk mengubah struktur tabel yang sudah ada.
+Pembuatan database menggunakan Python dilakukan melalui MySQL Connector dengan perintah SQL CREATE DATABASE. Untuk melihat database yang tersedia, digunakan perintah SHOW DATABASES. Fungsi mysql.connector.connect() dapat digunakan untuk mencoba menghubungkan Python ke database yang dituju. Nama database harus unik. Menjalankan CREATE DATABASE dengan nama yang sudah ada akan menghasilkan error, kecuali menggunakan IF NOT EXISTS.
 
 ## Spesifications
 
 - Bahasa pemrograman: Python 3
 - Pustaka: MySQL Connector/Python
 - Database: MySQL Server
-- Kebutuhan: server MySQL aktif dan database `mydatabase`
+- Kebutuhan: server MySQL aktif dan akun dengan hak membuat database
 
 ## Compability
 
 | Teknologi | Kompatibilitas | Keterangan |
 |---|---|---|
-| Python | Didukung | Menjalankan perintah. |
-| MySQL Connector/Python | Didukung | Menghubungkan program dengan database. |
-| MySQL Server | Didukung | Memproses dan menyimpan struktur tabel. |
-| MySQL Workbench | Didukung | Melihat dan mengelola tabel. |
+| Python | Didukung | Menjalankan kode program. |
+| MySQL Server | Didukung | Mengelola database. |
+| MySQL Connector/Python | Didukung | Penghubung Python dan MySQL. |
+| MySQL Workbench | Didukung | Melihat dan mengelola database. |
+| phpMyAdmin | Didukung | Melihat dan mengelola database melalui browser. |
 
 ## Reference
 
 - Oracle. (n.d.). *MySQL Connector/Python developer guide*. https://dev.mysql.com/doc/connector-python/en/
-- Oracle. (n.d.). *CREATE TABLE statement*. MySQL. https://dev.mysql.com/doc/refman/8.4/en/create-table.html
-- W3Schools. (n.d.). *Python MySQL create table*. https://www.w3schools.com/python/python_mysql_create_table.asp
+- Oracle. (n.d.). *CREATE DATABASE statement*. MySQL. https://dev.mysql.com/doc/refman/8.4/en/create-database.html
+- W3Schools. (n.d.). *Python MySQL create database*. https://www.w3schools.com/python/python_mysql_create_db.asp
