@@ -1,5 +1,5 @@
 ---
-date: 2026-12-29
+date: 2026-12-29T14:00+07:00
 title: "python-sqlite-insert"
 group: "DSA"
 sorts: 255
@@ -219,7 +219,10 @@ None
 ## Spesifications
 None
 ## Compability
-Basic Desktop Computer
+|Komponen|Keterangan|
+|---|---|
+|perangkat|Basic Desktop Computer|
+|runtime|python 3.x|
 
 ## Reference
 - W3Schools. (n.d.). Python -create table. https://www.w3schools.com/python/python_sqlite_insert.asp
