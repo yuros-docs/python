@@ -1,17 +1,17 @@
 ---
 date: 2026-12-28 19:20:00 +0700
-title: Join Sets
-group: Python Sets
+title: gabung set 
+group: python sets
 sorts: 73
 terms: programming
-owner: Tiara Sasa Sabilah
-description: Membahas cara menggabungkan dan membandingkan set di Python
+owner: tiara sasa sabilah
+description: membahas cara menggabungkan dan membandingkan set di python
 ---
-# General
-## Join Sets
+## General
+**Join Sets**
 Ada beberapa cara mengolah dua set: digabung, diambil yang sama, atau diambil yang berbeda.
 
-# Attributes
+## Attribute
 | Fungsi | Pengertian |
 |---|---|
 | `union()` | Menggabungkan semua item |
@@ -20,8 +20,8 @@ Ada beberapa cara mengolah dua set: digabung, diambil yang sama, atau diambil ya
 | `difference()` | Mengambil item yang hanya ada di set pertama |
 | `symmetric_difference()` | Mengambil item yang tidak sama |
 
-# Examples
-## Examples 1: union()  
+## Examples
+**Examples 1: union()**  
 set1 = {"a", "b", "c"}  
 set2 = {1, 2, 3}  
 set3 = set1.union(set2)  
@@ -52,7 +52,7 @@ a = set()
 b = {1, 4}  
 print(a.union(b))  
 
-## Examples 2: Operator |
+**Examples 2: Operator |**  
 set1 = {"a", "b", "c"}  
 set2 = {1, 2, 3}  
 set3 = set1 | set2  
@@ -119,7 +119,7 @@ b = {1, 4}
 a.update(b)  
 print(a)  
 
-## Examples 4: intersection() atau &
+**Examples 4: intersection() atau &**  
 x = {"apple", "banana", "cherry"}  
 y = {"google", "microsoft", "apple"}  
 z = x.intersection(y)  
@@ -150,7 +150,7 @@ a = set()
 b = {1, 4}  
 print(a & b)  
 
-## Examples 5: intersection_update()
+**Examples 5: intersection_update()**  
 x = {"apple", "banana", "cherry"}  
 y = {"google", "microsoft", "apple"}  
 x.intersection_update(y)  
@@ -186,7 +186,7 @@ b = {1, 4}
 a.intersection_update(b)  
 print(a)  
 
-## Examples 6: difference() atau -
+**Examples 6: difference() atau -**  
 x = {"apple", "banana", "cherry"}  
 y = {"google", "microsoft", "apple"}  
 z = x.difference(y)  
@@ -217,7 +217,7 @@ a = set()
 b = {1, 4}  
 print(a - b)  
 
-## Examples 7: difference_update()
+**Examples 7: difference_update()**  
 x = {"apple", "banana", "cherry"}  
 y = {"google", "microsoft", "apple"}  
 x.difference_update(y)    
@@ -253,7 +253,7 @@ b = {1, 4}
 a.difference_update(b)  
 print(a)  
 
-## Examples 8: symmetric_difference() atau ^
+**Examples 8: symmetric_difference() atau ^**  
 x = {"apple", "banana", "cherry"}  
 y = {"google", "microsoft", "apple"}  
 z = x.symmetric_difference(y)  
@@ -284,7 +284,7 @@ a = set()
 b = {1, 4}  
 print(a ^ b)  
 
-## Examples 9: symmetric_difference_update()
+**Examples 9: symmetric_difference_update()**  
 x = {"apple", "banana", "cherry"}  
 y = {"google", "microsoft", "apple"}  
 x.symmetric_difference_update(y)  
@@ -320,17 +320,17 @@ b = {1, 4}
 a.symmetric_difference_update(b)  
 print(a)  
 
-# Security and Privacy
+## Security and Privacy
 Hati-hati disaat menggabungkan data pribadi dari sumber yang berbeda.
 
-# Technical Summary
+## Technical Summary
 `union()` membutuhkan waktu sekitar O(n + m), dan `intersection()` rata-rata O(min(n, m)).
 
-# Specifications
+## Specifications
 Operasi ini mengikuti operasi himpunan di matematika.
 
-# Compatibility
+## Compatibility
 Semua contoh bisa dijalankan di Python 3.
 
-# References
+## References
 W3Schools: https://www.w3schools.com/python/python_sets_join.asp
