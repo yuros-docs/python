@@ -1,11 +1,11 @@
 ---
 date: 2026-12-29T09:00:00+07:00
-title: Iterators
-group: Python
+title: "Iterators"
+group: "Python"
 sorts: 14
-terms: database
-owner: Renayla Nawwaf Putri Marenda
-description: Mengambil data satu per satu dengan iterator
+terms: "programming"
+owner: "Renayla Nawwaf Putri Marenda"
+description: "Mengambil data satu per satu dengan iterator"
 ---
 
 ---
