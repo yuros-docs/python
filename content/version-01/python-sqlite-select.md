@@ -1,5 +1,5 @@
 ---
-date: 2026-12-29
+date: 2026-12-29T14:00+07:00
 title: "python-sqlite-select"
 group: "DSA"
 sorts: 256
@@ -9,7 +9,7 @@ description: "Python SQLite-select-Translation"
 ---
 
 ## General
-## Memilih Seluruh Barisan
+    Memilih Seluruh Barisan
 Gunakan Pernyataan "Select" Untuk Membaca Data Dari Sebuah Tabel, SELECT* Memilih Seluruh Kolom.
 Sebuah Contoh Di Halaman Ini Menggunakan Tabel 'Player' 
 |Nama| Skor|
@@ -188,7 +188,9 @@ None
 ## Spesifications
 None
 ## Compability
-Basic Desktop Computer
+|Komponen|Keterangan|
+|perangkat|Basic Desktop Computer|
+|Runtime|Python 3.x |
 
 ## Reference
 - W3Schools. (n.d.). Python -SQLite Create Table.  https://www.w3schools.com/python/python_sqlite_select.asp (Diakses pada 29 Desember 2026).
