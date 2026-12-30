@@ -22,32 +22,36 @@ Contoh penyelesaian Python Operators Code Challenge meliputi penggunaan operator
 
 ### Code Snippet 1
 
-``python
+```python
 a = 15
 b = 4
-print(a % b)``
-
+print(a % b)
 Output:
-``text
-3``
+text
+3
+```
 
 ### Code Snippet 2
 
-``python
+```python
 a = 15
 b = 4
-print(a // b)``
-
+print(a // b)
 Output:
-``text
-3``
+text
+3
+```
 
 ### Code Snippet 3
 
-``python
+```python
 a = 15
 b = 4
-print(a ** b)``
+print(a ** b)
+Output:
+text
+50625
+```
 
 Output:
 ``text
@@ -55,32 +59,32 @@ Output:
 
 ### Code Snippet 4
 
-``python
+```python
 a = 15
 a += 10
-print(a)``
-
+print(a)
 Output:
-``text
-25``
+text
+25
+```
 
 ### Code Snippet 5
 
-``python
+```python
 a = 15
 b = 4
 print(a % b)
 print(a // b)
 print(a ** b)
 a += 10
-print(a)``
-
+print(a)
 Output:
-``text
+text
 3
 3
 50625
-25``
+25
+```
 
 ## Security and Privacy
 Contoh kode tidak menggunakan data pribadi atau informasi sensitif.
