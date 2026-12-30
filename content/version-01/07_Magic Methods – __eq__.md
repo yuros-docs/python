@@ -107,6 +107,20 @@ print(p1 == p2)
 ```text
 False
 ```
+class Barang:
+    def __init__(self, nama, harga):
+        self.nama = nama
+        self.harga = harga
+
+    def __eq__(self, other):
+        return self.nama == other.nama and self.harga == other.harga
+
+b1 = Barang("Laptop", 5000000)
+b2 = Barang("Laptop", 5000000)
+
+print(b1 == b2)
+
+True
 
 ## Security and Privacy
 
