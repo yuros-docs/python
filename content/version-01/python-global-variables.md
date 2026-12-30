@@ -22,14 +22,27 @@ description: "Documentation about global variables in the python languages"
     def myfunc()
         print(5 + x) # akan memunculkan hasil pertambahan 5 + 4 yaitu 9
 ```
-### code snippet 2
-``` 
+### code snipet 2
+``` python
      x = "keren" # Ini global variabel ke 2
     def myfunc():
       x = 10  # ini variabel ke 1 tetapi di fungsi yang berbeda
       print(10 * x) # jadi jika dijalankan adalah hasil dari perkalian 10 * 10 yang hasilnya 100
 ```
+### code snipet 3
+```python
+    poin = 10
+    def tambah_poin():
+        global poin # untuk menyatakan ke python kalau kita menggunakan variable global
+        poin += 5
+        print ("DI dalam fungsi:" poin)
 
+    tambah_poin()
+    print("Di luar fungsi:" poin)
+
+    #di dalam fungsi, poin akan bertambah dari 10 menjadi 15
+    #di luar fungsi, poin akan tetap sama yaitu 10
+```
 
 
 ###  code snipet 4
