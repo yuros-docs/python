@@ -37,100 +37,81 @@ Conditional Statements (if dan else)
 Contoh penggunaan Boolean dalam Python meliputi perbandingan dua nilai, penggunaan kondisi if dan else, serta fungsi bool() untuk mengetahui apakah suatu nilai menghasilkan True atau False.
 
 ### Code Snipet 1
-
-   ``print(15 > 10)
-   print(15 == 10)
-   print(15 < 10)
-   hasil :
-   True
-   False
-   False``
-
+```python
+print(15 > 10)
+print(15 == 10)
+print(15 < 10)
+hasil :
+True
+False
+False
+```
 ### Code Snipet 2
-   ``a = 50
-   b = 30
-   if b > a:
-   print("b lebih besar dari a")
-   else:
-   print("b tidak lebih besar dari a")
-   hasil : b tidak lebih besar dari a``
+```python 
+a = 50
+b = 30
+if b > a:
+print("b lebih besar dari a")
+else:
+print("b tidak lebih besar dari a")
+hasil : b tidak lebih besar dari a
+```
+### Code Snipet 
 
-### Code Snipet 3
-   ``print(bool("Selamat datang"))
-   print(bool(25))
-   hasil :
-   True
-   True``
+```python
+print(bool("Selamat datang"))
+print(bool(25))
+hasil :
+True
+True
+````
 
 ### Code Snipet 4
-
-   ``print(bool(""))
-   print(bool(0))
-   Hasil:
-   False
-   False``
-
+```python
+print(bool(""))
+print(bool(0))
+Hasil:
+False
+False``
+```
 ### Code Snipet 5
-
-   ``x = "Selamat datang"
-   y = 25
-   print(bool(x))
-   print(bool(y))
-   Hasil:
-   True
-   True``
-
+```python
+x = "Selamat datang"
+y = 25
+print(bool(x))
+print(bool(y))
+Hasil:
+True
+True
+```
 ### Code Snipet 6
-
-   ``print(bool("halo"))
-   print(bool(50))
-   print(bool(["apel", "mangga", "jeruk"]))
-   Hasil:
-   True
-   True
-   True``
+```python
+print(bool("halo"))
+print(bool(50))
+print(bool(["apel", "mangga", "jeruk"]))
+Hasil:
+True
+True
+True
+````
 
 ### Code Snipet 7
-   ``print(bool(False))
-   print(bool(None))
-   print(bool(0))
-   print(bool(""))
-   print(bool(()))
-   print(bool([]))
-   print(bool({}))
-   Hasil:
-   False
-   False
-   False
-   False
-   False
-   False
-   False``
-
-### Code Snipet 8
-
-  ``class kelasku():
-    def __len__(self):
-        return 5
-   objekk = kelasku()
-   print(bool(objekk))
-   Hasil:
-   True``
-
-### Code Snipet 9
-
-``def fungsiku():
-return True
-print(fungsiku())
+```python
+print(bool(False))
+print(bool(None))
+print(bool(0))
+print(bool(""))
+print(bool(()))
+print(bool([]))
+print(bool({}))
 Hasil:
-True``
-
-### Code Snipet 10
-
-``x = 200
-print(isinstance(x, int))
-Hasil:
-True``
+False
+False
+False
+False
+False
+False
+```
 
 ## Security and Privacy
 Contoh kode tidak menggunakan data pribadi atau informasi sensitif.
@@ -142,7 +123,6 @@ Boolean digunakan untuk menghasilkan nilai benar (True) atau salah (False).
 Menggunakan tipe data Boolean, operator perbandingan, fungsi bool(), dan kondisi if dan else
 
 ## Compability
-## Compatibility
 
 | Komponen | Keterangan |
 |---|---|
