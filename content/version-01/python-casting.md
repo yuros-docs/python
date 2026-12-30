@@ -1,5 +1,5 @@
 ---
-date: 2026-12-28
+date: 2026-12-30T13:50:00+07:00
 title: "Python Casting"
 group: "Python"
 sorts: 22
@@ -88,4 +88,4 @@ print("Umur saya " + str(umur) + " tahun")
 | Angka ke Teks | `str(2)` | `String(2)` | `String.valueOf(2)` | Wajib dipakai kalau mau gabung teks dan angka pakai `+` |
 
 ## Reference
-- W3Schools - [Python Casting](https://www.w3schools.com/python/python_casting.asp)
+- W3Schools. (n.d.). Python casting. https://www.w3schools.com/python/python_casting.asp
