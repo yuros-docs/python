@@ -1,5 +1,5 @@
 ---
-date: 2026-12-24 09:00:00
+date: 2026-12-24T09:00:00+0700
 title: Python Magic Methods (__init__ dan __repr__)
 group: python
 sorts: 13
