@@ -1,17 +1,14 @@
-| Field | Value |
-|---|---|
-| date | 2026-12-27 14:14:00 +0700 |
-| title | Python Get Started (Memulai Python) |
-| group | Python |
-| sorts | 2 |
-| terms | programming |
-| owner | Muhammad Abdul Aziz |
-| description | Dokumentasi materi Python Get Started (Memulai Python), mencakup pengertian, konsep utama, atribut penting, dan contoh penerapan dalam Python. |
-
+---
+date: 2026-12-27 14:14:00 +0700
+title: "Python Get Started (Memulai Python)"
+group: "Python"
+sorts: 2
+terms: "programming"
+owner: Muhammad Abdul Aziz
+description: "Documentation for the "Get Started with Python" material, covering definitions, key concepts, important attributes, and examples of implementation in Python"
 ---
 
 ## General
-
 Tahap awal memulai Python mencakup menyiapkan interpreter Python 3, memilih editor, menyimpan berkas `.py`, dan menjalankan skrip melalui terminal atau editor.
 
 | Aspek | Keterangan |
@@ -21,7 +18,6 @@ Tahap awal memulai Python mencakup menyiapkan interpreter Python 3, memilih edit
 | Perintah verifikasi | `python --version` / `python3 --version` |
 
 ## Attribute
-
 Persiapan menggunakan Python
 
 1. **Menggunakan editor online:** W3Schools menyediakan editor yang dapat digunakan langsung melalui browser.
@@ -31,10 +27,10 @@ Persiapan menggunakan Python
 5. **Menjalankan program:** buka terminal pada folder tempat file disimpan, lalu jalankan `python hello.py` atau `python3 hello.py`.
 
 ## Example
-
 Berikut lima potongan kode untuk memperlihatkan penerapan konsep **Python Get Started (Memulai Python)**.
 
-### Contoh 1 — Program pertama
+### code snipet 1
+Program pertama
 
 ```python
 print("Hello, World!")
@@ -47,7 +43,8 @@ print("Hello, World!")
 Hello, World!
 ```
 
-### Contoh 2 — Menyimpan program dalam file
+### code snipet 2
+Menyimpan program dalam file
 
 ```python
 print("Halo, nama saya Aziz.")
@@ -62,7 +59,8 @@ Halo, nama saya Aziz.
 Saya sedang belajar bahasa Python.
 ```
 
-### Contoh 3 — Menjalankan perhitungan sederhana
+### code snipet 3
+Menjalankan perhitungan sederhana
 
 ```python
 angka1 = 15
@@ -79,7 +77,8 @@ print("Hasil penjumlahan:", hasil)
 Hasil penjumlahan: 20
 ```
 
-### Contoh 4 — Menerima masukan pengguna
+### code snipet 4
+Menerima masukan pengguna
 
 ```python
 nama = input("Masukkan nama: ")
@@ -94,7 +93,8 @@ Masukkan nama: Aziz
 Selamat datang, Aziz
 ```
 
-### Contoh 5 — Mengubah input menjadi angka
+### code snipet 5
+Mengubah input menjadi angka
 
 ```python
 umur = int(input("Masukkan umur: "))
@@ -112,23 +112,19 @@ Umur tahun depan: 21
 ```
 
 ## Security and Privacy
-
 Memulai Python mencakup proses menyiapkan interpreter, memilih editor, menulis kode, menyimpan file, dan menjalankan program. Python dapat dicoba melalui editor daring atau dipasang pada komputer.
 
 ## Technical Summary
-
 Untuk menjalankan Python secara lokal, pengguna perlu memasang Python 3 dan menggunakan editor atau terminal. File Python umumnya disimpan dengan ekstensi `.py`. Perintah `print()` dapat digunakan untuk menampilkan hasil program.
 
-## Specifications
-
+## Spesifications
 - Bahasa: Python 3
 - Perangkat lunak: interpreter Python
 - Editor: IDLE, Visual Studio Code, atau editor teks lainnya.
 - Ekstensi file: `.py`
 - Cara menjalankan: melalui terminal atau fitur run pada editor.
 
-## Compatibility
-
+## Compability
 | Lingkungan / Teknologi | Status Kompatibilitas | Catatan |
 |---|---|---|
 | Windows, macOS, Linux | Didukung | Tersedia interpreter Python 3 |
@@ -136,6 +132,5 @@ Untuk menjalankan Python secara lokal, pengguna perlu memasang Python 3 dan meng
 | Editor daring (browser) | Didukung | Cocok untuk uji coba awal tanpa instalasi lokal |
 
 ## Reference
-
 W3Schools. (n.d.). *Python get started*. https://www.w3schools.com/python/python_getstarted.asp  
 W3Schools. (n.d.). *Python tutorial*. https://www.w3schools.com/python/default.asp
