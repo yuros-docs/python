@@ -9,9 +9,7 @@ description: "details on python while loops"
 ---
 
 ## General
-Dengan perulangan while, kita dapat mengeksekusi serangkaian pernyataan selama suatu kondisi bernilai benar. Perulangan while 
-membutuhkan variabel-variabel yang relevan agar siap digunakan. Dengan pernyataan *break*, kita dapat menghentikan perulangan 
-meskipun kondisi while bernilai benar. Pernyataan *continue* dapat menghentikan iterasi saat ini, dan melanjutkan ke iterasi berikutnya. Pernyataan *else*, kita dapat menjalankan blok kode sekali saja ketika kondisi tersebut tidak lagi benar.
+Dengan perulangan while, kita dapat mengeksekusi serangkaian pernyataan selama suatu kondisi bernilai benar. Perulangan while membutuhkan variabel-variabel yang relevan agar siap digunakan. Dengan pernyataan *break*, kita dapat menghentikan perulangan meskipun kondisi while bernilai benar. Pernyataan *continue* dapat menghentikan iterasi saat ini, dan melanjutkan ke iterasi berikutnya. Pernyataan *else*, kita dapat menjalankan blok kode sekali saja ketika kondisi tersebut tidak lagi benar.
 
 ## Attribute
 Python memiliki dua perintah perulangan dasar:
@@ -23,8 +21,6 @@ Catatan:
 - Blok *else* TIDAK akan dieksekusi jika perulangan dihentikan oleh sebuah pernyataan *break*.
 
 ## Example
-
-Conain of example of code
 
 ###  code snipet 1
 ```
