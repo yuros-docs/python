@@ -1,5 +1,5 @@
 ---
-date: 2026-12-28
+date: 2026-12-30T13:48:00+07:00
 title: "Python Numbers"
 group: "Python"
 sorts: 20
@@ -95,4 +95,4 @@ print(random.randrange(1, 10))
 | Angka Kompleks | Ada (`1j`) | Nggak ada bawaan | Nggak ada bawaan | Pakai huruf `j`, bukan `i` |
 
 ## Reference
-- W3Schools - [Python Numbers](https://www.w3schools.com/python/python_numbers.asp)
+W3Schools. (n.d.). Python numbers. https://www.w3schools.com/python/python_numbers.asp
