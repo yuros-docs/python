@@ -2,7 +2,7 @@
 date: 2026-12-24T09:00:00+07:00
 title: perbarui tuple
 group: tuple python
-sorts: 1
+sorts: 60
 terms: programming
 owner: tiara sasa sabilah
 description: "membahas cara memperbarui isi tuple dalam python"
