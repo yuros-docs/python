@@ -1,17 +1,14 @@
-| Field | Value |
-|---|---|
-| date | 2026-12-27 |
-| title | Python Syntax (Sintaks Python) |
-| group | Python  |
-| sorts | 3 |
-| terms | programming |
-| owner | Muhammad Abdul Aziz |
-| description | Dokumentasi materi Python Syntax (Sintaks Python), mencakup pengertian, konsep utama, atribut penting, dan contoh penerapan dalam Python. |
-
+---
+date: 2026-12-27
+title: "Python Syntax (Sintaks Python)"
+group: "Python"
+sorts: 3
+terms: "programming"
+owner: Muhammad Abdul Aziz
+description: "Documentation on Python Syntax, covering its definition, key concepts, important attributes, and examples of its application in Python"
 ---
 
 ## General
-
 Sintaks Python mengatur struktur penulisan kode agar dapat dikenali interpreter, dengan indentasi sebagai penanda blok, titik dua (`:`) pada header blok, serta pembedaan huruf besar-kecil (*case-sensitive*).
 
 | Aspek | Keterangan |
@@ -21,7 +18,6 @@ Sintaks Python mengatur struktur penulisan kode agar dapat dikenali interpreter,
 | Kapitalisasi identifier | *Case-sensitive* |
 
 ## Attribute
-
 Aturan penting sintaks Python
 
 1. **Perintah dan baris kode:** umumnya satu pernyataan ditulis dalam satu baris. Baris baru menandai akhir pernyataan.
@@ -32,10 +28,10 @@ Aturan penting sintaks Python
 6. **Tanda kutip:** teks atau string ditulis menggunakan tanda kutip tunggal atau ganda.
 
 ## Example
-
 Berikut lima potongan kode untuk memperlihatkan penerapan konsep **Python Syntax (Sintaks Python)**.
 
-### Contoh 1 — Menjalankan perintah print
+### code snipet 1
+Menjalankan perintah print
 
 ```python
 print("Belajar sintaks Python")
@@ -48,7 +44,8 @@ print("Belajar sintaks Python")
 Belajar sintaks Python
 ```
 
-### Contoh 2 — Menggunakan indentasi pada if
+### code snipet 2
+Menggunakan indentasi pada if
 
 ```python
 nilai = 90
@@ -64,7 +61,8 @@ if nilai > 75:
 Nilai memenuhi syarat
 ```
 
-### Contoh 3 — Menggunakan indentasi yang konsisten
+### code snipet 3
+Menggunakan indentasi yang konsisten
 
 ```python
 angka = 8
@@ -82,7 +80,8 @@ Angka positif
 Angka lebih besar dari nol
 ```
 
-### Contoh 4 — Python membedakan huruf besar dan kecil
+### code snipet 4
+Python membedakan huruf besar dan kecil
 
 ```python
 nama = "Aziz"
@@ -100,7 +99,8 @@ Aziz
 Budi
 ```
 
-### Contoh 5 — Menggunakan sintaks kondisi dan blok kode
+### code snipet 5
+Menggunakan sintaks kondisi dan blok kode
 
 ```python
 umur = 19
@@ -119,23 +119,19 @@ Sudah memenuhi batas usia
 ```
 
 ## Security and Privacy
-
 Sintaks Python adalah aturan penulisan kode agar dapat dibaca dan dijalankan oleh interpreter. Python menggunakan indentasi untuk menandai blok kode dan membedakan huruf besar serta huruf kecil pada nama identifier.
 
 ## Technical Summary
-
 Penulisan Python memperhatikan indentasi, titik dua `:` setelah pernyataan pembuka blok seperti `if`, `for`, dan `while`, serta penggunaan tanda kurung pada pemanggilan fungsi. Komentar satu baris diawali tanda `#`.
 
-## Specifications
-
+## Spesifications
 - Bahasa: Python 3
 - Indentasi: digunakan untuk membentuk blok kode; umumnya empat spasi.
 - Komentar: diawali `#`.
 - Case-sensitive: huruf besar dan kecil dibedakan.
 - Ekstensi file: `.py`.
 
-## Compatibility
-
+## Compability
 | Lingkungan / Teknologi | Status Kompatibilitas | Catatan |
 |---|---|---|
 | Python 3 (Windows, macOS, Linux) | Didukung | Sintaks dasar konsisten antar-OS |
@@ -143,6 +139,5 @@ Penulisan Python memperhatikan indentasi, titik dua `:` setelah pernyataan pembu
 | Fitur lintas versi | Bergantung versi | Sesuaikan dengan dukungan versi Python |
 
 ## Reference
-
 W3Schools. (n.d.). *Python syntax*. https://www.w3schools.com/python/python_syntax.asp  
 W3Schools. (n.d.). *Python tutorial*. https://www.w3schools.com/python/default.asp
