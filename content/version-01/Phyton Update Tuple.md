@@ -37,7 +37,7 @@ x = tuple(y)
 print(x)
 ```
 
-**Example 1.1**
+**Example 1.1** 
 
 ```python
 buah = ("apel", "pisang")
