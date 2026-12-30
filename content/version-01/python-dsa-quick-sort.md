@@ -205,10 +205,18 @@ Kasus terburuk dapat terjadi ketika pivot selalu menjadi nilai tertinggi atau te
 
 ## Compability
 
-Dapat digunakan pada Python yang mendukung fungsi, list, perulangan for, kondisi if, dan pemanggilan fungsi secara rekursif.
+| Teknologi / Komponen | Hubungan dengan Quick Sort | Keterangan |
+|---|---|---|
+| Python | Bahasa pemrograman | Digunakan untuk menerapkan algoritma Selection Sort. |
+| Python List | Struktur data | Menyimpan kumpulan elemen yang akan diurutkan. |
+| len() | Fungsi bawaan python | Digunakan untuk mengetahui jumlah elemen dalam list. |
+| range() | Fungsi bawaan python | Menghasilkan urutan indeks untuk proses pembagian dan pemeriksaan elemen. |
+| partition() | Fungsi pembagian | Mengatur posisi elemen berdasarkan nilai pivot dan mengembalikan indeks pivot. |
+| quicksort() | Fungsi rekursif | Mengurutkan bagian kiri dan kanan pivot dengan memanggil dirinya sendiri. |
+| Recursion | Teknik pemrograman | Memungkinkan proses pengurutan dilakukan berulang pada sub-array hingga mencapai kondisi berhenti. |
+| Swap | Operasi pertukaran nilai | Menukar posisi elemen agar sesuai dengan pembagian berdasarkan pivot. |
 
 ## Reference
 
-1. W3Schools - Quick Sort with Python
-   https://www.w3schools.com/python/python_dsa_quicksort.asp
+- W3Schools. (n.d.). Quick sort with Python. https://www.w3schools.com/python/python_dsa_quicksort.asp
    
