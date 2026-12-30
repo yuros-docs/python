@@ -1,5 +1,5 @@
 ---
-date: 2026-12-26T12:12:00+07:00
+date: 2026-12-26T07:00:00+07:00
 title: "python user input"
 group: "python"
 sorts: 136
@@ -156,7 +156,14 @@ program ini berjalan optimal
 ## Spesifications
 none
 ## Compability
-Pada Python 3, fungsi `input()` selalu mengembalikan string. Pada Python 2 yang sudah tidak didukung secara resmi, `input()` mengevaluasi masukan sebagai kode Python, sedangkan masukan string menggunakan `raw_input()`. Contoh pada halaman W3Schools di atas juga memakai `f-string`, sehingga memerlukan Python 3.6 ke atas agar seluruh kode dapat berjalan tanpa error. Fitur ini dapat dijalankan di Windows, macOS, dan Linux melalui terminal maupun editor Python yang mendukung masukan interaktif.
+| Teknologi / Versi | Dukungan `input()` | Dukungan `f-string` | Keterangan |
+| :--- | :---: | :---: | :--- |
+| Python 3.6 ke atas | Ya | Ya | Fungsi `input()` selalu mengembalikan string dan seluruh contoh kode berjalan tanpa error. |
+| Python 3.0 – 3.5 | Ya | Tidak | Fungsi `input()` mengembalikan string, tetapi `f-string` akan menghasilkan *SyntaxError* sehingga perlu diubah ke `.format()`. |
+| Python 2 (tidak lagi didukung resmi) | Terbatas | Tidak | Fungsi `input()` mengevaluasi masukan sebagai kode Python; gunakan `raw_input()` untuk string dan `.format()` sebagai pengganti `f-string`. |
+| Sistem Operasi (Windows, macOS, Linux) | Ya | Ya | Bergantung pada versi interpreter Python yang terpasang dan terminal yang mendukung masukan interaktif. |
+| Framework & Library Python (Django, Flask, Pandas, NumPy) | Ya | Ya | Fitur bawaan Python, tetapi umumnya dipakai pada skrip terminal karena aplikasi web menerima input melalui *HTTP request*. |
+
 ## Reference
 
-- https://www.w3schools.com/python/python_user_input.asp
+W3Schools. (n.d.). *Python user input*. https://www.w3schools.com/python/python_user_input.asp

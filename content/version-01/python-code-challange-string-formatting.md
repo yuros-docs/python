@@ -110,7 +110,14 @@ program berjalan dengan Optimal
 ## Spesifications
 none
 ## Compability
-Python 3.6 ke atas mendukung `f-string` dan `format()` (tantangan dapat dijalankan penuh). Dapat dijalankan di Windows, macOS, dan Linux bergantung pada versi interpreter Python yang terpasang.
+| Teknologi / Versi | Dukungan `f-string` | Dukungan `.format()` | Keterangan |
+| :--- | :---: | :---: | :--- |
+| Python 3.6 ke atas | Ya | Ya | Mendukung penuh *f-string* maupun `.format()`, sehingga kode penyelesaian tantangan berjalan tanpa error. |
+| Python 3.0 – 3.5 | Tidak | Ya | *f-string* menghasilkan *SyntaxError*; gunakan `.format()` sebagai alternatif (Python 3.0 mewajibkan indeks seperti `{0}`, sedangkan `{}` kosong didukung mulai Python 3.1). |
+| Python 2 (tidak lagi didukung resmi) | Tidak | Terbatas | *f-string* belum tersedia; `.format()` baru tersedia pada Python 2.6–2.7 (`{}` kosong mulai Python 2.7), sedangkan versi lebih lama memakai operator `%`. |
+| Sistem Operasi (Windows, macOS, Linux) | Ya | Ya | Bergantung pada versi interpreter Python lokal yang terpasang, atau dapat dijalankan langsung melalui editor interaktif di browser. |
+| Framework & Library Python (Django, Flask, Pandas, NumPy) | Ya | Ya | Fitur bawaan string Python yang dapat dipakai langsung, namun tetap hindari menyisipkan input pengguna mentah ke *query* SQL atau HTML. |
+
 ## Reference
 
-- https://www.w3schools.com/python/python_challenges_string_formatting.asp
+W3Schools. (n.d.). *Python string formatting code challenge*. https://www.w3schools.com/python/python_challenges_string_formatting.asp
