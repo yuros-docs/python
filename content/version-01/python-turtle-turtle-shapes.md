@@ -1,5 +1,5 @@
 ---  
-date: 2026-12-28 09:30:00 +0700
+date: 2026-12-28T09:30:00+07:00
 title: turtle shapes    
 group: python turtle
 sorts: 6  
@@ -28,6 +28,7 @@ Contoh code dalam materi turtle shapes di W3Schools
 
 1. Gambar kotak dengan loop: Menggambar kotak dengan for loop  
 
+``` python
    import turtle  
 
    t = turtle.Turtle()  
@@ -36,9 +37,11 @@ Contoh code dalam materi turtle shapes di W3Schools
      t.left(90)  
 
    turtle.done()    
+```
 
 2. Gambar segitiga: Menggambar sebuah segitiga
 
+``` python
    import turtle
 
    t = turtle.Turtle()  
@@ -47,9 +50,11 @@ Contoh code dalam materi turtle shapes di W3Schools
    t.left(120)  
 
    turtle.done()
+```
 
 3. Bentuk apapuun dengan sisi yang sama: Menggambar bentuk dengan 5 sisi
 
+``` python
    import turtle
 
    t = turtle.Turtle()  
@@ -60,9 +65,11 @@ Contoh code dalam materi turtle shapes di W3Schools
    t.left(360 / sides)
 
    turtle.done()
+```
 
 4. Bentuk dengan fungsi: Menggambar tiga bentuk dengan fungsi
 
+``` python
    import turtle
 
    t = turtle.Turtle()
@@ -77,30 +84,36 @@ Contoh code dalam materi turtle shapes di W3Schools
    polygon(5, 80)
 
    turtle.done()
+```
 
 5. Gambar lingkaran: Menggambar sebuah lingkaran dengan jari-jari 50
 
+``` python
    import turtle
 
    t = turtle.Turtle()  
    t.circle(50)
 
    turtle. done()
+```
 
 6. Bagian dari lingkaran: Menggambar setengah lingkaran
 
+``` python
    import turtle
 
    t = turtle.Turtle()  
    t.circle(50, 180)
 
    turtle.done()
+```
 
 ## Example  
 
 ### code snipet 1  
 - Bentur apapun dengan sisi yang sama: Menggambar bentuk dengan 6 sisi
 
+``` python
   import turtle  
 
   t = turtle.Turtle()  
@@ -111,10 +124,12 @@ Contoh code dalam materi turtle shapes di W3Schools
      t.left(360 / sides)  
 
   turtle.done()  
-  
+```
+
 ### code snipet 2  
 - Bentuk dengan fungsi: Menggambar 4 bentuk dengan fungsi
 
+``` python
   import turtle  
 
   t = turtle.Turtle()  
@@ -130,36 +145,43 @@ Contoh code dalam materi turtle shapes di W3Schools
   polygon(9, 50)  
 
   turtle.done()  
-  
+```
+
 ### code snipet 3  
 - Gambar lingkaran: Menggambar lingkaran dengan jari-jari 20
 
+``` python
   import turtle  
 
   t = turtle.Turtle()  
   t.circle(20)  
 
   turtle.done()  
-  
+```
+
 ### code snipet 4  
 - Bagian dari lingkaran: Menggambar lingkaran dengan jari-jari 20 dan 145 derajat
 
+``` python
   import turtle  
 
   t = turtle.Turtle()  
   t.circle(20, 145)  
 
   turtle.done()  
-  
+```
+
 ### code snipet 5  
 -  Bagian dari lingkaran: Menggambar lingkaran dengan jari-jari 30 dan 275 derajat
 
+``` python
   import turtle  
 
   t = turtle.Turtle()  
   t.circle(30, 275)  
 
   turtle.done()  
+```
 
 ## Security and Privacy   
 
@@ -185,7 +207,7 @@ Bentuk digambar dengan menggabungkan gerak dan putar. Poligon secara beraturan d
 | **Sistem Operasi** | **Dukungan** | **Catatan** | 
 |---|---|---|
 | Windows | Mendukung | Tkinter disertakan pada installer python.org |
-| MacOS | Mendukung | Tkinter disertakan pada installer pythom.org | 
+| MacOS | Mendukung | Tkinter disertakan pada installer python.org | 
 | Linux | Mendukung | Beberapa distribusi lain mengemas tkinter secara terpisah |   
 
 ## Reference  
