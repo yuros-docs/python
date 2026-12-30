@@ -1,59 +1,36 @@
 ---
-date: 2026-12-27T19:34:09+07:00
-title: "python mysql insert"
+date: 2026-12-27T20:04:00+07:00
+title: "python mysql select from"
 group: "python"
-sorts: 113
+sorts: 114
 terms: "programming"
 owner: Berlin Ghea Yuliant
-description: "Mempelajari cara menambahkan data baru ke dalam tabel MySQL menggunakan Python dan MySQL Connector."
+description: "Mempelajari cara mengambil dan menampilkan data dari tabel MySQL menggunakan Python dan MySQL Connector."
 ---
 
 ## General
 
-Materi ini membahas cara memasukkan data ke dalam tabel database MySQL melalui program Python. Proses penambahan data menggunakan perintah SQL INSERT INTO yang dijalankan melalui fungsi execute() pada MySQL Connector. Setelah data dimasukkan, fungsi commit() digunakan untuk menyimpan perubahan ke dalam database agar data tidak hilang setelah koneksi ditutup.
+Materi ini membahas cara mengambil data yang tersimpan dalam tabel database MySQL menggunakan Python. Proses pengambilan data dilakukan dengan perintah SQL SELECT melalui fungsi execute() pada MySQL Connector. Hasil pencarian dapat ditampilkan menggunakan fetchall() untuk mengambil seluruh baris data atau fetchone() untuk mengambil satu baris data. Pengguna juga dapat memilih kolom tertentu sesuai kebutuhan.
 
 ## Attribute
 
 | Attribute | Pengertian | Fungsi |
 |---|---|---|
-| Data Insertion | Proses memasukkan data baru ke dalam tabel. | Menambahkan informasi ke dalam database. |
-| INSERT INTO | Perintah SQL untuk memasukkan data. | Menentukan tabel dan kolom tempat data akan ditambahkan. |
-| VALUES | Bagian perintah SQL yang berisi nilai data. | Menentukan nilai yang akan dimasukkan ke setiap kolom. |
-| execute() | Fungsi pada MySQL Connector untuk menjalankan perintah SQL. | Menjalankan perintah INSERT INTO dari Python. |
-| commit() | Fungsi untuk menyimpan perubahan pada database. | Memastikan data yang dimasukkan tersimpan. |
-| Security and Privacy | Aspek keamanan dan privasi saat memasukkan data. | Menggunakan parameter query agar data lebih aman dari SQL Injection serta menjaga informasi akun database. |
+| Data Selection | Proses mengambil data dari tabel database. | Menampilkan data yang tersimpan dalam tabel. |
+| SELECT | Perintah SQL untuk mengambil data. | Memilih data dari satu atau beberapa kolom tabel. |
+| SELECT * | Perintah untuk mengambil seluruh kolom dalam tabel. | Menampilkan semua kolom dari data yang dipilih. |
+| fetchall() | Metode untuk mengambil seluruh baris hasil query. | Mengambil semua data yang sesuai dengan perintah SELECT. |
+| fetchone() | Metode untuk mengambil satu baris hasil query. | Mengambil satu data dari hasil pencarian. |
+| execute() | Fungsi untuk menjalankan perintah SQL melalui Python. | Menjalankan query SELECT pada database. |
+| Security and Privacy | Aspek keamanan dan privasi dalam pengambilan data. | Membatasi pengambilan data sesuai kebutuhan dan menggunakan parameter query untuk menghindari SQL Injection. |
 
 ## Example
 
-Tabel yang dipakai harus sudah dibuat. Agar `lastrowid` menampilkan ID, tabel `customers` dan `books` harus memiliki kolom `id` dengan AUTO_INCREMENT PRIMARY KEY.
+Contoh memakai tabel `customers` dengan kolom `name` dan `address` yang sudah berisi data. Jika setelah fetchone() masih ada baris tersisa dan akan menjalankan query lain, gunakan `mydb.cursor(buffered=True)`.
 
-### Code snippet 1: insert satu data dan ID
+### Code snippet 1: seluruh data dan kolom
 
-#### Memasukkan satu data
-
-```python
-import mysql.connector
-
-mydb = mysql.connector.connect(
-    host="localhost",
-    user="yourusername",
-    password="yourpassword",
-    database="mydatabase"
-)
-
-mycursor = mydb.cursor()
-
-sql = "INSERT INTO customers (name, address) VALUES (%s, %s)"
-val = ("Rani", "Jakarta")
-
-mycursor.execute(sql, val)
-mydb.commit()
-
-print("Data berhasil ditambahkan")
-mydb.close()
-```
-
-#### Memasukkan beberapa data pelanggan
+#### Menampilkan seluruh data pelanggan
 
 ```python
 import mysql.connector
@@ -66,212 +43,17 @@ mydb = mysql.connector.connect(
 )
 
 mycursor = mydb.cursor()
+mycursor.execute("SELECT * FROM customers")
 
-sql = "INSERT INTO customers (name, address) VALUES (%s, %s)"
-val = [
-    ("Peter", "Jakarta"),
-    ("Amy", "Bogor"),
-    ("Hannah", "Depok")
-]
+myresult = mycursor.fetchall()
 
-mycursor.executemany(sql, val)
-mydb.commit()
-
-print(mycursor.rowcount, "data berhasil ditambahkan")
-mydb.close()
-```
-
-#### Mendapatkan ID data yang baru dimasukkan
-
-```python
-import mysql.connector
-
-mydb = mysql.connector.connect(
-    host="localhost",
-    user="yourusername",
-    password="yourpassword",
-    database="mydatabase"
-)
-
-mycursor = mydb.cursor()
-
-sql = "INSERT INTO customers (name, address) VALUES (%s, %s)"
-val = ("Michelle", "Jakarta")
-
-mycursor.execute(sql, val)
-mydb.commit()
-
-print("ID data yang dimasukkan:", mycursor.lastrowid)
-mydb.close()
-```
-
-### Code snippet 2: insert data pelanggan dan mahasiswa
-
-#### Memasukkan data pelanggan lainnya
-
-```python
-import mysql.connector
-
-mydb = mysql.connector.connect(
-    host="localhost",
-    user="yourusername",
-    password="yourpassword",
-    database="mydatabase"
-)
-
-mycursor = mydb.cursor()
-
-sql = "INSERT INTO customers (name, address) VALUES (%s, %s)"
-val = ("Dimas", "Bogor")
-
-mycursor.execute(sql, val)
-mydb.commit()
-
-print("Data Dimas berhasil ditambahkan")
-mydb.close()
-```
-
-#### Memasukkan data mahasiswa
-
-```python
-import mysql.connector
-
-mydb = mysql.connector.connect(
-    host="localhost",
-    user="yourusername",
-    password="yourpassword",
-    database="mydatabase"
-)
-
-mycursor = mydb.cursor()
-
-sql = "INSERT INTO students (name, age) VALUES (%s, %s)"
-val = [
-    ("Rani", 20),
-    ("Dimas", 21),
-    ("Salsa", 19)
-]
-
-mycursor.executemany(sql, val)
-mydb.commit()
-
-print(mycursor.rowcount, "data mahasiswa berhasil ditambahkan")
-mydb.close()
-```
-
-#### Mendapatkan ID pelanggan
-
-```python
-import mysql.connector
-
-mydb = mysql.connector.connect(
-    host="localhost",
-    user="yourusername",
-    password="yourpassword",
-    database="mydatabase"
-)
-
-mycursor = mydb.cursor()
-
-sql = "INSERT INTO customers (name, address) VALUES (%s, %s)"
-val = ("Rani", "Bogor")
-
-mycursor.execute(sql, val)
-mydb.commit()
-
-id_baru = mycursor.lastrowid
-
-print("ID pelanggan:", id_baru)
-mydb.close()
-```
-
-### Code snippet 3: executemany() dan data buku
-
-#### Memasukkan beberapa data menggunakan executemany()
-
-```python
-import mysql.connector
-
-mydb = mysql.connector.connect(
-    host="localhost",
-    user="yourusername",
-    password="yourpassword",
-    database="mydatabase"
-)
-
-mycursor = mydb.cursor()
-
-sql = "INSERT INTO customers (name, address) VALUES (%s, %s)"
-val = [
-    ("Salsa", "Depok"),
-    ("Nayla", "Tangerang"),
-    ("Rara", "Bekasi")
-]
-
-mycursor.executemany(sql, val)
-mydb.commit()
-
-print(mycursor.rowcount, "data berhasil ditambahkan")
-mydb.close()
-```
-
-#### Memasukkan data buku
-
-```python
-import mysql.connector
-
-mydb = mysql.connector.connect(
-    host="localhost",
-    user="yourusername",
-    password="yourpassword",
-    database="mydatabase"
-)
-
-mycursor = mydb.cursor()
-
-sql = "INSERT INTO books (title, author) VALUES (%s, %s)"
-val = [
-    ("Dasar Pemrograman", "Andi"),
-    ("Pengantar Perpustakaan", "Budi"),
-    ("Belajar Database", "Citra")
-]
-
-mycursor.executemany(sql, val)
-mydb.commit()
-
-print(mycursor.rowcount, "data buku berhasil ditambahkan")
-mydb.close()
-```
-
-#### Menampilkan ID dan nama pelanggan
-
-```python
-import mysql.connector
-
-mydb = mysql.connector.connect(
-    host="localhost",
-    user="yourusername",
-    password="yourpassword",
-    database="mydatabase"
-)
-
-mycursor = mydb.cursor()
-
-sql = "INSERT INTO customers (name, address) VALUES (%s, %s)"
-val = ("Dimas", "Depok")
-
-mycursor.execute(sql, val)
-mydb.commit()
-
-print("Nama: Dimas")
-print("ID:", mycursor.lastrowid)
+for data in myresult:
+    print(data)
 
 mydb.close()
 ```
 
-### Code snippet 4: variabel, data produk, dan ID buku
-
-#### Memasukkan data menggunakan variabel
+#### Menampilkan kolom nama dan alamat
 
 ```python
 import mysql.connector
@@ -284,21 +66,17 @@ mydb = mysql.connector.connect(
 )
 
 mycursor = mydb.cursor()
+mycursor.execute("SELECT name, address FROM customers")
 
-nama = "Andi"
-alamat = "Bandung"
+hasil = mycursor.fetchall()
 
-sql = "INSERT INTO customers (name, address) VALUES (%s, %s)"
-val = (nama, alamat)
+for data in hasil:
+    print(data)
 
-mycursor.execute(sql, val)
-mydb.commit()
-
-print("Data berhasil ditambahkan")
 mydb.close()
 ```
 
-#### Memasukkan data produk
+#### Mengambil satu baris data
 
 ```python
 import mysql.connector
@@ -311,22 +89,18 @@ mydb = mysql.connector.connect(
 )
 
 mycursor = mydb.cursor()
+mycursor.execute("SELECT * FROM customers")
 
-sql = "INSERT INTO products (product_name, price) VALUES (%s, %s)"
-val = [
-    ("Buku", 25000),
-    ("Pulpen", 5000),
-    ("Pensil", 3000)
-]
+myresult = mycursor.fetchone()
 
-mycursor.executemany(sql, val)
-mydb.commit()
+print(myresult)
 
-print(mycursor.rowcount, "data produk berhasil ditambahkan")
 mydb.close()
 ```
 
-#### Mendapatkan ID setelah memasukkan data buku
+### Code snippet 2: variabel dan kolom nama
+
+#### Menampilkan data menggunakan variabel
 
 ```python
 import mysql.connector
@@ -340,19 +114,18 @@ mydb = mysql.connector.connect(
 
 mycursor = mydb.cursor()
 
-sql = "INSERT INTO books (title, author) VALUES (%s, %s)"
-val = ("Belajar Python", "Andi")
+query = "SELECT * FROM customers"
+mycursor.execute(query)
 
-mycursor.execute(sql, val)
-mydb.commit()
+hasil = mycursor.fetchall()
 
-print("ID buku:", mycursor.lastrowid)
+for data in hasil:
+    print(data)
+
 mydb.close()
 ```
 
-### Code snippet 5: input pengguna dan banyak data
-
-#### Memasukkan data dengan input pengguna
+#### Menampilkan kolom nama saja
 
 ```python
 import mysql.connector
@@ -365,21 +138,17 @@ mydb = mysql.connector.connect(
 )
 
 mycursor = mydb.cursor()
+mycursor.execute("SELECT name FROM customers")
 
-nama = input("Masukkan nama: ")
-alamat = input("Masukkan alamat: ")
+hasil = mycursor.fetchall()
 
-sql = "INSERT INTO customers (name, address) VALUES (%s, %s)"
-val = (nama, alamat)
+for data in hasil:
+    print(data[0])
 
-mycursor.execute(sql, val)
-mydb.commit()
-
-print("Data berhasil disimpan")
 mydb.close()
 ```
 
-#### Menampilkan jumlah data yang dimasukkan
+#### Mengambil satu nama pelanggan
 
 ```python
 import mysql.connector
@@ -392,22 +161,117 @@ mydb = mysql.connector.connect(
 )
 
 mycursor = mydb.cursor()
+mycursor.execute("SELECT name FROM customers")
 
-sql = "INSERT INTO customers (name, address) VALUES (%s, %s)"
-val = [
-    ("Nayla", "Tangerang"),
-    ("Rara", "Bekasi"),
-    ("Andi", "Bandung")
-]
+hasil = mycursor.fetchone()
 
-mycursor.executemany(sql, val)
-mydb.commit()
+if hasil:
+    print("Nama pelanggan:", hasil[0])
+else:
+    print("Data tidak ditemukan")
 
-print("Jumlah data yang dimasukkan:", mycursor.rowcount)
 mydb.close()
 ```
 
-#### Mendapatkan ID pertama setelah memasukkan beberapa data
+### Code snippet 3: perulangan dan kolom alamat
+
+#### Menampilkan data menggunakan perulangan
+
+```python
+import mysql.connector
+
+mydb = mysql.connector.connect(
+    host="localhost",
+    user="yourusername",
+    password="yourpassword",
+    database="mydatabase"
+)
+
+mycursor = mydb.cursor()
+mycursor.execute("SELECT * FROM customers")
+
+for data in mycursor.fetchall():
+    print("Data pelanggan:", data)
+
+mydb.close()
+```
+
+#### Menampilkan kolom alamat saja
+
+```python
+import mysql.connector
+
+mydb = mysql.connector.connect(
+    host="localhost",
+    user="yourusername",
+    password="yourpassword",
+    database="mydatabase"
+)
+
+mycursor = mydb.cursor()
+mycursor.execute("SELECT address FROM customers")
+
+hasil = mycursor.fetchall()
+
+for data in hasil:
+    print(data[0])
+
+mydb.close()
+```
+
+#### Mengambil satu alamat pelanggan
+
+```python
+import mysql.connector
+
+mydb = mysql.connector.connect(
+    host="localhost",
+    user="yourusername",
+    password="yourpassword",
+    database="mydatabase"
+)
+
+mycursor = mydb.cursor()
+mycursor.execute("SELECT address FROM customers")
+
+hasil = mycursor.fetchone()
+
+if hasil:
+    print("Alamat:", hasil[0])
+else:
+    print("Data tidak ditemukan")
+
+mydb.close()
+```
+
+### Code snippet 4: format tampilan dan variabel query
+
+#### Menampilkan data dengan format tertentu
+
+```python
+import mysql.connector
+
+mydb = mysql.connector.connect(
+    host="localhost",
+    user="yourusername",
+    password="yourpassword",
+    database="mydatabase"
+)
+
+mycursor = mydb.cursor()
+mycursor.execute("SELECT name, address FROM customers")
+
+hasil = mycursor.fetchall()
+
+for data in hasil:
+    print("Nama:", data[0])
+    print("Alamat:", data[1])
+    print("----------------")
+
+mydb.close()
+```
+
+#### Menggunakan variabel query
 
 ```python
 import mysql.connector
@@ -421,49 +285,141 @@ mydb = mysql.connector.connect(
 
 mycursor = mydb.cursor()
 
-sql = "INSERT INTO customers (name, address) VALUES (%s, %s)"
-val = [
-    ("Salsa", "Tangerang"),
-    ("Nayla", "Jakarta"),
-    ("Rara", "Bekasi")
-]
+query = "SELECT name, address FROM customers"
+mycursor.execute(query)
 
-mycursor.executemany(sql, val)
-mydb.commit()
+for data in mycursor.fetchall():
+    print("Nama dan alamat:", data)
 
-print("ID pertama dari data yang dimasukkan:", mycursor.lastrowid)
+mydb.close()
+```
+
+#### Menampilkan nama dan alamat dari satu baris
+
+```python
+import mysql.connector
+
+mydb = mysql.connector.connect(
+    host="localhost",
+    user="yourusername",
+    password="yourpassword",
+    database="mydatabase"
+)
+
+mycursor = mydb.cursor()
+mycursor.execute("SELECT name, address FROM customers")
+
+hasil = mycursor.fetchone()
+
+if hasil:
+    print("Nama:", hasil[0])
+    print("Alamat:", hasil[1])
+else:
+    print("Data tidak ditemukan")
+
+mydb.close()
+```
+
+### Code snippet 5: jumlah data dan daftar nama
+
+#### Menghitung jumlah data pelanggan
+
+```python
+import mysql.connector
+
+mydb = mysql.connector.connect(
+    host="localhost",
+    user="yourusername",
+    password="yourpassword",
+    database="mydatabase"
+)
+
+mycursor = mydb.cursor()
+mycursor.execute("SELECT * FROM customers")
+
+hasil = mycursor.fetchall()
+
+print("Jumlah data pelanggan:", len(hasil))
+
+mydb.close()
+```
+
+#### Menampilkan nama pelanggan dalam daftar
+
+```python
+import mysql.connector
+
+mydb = mysql.connector.connect(
+    host="localhost",
+    user="yourusername",
+    password="yourpassword",
+    database="mydatabase"
+)
+
+mycursor = mydb.cursor()
+mycursor.execute("SELECT name FROM customers")
+
+daftar_nama = mycursor.fetchall()
+
+for nama in daftar_nama:
+    print("Nama pelanggan:", nama[0])
+
+mydb.close()
+```
+
+#### Mengambil data satu per satu
+
+```python
+import mysql.connector
+
+mydb = mysql.connector.connect(
+    host="localhost",
+    user="yourusername",
+    password="yourpassword",
+    database="mydatabase"
+)
+
+mycursor = mydb.cursor()
+mycursor.execute("SELECT * FROM customers")
+
+data1 = mycursor.fetchone()
+data2 = mycursor.fetchone()
+
+print("Data pertama:", data1)
+print("Data kedua:", data2)
+
 mydb.close()
 ```
 
 ## Security and Privacy
 
-- Gunakan parameter %s untuk nilai dari pengguna, jangan menggabungkannya langsung ke teks SQL.
+- Ambil hanya kolom yang diperlukan, terutama jika tabel berisi data pribadi.
+- Jika query memakai input pengguna, gunakan parameter %s.
+- Berikan hak SELECT saja kepada akun yang hanya perlu membaca data.
 - Jangan menyimpan password database langsung di dalam kode yang dibagikan.
-- Validasi input, misalnya pastikan nama dan alamat tidak kosong.
-- Kumpulkan hanya data pribadi yang diperlukan dan batasi siapa yang dapat mengaksesnya.
 
 ## Technical Summary
 
-Python MySQL menggunakan perintah INSERT INTO untuk menambahkan data ke dalam tabel. Fungsi execute() digunakan untuk memasukkan satu data, sedangkan executemany() digunakan untuk memasukkan beberapa data sekaligus. Fungsi commit() diperlukan untuk menyimpan perubahan ke database. Selain itu, lastrowid dapat digunakan untuk mendapatkan ID yang dihasilkan oleh kolom AUTO_INCREMENT. Pada penambahan banyak baris sekaligus, nilainya adalah ID baris pertama.
+Pengambilan data menggunakan Python dilakukan dengan perintah SQL SELECT. Metode fetchall() digunakan untuk mengambil seluruh baris hasil query, sedangkan fetchone() digunakan untuk mengambil satu baris data. Pengguna juga dapat menentukan kolom tertentu agar hanya data yang dibutuhkan saja yang ditampilkan.
 
 ## Spesifications
 
 - Bahasa pemrograman: Python 3
 - Pustaka: MySQL Connector/Python
 - Database: MySQL Server
-- Kebutuhan: server MySQL aktif, database `mydatabase`, serta tabel `customers`, `students`, `books`, dan `products`
+- Kebutuhan: server MySQL aktif, database `mydatabase`, dan tabel `customers`
 
 ## Compability
 
 | Teknologi | Kompatibilitas | Keterangan |
 |---|---|---|
-| Python | Didukung | Menjalankan perintah untuk memasukkan data. |
+| Python | Didukung | Menjalankan perintah pengambilan data. |
 | MySQL Connector/Python | Didukung | Menghubungkan program dengan database. |
-| MySQL Server | Didukung | Memproses dan menyimpan data. |
-| MySQL Workbench | Didukung | Melihat data yang dimasukkan. |
+| MySQL Server | Didukung | Memproses query dan mengembalikan hasil. |
+| MySQL Workbench | Didukung | Memeriksa data yang diambil. |
 
 ## Reference
 
 - Oracle. (n.d.). *MySQL Connector/Python developer guide*. https://dev.mysql.com/doc/connector-python/en/
-- Oracle. (n.d.). *INSERT statement*. MySQL. https://dev.mysql.com/doc/refman/8.4/en/insert.html
-- W3Schools. (n.d.). *Python MySQL insert into table*. https://www.w3schools.com/python/python_mysql_insert.asp
+- Oracle. (n.d.). *SELECT statement*. MySQL. https://dev.mysql.com/doc/refman/8.4/en/select.html
+- W3Schools. (n.d.). *Python MySQL select from*. https://www.w3schools.com/python/python_mysql_select.asp
