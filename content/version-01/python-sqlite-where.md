@@ -196,7 +196,9 @@ None
 ## Spesifications
 None
 ## Compability
-|Basic Desktop Computer|
+|komponen|Keterangan|
+|Perangkat|Basic Desktop Computer|
+|Runtime|Python 3.x (Pustaka Standar sqlite3)|
 
 ## Reference
 - W3Schools. (n.d.). Python -SQLite Where part. https://www.w3schools.com/python/python_sqlite_where.asp (Diakses pada 29 Desember 2026).
