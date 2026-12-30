@@ -1,11 +1,11 @@
 ---
 date: 2026-12-30T13:48:00+07:00
 title: "Python Data Types - Code Challenge"
-group: "Python Data Types"
+group: "Python”
 sorts: 19
 terms: "programming"
 owner: ZakiiH
-description: "A quick exercise on checking the data type of a variable in Python using the type() function.”
+description: “Latihan singkat mengecek tipe data variabel di Python pakai fungsi type()"
 
 ## General
 Bagian ini isinya latihan praktik dari W3Schools buat ngetes apakah kita sudah bisa membedakan tipe data dasar di Python. Kita cuma diminta bikin beberapa variabel (kayak angka bulat, desimal, teks, daftar/list, sampai pasangan data/dict), lalu mengecek jenisnya pakai perintah `type()`.
