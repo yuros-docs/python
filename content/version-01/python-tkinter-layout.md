@@ -1,5 +1,5 @@
 ---
-date: 2026-12-28 23:54:00 +0700
+date: 2026-12-28T23:54:00+07:00
 title: tkinter layout
 group: python
 sorts: 5
@@ -28,10 +28,11 @@ Gunakan fill="x" untuk membuat widget menjadi memanjang ke seluruh lebar jendela
 Frame merupakan sebuah kotak kosong yang dapat menampung widget lain. Widget saat di dalam frame memiliki tata letak tersendiri, jadi bisa menggunkan grid() di dalam frame, dan pack() di luar frame.
 
 ## Attribute
-Contoh code dalam materi turtle colors di W3Schools
+Contoh code dalam materi tkinter layout di W3Schools
 
 1. pack(): Tiga tombol di atas satu sama lain
 
+``` python
 import tkinter as tk  
 
 window = tk.TK()  
@@ -45,9 +46,10 @@ button3 = tk.Button(window, text="Three")
 button3.pack()  
 
 window.mainloop()
-
+```
 2. Sisi demi sisi: Tiga tombol sejajar
 
+``` python
 import tkinter as tk  
 
 window = tk.TK()  
@@ -61,11 +63,13 @@ button3 = tk. Button(window, text=Three")
 button3.pack(side="left")  
 
 window.mainloop()
+```
 
 - Tombol-tombol ini akan di tempatkan setengah jalan ke bawah jendela. Karena pack() memberikan setiap tombol tinggi penuh jendela, dan menepatkan tombolnya di bagian tengah.
 
 3. Jarak antar widget: Tambahkan jarak antar tombol
 
+``` python
 import tkinter as tk  
 
 window = tk.TK()  
@@ -79,11 +83,13 @@ button3 = tk.Button(window, text="Three")
 button3.pack(side="left", padx=10)  
 
 window.mainloop()
+```
 
 - Di bagian bab label tkinter, padx dan pady digunakan untuk menambahkan ruang di dalam tabel. Sedangka di pack, digunakan untuk menambahkan ruang di luar widget.
 
 4. Isi lebar: Sebuah bilah hijau di sepanjang atas
 
+``` python
 import tkinter as tk  
 
 window = tk.TK()  
@@ -95,9 +101,11 @@ label = tk.Label(window, text="My App",
 label.pack(fill_"x")  
 
 window.mainloop()
+```
 
 5. grid(): Sebuah form kecil dengan grid()
 
+``` python
 import tkinter as tk  
 
 window = tk.TK()  
@@ -114,12 +122,14 @@ entry2 = tk.Entry(window)
 entry2.grid(row=1, column=1)  
 
 window.mainloop()
+```
 
 - Formulir berada di pojok kiri atas jendela. grid() akan memulai dari sana, dan tidak akan memusatkan widget.
 - Catatan: Gunakan salah satu pack() atau grid() untuk widget di jendela yang sama, jangan menggunakan keduanya. Menvampurkan keduanya dalam jendela yang sama akan menghasilkan error.
 
 6. Megelompokkan witged ke dalam frame: Sebuah form di dalam frame, dengan tombol di bawahnya
 
+``` python
 import tkinter as tk  
 
 window = tk.TK()  
@@ -142,6 +152,7 @@ button = tk.Button(window, text="Send")
 button.pack()  
 
 window.mainloop()
+```
 
 - Label dan kolon teks ditempatkan di form, bukan di jendela. Frame sendiri akan ditempatkan dengan pack(), jadi formnya berada di tengah, dan tombol kirimnya berada di bawahnhya.
 
@@ -150,6 +161,7 @@ window.mainloop()
 ###  code snipet 1
 - pack(): Empat tombol di atas satu sama lain
 
+``` python
 import tkinter as tk  
 
 window = tk.TK()  
@@ -165,10 +177,12 @@ button4 = tk.Button(window, text="four")
 button4.pack()
 
 window.mainloop()
+```
 
 ###  code snipet 2
 - Sisi demi sisi: Empat tombol sejajar
 
+``` python
 import tkinter as tk  
 
 window = tk.TK()  
@@ -184,10 +198,12 @@ button4 = tk. Button(window, text=four")
 button4.pack(side="left")
 
 window.mainloop()
+```
 
 ###  code snipet 3
 - Jarak antar widget: Tambahkan jarak antar tombol
 
+``` python
 import tkinter as tk  
 
 window = tk.TK()  
@@ -201,10 +217,12 @@ button3 = tk.Button(window, text="Three")
 button3.pack(side="right", padx=15)  
 
 window.mainloop()
+```
 
 ###  code snipet 4
 - Isi lebar: Sebuah bilah biru di sepanjang atas
 
+``` python
 import tkinter as tk  
 
 window = tk.TK()  
@@ -216,10 +234,12 @@ label = tk.Label(window, text="My App",
 label.pack(fill_"x")  
 
 window.mainloop()
+```
 
 ###  code snipet 5
 - grid(): Sebuah form kecil dengan grid()
 
+``` python
 import tkinter as tk  
 
 window = tk.TK()  
@@ -236,13 +256,15 @@ entry2 = tk.Entry(window)
 entry2.grid(row=1, column=1)  
 
 window.mainloop()
+```
 
 ## Security and Privacy
 
-
+Tkinter layout tidak membutuhkan akses jaringan dan data pribadi.
 
 ## Technical Summary
 
+Layout mengatur posisi widget di jendela. Menyembunyikan widget, tidak menghapus datanya.
 
 ## Spesifications
 
@@ -259,7 +281,7 @@ window.mainloop()
 | **Sistem Operasi** | **Dukungan** | **Catatan** | 
 |---|---|---|
 | Windows | Mendukung | Tkinter disertakan pada installer python.org |
-| MacOS | Mendukung | Tkinter disertakan pada installer pythom.org | 
+| MacOS | Mendukung | Tkinter disertakan pada installer python.org | 
 | Linux | Mendukung | Beberapa distribusi lain mengemas tkinter secara terpisah |
 
 ## Reference
