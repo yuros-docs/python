@@ -7,6 +7,7 @@ terms: programming
 owner: tiara sasa sabilah  
 description: membahas cara memperbarui isi tuple dalam python
 ---
+
 ## General 
 **Update Tuples**  
 Tuple merupakan tipe data dalam Phyton yang bersifat _immutable_ yang berarti isi tuple itu tidak bisa dibuah, ditambahkan, ataupun dihapus secara langsung. Setelah di buat, meskipun begitu ada beberapa cara yang bisa di gunakan untuk mengatasinya dengan cara mengubahnya menjadi list terlebih dahulu, seletah isi list di perbarui list tersebut bisa di ubah kembali menjadi tuple.  
