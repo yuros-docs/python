@@ -1,12 +1,12 @@
-| | |
-|---|---|
-| Date | 2026-12-28 |
-| Title | Python DSA - Bubble Sort |
-| Group | Python |
-| Sorts | 14 |
-| Terms | Documentating |
-| Owner | Muhammad Fathir Fauzan |
-| Description | Documentation about Python DSA - Bubble Sort on W3Schools website. |
+---
+date: 2026-12-28T22:20:00+07:00
+title: "python dsa - bubble sort"
+group: "python dsa"
+sorts: 247
+terms: "programing"
+owner: muhammad fathir fauzan
+description: "documentation about python dsa - bubble sort on w3schools website."
+---
 
 ## General
 Bubble Sort adalah algoritma pengurutan yang digunakan untuk mengurutkan elemen dalam sebuah array dari nilai terkecil hingga terbesar. 
@@ -165,14 +165,16 @@ Untuk menerapkan Bubble Sort diperlukan:
 
 ## Compability
 
-Bubble Sort dapat diterapkan pada array atau list yang berisi elemen dengan tipe data yang dapat dibandingkan. 
-
-Algoritma ini dapat digunakan untuk mengurutkan data angka maupun data lain yang memiliki aturan perbandingan. 
-
-Bubble Sort lebih sesuai untuk mempelajari konsep pengurutan sederhana dan kurang efisien untuk kumpulan data berukuran besar.
-
+| Teknologi / Komponen | Hubungan dengan Bubble Sort | Keterangan |
+|---|---|---|
+| Python | Bahasa pemrograman | Digunakan untuk menerapkan algoritma Bubble Sort. |
+| Python List | Struktur data | Menyimpan kumpulan elemen yang akan diurutkan. |
+| Array | Struktur data | Menjadi kumpulan elemen yang diperiksa dan diurutkan secara berurutan. |
+| len() | Fungsi bawaan python | Digunakan untuk mengetahui jumlah elemen dalam array atau list. |
+| Nested Loop | Struktur perulangan | Digunakan untuk mengatur putaran pengurutan dan membandingkan elemen yang berdekatan. |
+| Assignment | Operasi penugasan | Digunakan untuk menukar posisi dua elemen ketika urutannya salah. |
+| swapped | Variabel kontrol | Digunakan pada versi peningkatan Bubble Sort untuk mengetahui apakah terjadi pertukaran sehingga proses dapat dihentikan lebih awal. |
 ## Reference
 
-1. W3Schools - Bubble Sort with Python:
-   https://www.w3schools.com/python/python_dsa_bubblesort.asp
+- W3Schools. (n.d.). Bubble sort with Python. https://www.w3schools.com/python/python_dsa_bubblesort.asp
    
