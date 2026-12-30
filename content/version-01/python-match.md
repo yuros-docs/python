@@ -25,8 +25,6 @@ Nilai (_) akan selalu cocok, jadi penting untuk menempatkannya sebagai kasus ter
 
 ## Example
 
-Conain of example of code
-
 ###  code snipet 1 - Mencocokkan hari
 ```
 day = 4
