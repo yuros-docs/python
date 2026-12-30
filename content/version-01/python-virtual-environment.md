@@ -198,7 +198,15 @@ Program ini berjalan Optimal
 ## Spesifications
 none
 ## Compability
-Modul bawaan `venv` tersedia mulai Python 3.3 ke atas, sedangkan Python 2 yang sudah tidak didukung secara resmi memerlukan paket tambahan `virtualenv`. Virtual environment dapat digunakan di Windows, macOS, dan Linux, dengan perbedaan pada perintah aktivasi serta penghapusan folder sesuai sistem operasi dan jenis terminal yang dipakai.
+| Teknologi / Versi | Dukungan `venv` | Dukungan `pip` Otomatis | Keterangan |
+| :--- | :---: | :---: | :--- |
+| Python 3.4 ke atas | Ya | Ya | Modul bawaan `venv` tersedia penuh dan otomatis menyertakan `pip` melalui `ensurepip` saat environment dibuat. Pada sebagian distro Linux (misalnya Debian/Ubuntu), paket sistem `python3-venv` mungkin perlu dipasang terlebih dahulu. |
+| Python 3.3 | Ya | Tidak | Modul `venv` mulai diperkenalkan di Python 3.3, tetapi belum menyertakan `pip` secara otomatis sehingga perlu dipasang manual. |
+| Python 3.0 – 3.2 | Tidak | Tidak | Modul `venv` belum tersedia; untuk membuat virtual environment diperlukan paket pihak ketiga `virtualenv`. |
+| Python 2 (tidak lagi didukung resmi) | Tidak | Tidak | Modul `venv` tidak tersedia; gunakan paket pihak ketiga `virtualenv`, dan versi ini sudah tidak lagi didukung secara resmi. |
+| Sistem Operasi (Windows, macOS, Linux) | Ya | Ya | Perintah pembuatan (`python -m venv` / `python3 -m venv`) bekerja di semua OS, tetapi aktivasi berbeda: `source venv_web/bin/activate` berlaku untuk macOS/Linux (dan Git Bash), sedangkan Windows menggunakan `venv_web\Scripts\activate` (CMD) atau `.\venv_web\Scripts\Activate.ps1` (PowerShell). |
+| Framework & Library Python (Django, Flask, Pandas, NumPy) | Ya | Ya | Penggunaan `venv` sangat disarankan agar dependensi dan versi pustaka tiap proyek terisolasi dan tidak bentrok dengan instalasi Python global. |
+
 ## Reference
 
-- https://www.w3schools.com/python/python_virtualenv.asp
+W3Schools. (n.d.). *Python virtualenv*. https://www.w3schools.com/python/python_virtualenv.asp
