@@ -2,7 +2,7 @@
 date: 2026-12-29
 title: "python-dsa-quick-sort"
 group: "DSA"
-sorts: 250
+sorts: 249
 terms: "Python Documentation"
 owner: Tiara Nurul Ajri
 description: "Python DSA-quick-sort-Translation"
@@ -11,19 +11,19 @@ description: "Python DSA-quick-sort-Translation"
 ## General
 
 
-## DSA- Quick Sort 
+   DSA- Quick Sort 
 Sesuai Dengan Namanya, Quicksort Adalah Salah Satu Algoritma Sorting Tercepat.
-Sebuah Algoritma Quicksort Mengambil Sebuah Array Data-Data, Memilih Salah Satu Data Sebagai Elemen 'Pivot' Dan Memindahkan Data Lain Menjadikan Data yang Lebih Kecil Berada Di Kiri Elemen Pivot, Dan Data Yang Lebih Benar Berada Di Kanannya.
+Sebuah Algoritma Quicksort Mengambil Sebuah Array Data-Data, Memilih Salah Satu Data Sebagai Elemen 'Pivot' Dan Memindahkan Data Lain Menjadikan Data yang Lebih Kecil Berada Di Kiri Elemen Pivot, Dan Data Yang Lebih Besar Berada Di Kanannya.
 Di Tutorial Sumber Terkait, Elemen Terakhir  Dari Sebuah Array Itu Dipilih Menjadi Elemen Pivot, Tetapi, Kita Juga Dapat Memilih Sebuah Elemen Pertama Dari Sebuah Array, Atau Elemen Manapun Di Sebuah Array Itu.
 Lalu, Algoritma Quicksort Melakukan Operasi Rekursif Yang Sama Di Dalam Sub-array Ke Sisi Kiri Dan Kanan Dari Elemen pivot. Ini Berlanjut Sampai Sebuah Array Tersebut Tersortir.
-  #### Catatan: Rekursion Adalah Saat Sebuah Fungsi Memanggil Dirinya Sendiri.
+   Catatan: Recursion Adalah Saat Sebuah Fungsi Memanggil Dirinya Sendiri.
 Setelah Sebuah Algoritma Quicksort Telah Menaruh Sebuah Elemen Pivot Di Antara Sebuah Sub-Array Dengan Data-Data  terkecil Di Sisi Kiri Dan Sebuah Sub-Array Dengan Data-Data terbesar Di Sisi Kanan, Sebuah Algoritma Memanggil Dirinya Sendiri Dua Kali , Menjadikan Quicksort Berjalan Lagi Untuk Sub-Array  Yang Ada Di Sisi Kiri, Dan Untuk Sub-Array Di Sisi Kanan Algoritma Quicksort Lanjut Memanggil Dirinya Sendiri Sampai Sub-Sub-Array Terlalu Kecil Untuk Disortir. 
- ### Bagaimana Itu Bekerja 
+     Bagaimana Itu Bekerja 
 1. Memilih Sebuah Data Di Dalam Array Untuk Menjadi Elemen Pivot.
 2. Susun Data-Data Array lainnya Sehingga Data Yang lebih Rendah Dari Elemen Pivot Berada Di Sebelah Kiri, Dan Data Yang Lebih Tinggi Berada Di Sebelah Kanan.
 3. Menukarkan Elemen Pivot Dengan Elemen Pertama Dari Data-Data Lebih Besar Menjadikan Sebuah pivot Elemen Berada Di Antara Data-Data Besar Dan Kecil.
 4. Lakukan Operasi Yang Sama (Rekursif) untuk Sub-Sub-Array Di Sisi Kiri Dan Kanan Elemen Pivot.  
-  ### Cara Kerja Manual 
+      Cara Kerja Manual 
 Langkah 1: Kita Mulai Dengan Array Yang Belum tersortir:
 [ 11, 9, 12, 7, 3]
 Langkah 2: Kita pilih Data Terakhir (3) Sebagai Elemen Pivot
@@ -41,14 +41,15 @@ Langkah 7: 11 Dan 12 Ada Di Posisi Tepat, Kita Pilih 7  Sebagai Elemen Pivot Di 
 Langkah 8: Kita Harus Tukar 9 Dengan 7
 [ 3, 7, *9, *11, 12]
 Dan Sekarang Array Sudah Tersortir
-  ### Implementasi QuickSort Di Python
-untuk Menulis Sebuah  'QuickSort' Yang MEmbagi Sebuah Array Menjadi Sub-Array Lebih Pendek Kita Memakai Rekursif. Ini Berarti Sebuah Metode 'Quicksort' Harus Memanggil Dirinya Sendiri Dengan Sub Array Baru Ke Kiri Dan Kanan Elemen Pivot.
+   Implementasi QuickSort Di Python
+untuk Menulis Sebuah  'QuickSort' Yang Membagi Sebuah Array Menjadi Sub-Array Lebih Pendek Kita Memakai Rekursif. Ini Berarti Sebuah Metode 'Quicksort' Harus Memanggil Dirinya Sendiri Dengan Sub Array Baru Ke Kiri Dan Kanan Elemen Pivot.
 Untuk Mengimplementasikan Sebuah Algoritma QuickSort Di Dalam Program Python, Kita Butuh :
 1. Sebuah Array Dengan Data-Data Untuk Dipilih
 2. Sebuah Metode Quicksort Ynag Memanggil Dirinya Sendiri Jika Sub-Array Memiliki Ukuran Lebih Besar Dari 1.
 3. Sebuah Metode Partisi Yang Menerima Sebuah Sub-Array, Menggerakkan Data-Data Ke Sekitar, Menukar Sebuah Elemen Pivot Menuju Sub-Array Dan Mengembalikan Sebuah Elemen  Dimana Perpecahan Berikutnya Terjadi Di Sub-Array.
 Hasil Kode Terlihat Seperti Berikut:
-  ```python 
+
+```python 
   def partition(array, low, high):
   pivot = array[high]
   i = low - 1
@@ -74,20 +75,20 @@ mylist = [64, 34, 25, 5, 22, 11, 90, 12]
 quicksort(mylist)
 print(mylist)  
 ```
-  ### Kompleksitas Waktu Quicksort
-Skenario Terburuk Untuk QuickSort Adalah O(n2). Saat Sebuah Elemen Pivot Merupakan Data Tertinggi Atau Tertinggi Di Setiap Sub-Array, Yang Berujung Pada Banyaknya Pemanggilan Rekursif. Dengan implementasi kami di atas, hal ini terjadi ketika array sudah dalam keadaan terurut.
+   Kompleksitas Waktu Quicksort
+Skenario Terburuk Untuk QuickSort Adalah O(n2). Saat Sebuah Elemen Pivot Merupakan Data Terkecil  Atau Tertinggi Di Setiap Sub-Array, Yang Berujung Pada Banyaknya Pemanggilan Rekursif. Dengan implementasi kami di atas, hal ini terjadi ketika array sudah dalam keadaan terurut.
 Tapi Dalam Keadaan Rata-Rata, Kompleksitas Waktu Untuk Quicksort Sebenarnya Hanya O(n log n), Dimana Lebih Baik Daripada Algoritma Sorting Sebelumnya Yang Telah Kita Baca. Itulah Kenapa Quicksort Sangat Populer.
 
-Dibawah Kamu Dapat Melihat Perkembangan Signifikan Dalam Kompleksitas Wakti Untuk Algoritma Quicksort Dalam Skenario Rata-Rata O(n log n), Dibandingkan Algoritma Bubble Sortin, Selection Dan Insertion Sort Dengan Kompleksitas O(n2):
+Dibawah Kamu Dapat Melihat Perkembangan Signifikan Dalam Kompleksitas Waktu Untuk Algoritma Quicksort Dalam Skenario Rata-Rata O(n log n), Dibandingkan Algoritma Bubble Sorting, Selection Dan Insertion Sort Dengan Kompleksitas O(n2):
 
-Bagian Rekursif Dari Sebuah Algoritma Quicksort Sebenarnya Sebuah Alasan Kenapa Rata-Rata Skenario Sorting Itu Sangat Cepat, Karena Untuk Pilihan Bagus Dari Elemen Pivot, Sebuah Array Akan Dibagi Setengah Yang Kira-Kira Sama Besar Setiap Klai Algoritma Memanggil Dirinya Sendiri. Dengan Demikian, Jumlah Pemanggilan Rekursif Tidak Berlipat Ganda, Bahkan Jika Jumlah Dari Data n Ganda/ Meningkat Dua Kali Lipat.
+Bagian Rekursif Dari Sebuah Algoritma Quicksort Sebenarnya Sebuah Alasan Kenapa Rata-Rata Skenario Sorting Itu Sangat Cepat, Karena Untuk Pilihan Bagus Dari Elemen Pivot, Sebuah Array Akan Dibagi Setengah Yang Kira-Kira Sama Besar Setiap Kali Algoritma Memanggil Dirinya Sendiri. Dengan Demikian, Jumlah Pemanggilan Rekursif Tidak Berlipat Ganda, Bahkan Jika Jumlah Dari Data n Ganda/ Meningkat Dua Kali Lipat.
 ## Attribute
 Komponen | Keterangan |
 |:--- |:--- |
 |def | bagian inti dari algoritma Quick Sort (pengurutan cepat) yang bertugas membagi daftar (array) menjadi dua bagian |
 
 ## Example
-###  code snipet 1
+###  code snippet 1
 Pencarian Basic
 ```python
 def partition_desc(arr, low, high):
@@ -111,7 +112,7 @@ quicksort_desc(data, 0, len(data) - 1)
 print(data)  # Output: [10, 9, 8, 7, 5, 1]
 
 ```
-###  code snipet 2
+###  code snippet 2
 Memakai Random Pivot
 ```python
 import random
@@ -129,7 +130,7 @@ print(quicksort_random([1, 2, 3, 4, 5, 6]))
 # Output: [1, 2, 3, 4, 5, 6]
 
 ```
-###  code snipet 3
+###  code snippet 3
 ```python
 def quicksort_ringkas(arr):
     if len(arr) <= 1:
@@ -144,7 +145,7 @@ print(quicksort_ringkas([64, 34, 25, 12, 22, 11, 90, 5]))
 # Output: [5, 11, 12, 22, 25, 34, 64, 90]
 
 ```
-###  code snipet 4
+###  code snippet 4
 
 ```Python
 def quicksort_dict(arr, key):
@@ -165,7 +166,7 @@ print(quicksort_dict(produk, "harga"))
 # Output: [{'nama': 'Kabel USB', 'harga': 25000}, {'nama': 'Mouse', 'harga': 150000}, {'nama': 'Keyboard', 'harga': 350000}]
 
 ```
-###  code snipet 5
+###  code snippet 5
 ```Python
 def partition(arr, low, high):
     pivot = arr[high]
