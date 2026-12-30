@@ -1,5 +1,5 @@
 ---  
-date: 2026-12-28 09:00:00 +0700
+date: 2026-12-28T09:00:00+07:00
 title: turtle colors  
 group: python turtle
 sorts: 5   
@@ -28,6 +28,7 @@ Contoh code dalam materi turtle colors di W3Schools
 
 1. Warna pena: Membuat gambar garis merah
 
+``` python
    import turtle
 
    t = turtle.Turtle()  
@@ -35,11 +36,13 @@ Contoh code dalam materi turtle colors di W3Schools
    t.forward(100)
 
    turtle.done()
+```
 
 - Dengan kode ini garis besar pada turtle juga mendapatkan warna pena.  
 
 2. Ganti warna saat menggambar: Menggambar garis dalam tiga warna
 
+``` python
   import turtle  
 
   t = turtle.Turtle()  
@@ -53,9 +56,11 @@ Contoh code dalam materi turtle colors di W3Schools
   t.forward(100)  
 
   turtle.done()  
-  
+```
+
 3. Warna hex: Menggambar garis berwarna hijau di W3Schools
 
+``` python
   import turtle  
 
   t = turtle.Turtle()  
@@ -63,9 +68,11 @@ Contoh code dalam materi turtle colors di W3Schools
   t.forward(100)  
 
   turtle.done()  
-  
+```
+
 4. Warna latar belakang: Membuat latar berwarna biru terang
 
+``` python
   import turtle  
 
   turtle.bgcolor("lightblue")  
@@ -74,12 +81,14 @@ Contoh code dalam materi turtle colors di W3Schools
   t.forward(100)  
 
   turtle.done()  
-  
+```
+
 ## Example
 
 ### code snipet 1  
 - Warna pena: Membuat gambar garis biru  
 
+``` python
   import turtle
 
   t = turtle.Turtle()  
@@ -87,10 +96,12 @@ Contoh code dalam materi turtle colors di W3Schools
   t.forward(50)
 
   turtle.done()
-  
+```
+
 ### code snipet 2  
 - Ganti warna saat menggambar: Menggambar garis dalam 4 warna
 
+``` python
   import turtle  
 
   t = turtle.Turtle()  
@@ -107,10 +118,12 @@ Contoh code dalam materi turtle colors di W3Schools
   t.forward(50)
 
   turtle.done()
-  
+```
+
 ### code snipet 3  
 - Warna hex: Menggambar garis berwarna biru 
 
+``` python
   import turtle  
 
   t = turtle.Turtle()  
@@ -118,10 +131,12 @@ Contoh code dalam materi turtle colors di W3Schools
   t.forward(50)  
 
   turtle.done()
-  
+```
+
 ### code snipet 4
 - Warna latar belakang: Membuat latar belakang berwarna emas
 
+``` python
   import turtle
   
   turtle.bgcolor("gold")  
@@ -130,10 +145,12 @@ Contoh code dalam materi turtle colors di W3Schools
   t.forward(50)
 
   turtle.done()
-  
+```
+
 ### code snipet 5
 - Warna latar belakang: Membuat latar belakang berwarna abu-abu
 
+``` python
   import turtle
   
   turtle.bgcolor("gray")
@@ -142,7 +159,8 @@ Contoh code dalam materi turtle colors di W3Schools
   t.forward(50)
 
   turtle.done()  
-  
+```
+
 ## Security and Privacy   
 
 Metode warna pada turtle tidak membutuhkan akses jaringan dan tidak mengumpulkan data pribadi, sehingga tidak ada keamanan dan privasi khusus.  
@@ -164,7 +182,7 @@ Modul turtle masuk ke dalam bagian dari pustaka standar python dan menggunakan t
 | **Sistem Operasi** | **Dukungan** | **Catatan** | 
 |---|---|---|
 | Windows | Mendukung | Tkinter disertakan pada installer python.org |
-| MacOS | Mendukung | Tkinter disertakan pada installer pythom.org | 
+| MacOS | Mendukung | Tkinter disertakan pada installer python.org | 
 | Linux | Mendukung | Beberapa distribusi lain mengemas tkinter secara terpisah |   
 
 ## Reference  
