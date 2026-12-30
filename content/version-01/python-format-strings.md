@@ -1,5 +1,5 @@
 ---
-date: 2026-12-28
+date: 2026-12-30T14:50:00+07:00
 title: "Format Strings"
 group: "Python"
 sorts: 28
@@ -71,4 +71,4 @@ print(f"Mahasiswa {nama} mendapat nilai akhir {nilai:.1f}")
 | Metode `.format()` | Didukung | Didukung | Tidak ada | Versi lama sebelum adanya f-string |
 
 ## Reference
-- W3Schools - [Python - Format - Strings](https://www.w3schools.com/python/python_strings_format.asp)
+- W3Schools. (n.d.). Python - Format - Strings.https://www.w3schools.com/python/python_strings_format.asp
