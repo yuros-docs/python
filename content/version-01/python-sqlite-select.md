@@ -189,6 +189,7 @@ None
 None
 ## Compability
 |Komponen|Keterangan|
+|---|---|
 |perangkat|Basic Desktop Computer|
 |Runtime|Python 3.x |
 
