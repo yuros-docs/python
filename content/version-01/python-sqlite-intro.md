@@ -2,28 +2,28 @@
 date: 2026-12-29
 title: "python-sqlite-intro"
 group: "DSA"
-sorts: 245
+sorts: 253
 terms: "Python Documentation"
 owner: Tiara Nurul Ajri
 description: "Python SQLite- Intro- Translation"
 ---
 
 ## General
-## Python SQLite
+  Python SQLite
 
-### Kenapa Menggunakan Sebuah Database?
+   Kenapa Menggunakan Sebuah Database?
 Saat Sebuah Program Python Berakhir, Variabelnya Hilang/Pergi. Jika Kamu Ingin Menyimpan Data Sampai Waktu Selanjutnya Program Berjalan, Seperti Skor Tinggi, Catatan Atau Sebuah To-Do List, Kamu Perlu Menyimpannya Di Suatu tempat.
 Sebuah Database Adalah Sebuah Tempat Untuk Menyimpan Data. Itu Juga Membuat muddah Untuk Ditemukan, Disusun Dan Diubah Datanya Ke Depannya.
 
 ### Apa Itu SQLite?
 SQLite Adalah Database Ynag Menyimpan Seluruh Datanya Di Satu File.
-- SQLite Dibangun Di Dalam Python, Di Dalam Modul 'sqlite3', Jad Tidak Ada Yang Di Install
+- SQLite Dibangun Di Dalam Python, Di Dalam Modul 'sqlite3', Jadi Tidak Ada Yang Di Install
 - Tidak Ada Server Database Untk Diurus
 - SQLite Digunakan Di Telepon Genggam, Berbagai Web Browser, Dan Program Lainnya
 
 Untuk Bekerja Dengan Database, Kmau Menggunakan SQL, Bahasa Dari Berbagai Database, Kamu tidak perlu Mengetahui SQL Dari Awal. Tutorial Ini Menjelaskan Penjelasan SQL Saat Kita Menggunakannya
 ### Database Pertamamu
-Contoh Ini Membuat Database Dengan Tabel, Menambahkan Baris Ke Tabel, Dan Membaca Barsnya Kembali:
+Contoh Ini Membuat Database Dengan Tabel, Menambahkan Baris Ke Tabel, Dan Membaca Barisnya Kembali:
  Contoh: 
  ```python
  import sqlite3
@@ -44,9 +44,9 @@ con.commit()
 cur.execute("SELECT * FROM players")
 print(cur.fetchall())
 ```
-### Penjelasan Contoh
+    Penjelasan Contoh
 - 'import' sqlite3 Mengimport Modul sqlite3
-- sqlite3.connect() Membuka Sebuah Database, Dan Mengembalikan Sebuah Koneksi. Kita Menyimpannya Di Variabell Bernama 'con'
+- sqlite3.connect() Membuka Sebuah Database, Dan Mengembalikan Sebuah Koneksi. Kita Menyimpannya Di Variabel Bernama 'con'
 - con.cursor()Membuat Sebuah Kursor, cur. Kamu Menggunakan Kursornya Unuk Menjalankan Pernyataan SQL.
 - Cur.execute() Menjalankan Satu PernyataanSQL.
 - Cur Commit() Menyimpan Perubahan Di Database.
@@ -54,26 +54,26 @@ print(cur.fetchall())
 Sebuah Pernyataan SQL Ditulis Di Tanda Kutip Rangkap Tiga, Sebagai String Multi-Baris, Sehingga Dapat Dipisah Ke Dalam Beberapa Baris.
 
 Berikut Adalah Tiga Pernyataan Sql Dalam Contoh Tersebut:
-------
-Pernyataan | Apa Yang Dijalankan
-Ceate Table | Menyiptakan Sebuah Tabel Bernama Pemain Dengan Sebuah Kolom Nama Dan Skor
-Insert Into| Menambahkan Baris Di Tabel
-Select| Membaca Barisan Dari Sebuah Tabel. (*) Berarti Seluruh Kolom
+
+|Pernyataan | Apa Yang Dijalankan |
+|--- |--- |
+|Create Table | Menyiptakan Sebuah Tabel Bernama Pemain Dengan Sebuah Kolom Nama Dan Skor|
+|Insert Into| Menambahkan Baris Di Tabel |
+|Select| Membaca Barisan Dari Sebuah Tabel. (*) Berarti Seluruh Kolom |
 #### Memory Atau File?
-Nama Spesial " :memory:" Membuat Sebuah Database Di Memori Komputer, bukan Di Sebuah File. Setiap Klai Kmau Menjalankan Program, Kamu Mendapatkan Database Kosong Dan Baru, Dan Saat Program Berakhir, Database Tersebut Hilang.
+Nama Spesial " :memory:" Membuat Sebuah Database Di Memori Komputer, bukan Di Sebuah File. Setiap Kali Kmau Menjalankan Program, Kamu Mendapatkan Database Kosong Dan Baru, Dan Saat Program Berakhir, Database Tersebut Hilang.
 
 Ini Sempurna Untuk Belajar, Karena Setiap Contoh Dimulai Baru. Itulah Kenapa Kebanyakan Contoh Di Tutorial Ini Menggunakan ":memory:".
-Tapi Ini Juga Berarti Setiap Contoh Harus Dibuatkan Tabel Da Menambahkan Baris Lagi. Jadi Di Bab Selanjutnya, Contoh-Contoh Di Halaman Hanya Menampilakn Bagian Dari Kode Tentang Bab Itu. Coba"TRY it Yourself' untuk Melihat KOde Lengkap. 
+Tapi Ini Juga Berarti Setiap Contoh Harus Dibuatkan Tabel Da Menambahkan Baris Lagi. Jadi Di Bab Selanjutnya, Contoh-Contoh Di Halaman Hanya Menampilkan Bagian Dari Kode Tentang Bab Itu. Coba"TRY it Yourself' untuk Melihat KOde Lengkap. 
 Unutk Menyimpan Data, Tulis Sebuah Nama File Daripada ":memory:". 
 ## Attribute
 Komponen | Keterangan |
 |:--- |:--- |
 | con = sqlite3.connect(":memory:") | Membuka koneksi ke database. Parameter ":memory:" berarti database dibuat secara sementara di RAM (sangat cepat dan otomatis hilang saat program selesai) |
-| cur = con.cursor() |  "perantara" atau "penunjuk" yang bertugas mengirimkan perintah SQL ke database dan mengambil hasil kembaliannya.
+| cur = con.cursor() |  "perantara" atau "penunjuk" yang bertugas mengirimkan perintah SQL ke database dan mengambil hasil kembaliannya|
 
 ## Example
-###  code snipet 1
-Pencarian Basic
+###  code snippet 1
 ```python
 import sqlite3
 
@@ -95,7 +95,7 @@ print(cur.fetchall())
 # Output: [('Buku', 15000), ('Pulpen', 5000), ('Penggaris', 7000)]
 
 ```
-###  code snipet 2
+###  code snippet 2
 
 ```python
 import sqlite3
@@ -112,7 +112,7 @@ print(cur.fetchone())
 # Output: ('Andi', 85)
 
 ```
-###  code snipet 3
+###  code snippet 3
 ```python
 import sqlite3
 
@@ -132,9 +132,9 @@ print(cur.fetchall())
 # Output: [('Belajar Python', 'Selesai')]
 
 ```
-###  code snipet 4
+###  code snippet 4
 
-```Python
+```python
 import sqlite3
 
 with sqlite3.connect("skor_game.db") as con:
@@ -147,8 +147,8 @@ with sqlite3.connect("skor_game.db") as con:
 # Output: [('Rina', 450)] (File skor_game.db otomatis dibuat di folder kerja)
 
 ```
-###  code snipet 5
-```Python
+###  code snippet 5
+```python
 import sqlite3
 
 con = sqlite3.connect(":memory:")
@@ -170,7 +170,7 @@ for baris in cur.fetchall():
 None
 ## Technical Summary
 None
-## Spesifications
+## Specifications
 None
 ## Compability
 Basic Desktop Computer
