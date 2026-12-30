@@ -1,739 +1,293 @@
 ---
 date: 2026-12-27T13:04:00+07:00
-title: "python sqlite project"
+title: "python mysql order by"
 group: "python"
-sorts: 1
+sorts: 116
 terms: "programming"
 owner: Berlin Ghea Yuliant
-description: "Materi tentang pembuatan program daftar tugas (To-Do List) menggunakan Python dan SQLite untuk menambahkan tugas, menampilkan daftar tugas, menandai tugas yang sudah selesai, dan menghapus tugas."
+description: "Mempelajari cara mengurutkan data dari tabel MySQL berdasarkan kolom tertentu menggunakan perintah ORDER BY."
 ---
 
 ## General
 
-Materi tentang pembuatan proyek sederhana berupa daftar tugas (To-Do List) menggunakan Python. Proyek ini memungkinkan pengguna untuk menambahkan, menampilkan, memperbarui status, dan menghapus daftar tugas yang tersimpan dalam database.
+ORDER BY digunakan untuk mengurutkan data yang diambil dari tabel MySQL. Pengurutan dapat dilakukan secara menaik menggunakan ASC atau menurun menggunakan DESC. Jika arah urutan tidak ditentukan, ORDER BY mengurutkan data secara menaik (ASC).
 
 ## Attribute
 
 | Attribute | Pengertian | Fungsi |
 |---|---|---|
-| CREATE TABLE | Perintah SQL untuk membuat tabel. | Menyiapkan tempat penyimpanan tugas. |
-| INSERT | Perintah SQL untuk menambahkan data. | Menambahkan tugas baru. |
-| SELECT | Perintah SQL untuk mengambil data. | Menampilkan daftar tugas. |
-| UPDATE | Perintah SQL untuk mengubah data. | Menandai status tugas. |
-| DELETE | Perintah SQL untuk menghapus data. | Menghapus tugas. |
-| input() | Fungsi Python untuk menerima masukan. | Meminta data dari pengguna. |
+| ORDER BY | Perintah SQL untuk mengurutkan data berdasarkan kolom tertentu. | Mengatur urutan data yang ditampilkan. |
+| ASC | Pengurutan data secara menaik. | Mengurutkan data dari A–Z atau angka terkecil ke terbesar. |
+| DESC | Pengurutan data secara menurun. | Mengurutkan data dari Z–A atau angka terbesar ke terkecil. |
+| SELECT | Perintah untuk mengambil data dari tabel. | Menentukan data yang akan ditampilkan dan diurutkan. |
+| execute() | Metode Python untuk menjalankan perintah SQL. | Menjalankan query ORDER BY. |
+| fetchall() | Metode untuk mengambil seluruh hasil query. | Mengambil semua data yang sudah diurutkan. |
+| Security and Privacy | Aspek keamanan dan privasi dalam pengolahan data. | Memastikan akses data dibatasi sesuai hak pengguna. |
 
 ## Example
 
-Setiap contoh memakai database sementara (`:memory:`), sehingga dapat dijalankan sendiri-sendiri. Data akan hilang setelah koneksi ditutup.
+### Code snippet 1: berdasarkan nama
 
-### Code snippet 1: membuat tabel
-
-#### Membuat tabel tugas
+#### Mengurutkan berdasarkan nama
 
 ```python
-import sqlite3
+import mysql.connector
 
-koneksi = sqlite3.connect(":memory:")
-kursor = koneksi.cursor()
-
-kursor.execute("""
-CREATE TABLE tugas (
-    id INTEGER PRIMARY KEY,
-    judul TEXT,
-    selesai INTEGER
-)
-""")
-
-print("Tabel berhasil dibuat")
-
-koneksi.close()
-```
-
-Output:
-
-```text
-Tabel berhasil dibuat
-```
-
-#### Membuat tabel kegiatan
-
-```python
-import sqlite3
-
-koneksi = sqlite3.connect(":memory:")
-kursor = koneksi.cursor()
-
-kursor.execute("""
-CREATE TABLE kegiatan (
-    id INTEGER PRIMARY KEY,
-    nama TEXT
-)
-""")
-
-print("Tabel kegiatan berhasil dibuat")
-
-koneksi.close()
-```
-
-Output:
-
-```text
-Tabel kegiatan berhasil dibuat
-```
-
-#### Membuat tabel dengan status
-
-```python
-import sqlite3
-
-koneksi = sqlite3.connect(":memory:")
-kursor = koneksi.cursor()
-
-kursor.execute("""
-CREATE TABLE tugas (
-    id INTEGER PRIMARY KEY,
-    judul TEXT,
-    status TEXT
-)
-""")
-
-print("Tabel berhasil dibuat")
-
-koneksi.close()
-```
-
-Output:
-
-```text
-Tabel berhasil dibuat
-```
-
-#### Membuat tabel dan menambahkan data
-
-```python
-import sqlite3
-
-koneksi = sqlite3.connect(":memory:")
-kursor = koneksi.cursor()
-
-kursor.execute("CREATE TABLE tugas (judul TEXT)")
-kursor.execute("INSERT INTO tugas VALUES ('Belajar Python')")
-
-kursor.execute("SELECT * FROM tugas")
-print(kursor.fetchall())
-
-koneksi.close()
-```
-
-Output:
-
-```text
-[('Belajar Python',)]
-```
-
-#### Membuat tabel dan menambahkan beberapa data
-
-```python
-import sqlite3
-
-koneksi = sqlite3.connect(":memory:")
-kursor = koneksi.cursor()
-
-kursor.execute("CREATE TABLE tugas (judul TEXT)")
-
-data = [
-    ("Membaca buku",),
-    ("Mengerjakan tugas",),
-    ("Belajar SQL",)
-]
-
-kursor.executemany("INSERT INTO tugas VALUES (?)", data)
-
-kursor.execute("SELECT * FROM tugas")
-print(kursor.fetchall())
-
-koneksi.close()
-```
-
-Output:
-
-```text
-[('Membaca buku',), ('Mengerjakan tugas',), ('Belajar SQL',)]
-```
-
-### Code snippet 2: menampilkan tugas
-
-#### Menampilkan semua tugas
-
-```python
-import sqlite3
-
-koneksi = sqlite3.connect(":memory:")
-kursor = koneksi.cursor()
-
-kursor.execute("CREATE TABLE tugas (judul TEXT)")
-kursor.execute("INSERT INTO tugas VALUES ('Belajar Python')")
-kursor.execute("INSERT INTO tugas VALUES ('Membaca buku')")
-
-kursor.execute("SELECT * FROM tugas")
-print(kursor.fetchall())
-
-koneksi.close()
-```
-
-Output:
-
-```text
-[('Belajar Python',), ('Membaca buku',)]
-```
-
-#### Menampilkan judul tugas
-
-```python
-import sqlite3
-
-koneksi = sqlite3.connect(":memory:")
-kursor = koneksi.cursor()
-
-kursor.execute("CREATE TABLE tugas (judul TEXT)")
-kursor.execute("INSERT INTO tugas VALUES ('Belajar Python')")
-kursor.execute("INSERT INTO tugas VALUES ('Membaca buku')")
-
-kursor.execute("SELECT judul FROM tugas")
-print(kursor.fetchall())
-
-koneksi.close()
-```
-
-Output:
-
-```text
-[('Belajar Python',), ('Membaca buku',)]
-```
-
-#### Menampilkan tugas berdasarkan ID
-
-```python
-import sqlite3
-
-koneksi = sqlite3.connect(":memory:")
-kursor = koneksi.cursor()
-
-kursor.execute("CREATE TABLE tugas (id INTEGER, judul TEXT)")
-kursor.executemany(
-    "INSERT INTO tugas VALUES (?, ?)",
-    [(1, "Belajar Python"), (2, "Mengerjakan tugas")]
+mydb = mysql.connector.connect(
+    host="localhost",
+    user="yourusername",
+    password="yourpassword",
+    database="mydatabase"
 )
 
-kursor.execute("SELECT * FROM tugas WHERE id = 1")
-print(kursor.fetchall())
+mycursor = mydb.cursor()
+mycursor.execute("SELECT * FROM customers ORDER BY name")
 
-koneksi.close()
+hasil = mycursor.fetchall()
+
+for data in hasil:
+    print(data)
 ```
 
-Output:
-
-```text
-[(1, 'Belajar Python')]
-```
-
-#### Menampilkan tugas yang belum selesai
+#### Mengurutkan nama secara terbalik
 
 ```python
-import sqlite3
+import mysql.connector
 
-koneksi = sqlite3.connect(":memory:")
-kursor = koneksi.cursor()
-
-kursor.execute("""
-CREATE TABLE tugas (
-    judul TEXT,
-    selesai INTEGER
-)
-""")
-
-kursor.executemany(
-    "INSERT INTO tugas VALUES (?, ?)",
-    [("Belajar SQL", 0), ("Membaca buku", 1)]
+mydb = mysql.connector.connect(
+    host="localhost",
+    user="yourusername",
+    password="yourpassword",
+    database="mydatabase"
 )
 
-kursor.execute("SELECT * FROM tugas WHERE selesai = 0")
-print(kursor.fetchall())
+mycursor = mydb.cursor()
+mycursor.execute("SELECT * FROM customers ORDER BY name DESC")
 
-koneksi.close()
+hasil = mycursor.fetchall()
+
+for data in hasil:
+    print(data)
 ```
 
-Output:
+### Code snippet 2: berdasarkan alamat
 
-```text
-[('Belajar SQL', 0)]
-```
-
-#### Menampilkan daftar tugas dengan nomor
+#### Mengurutkan berdasarkan alamat
 
 ```python
-import sqlite3
+import mysql.connector
 
-koneksi = sqlite3.connect(":memory:")
-kursor = koneksi.cursor()
-
-kursor.execute("CREATE TABLE tugas (judul TEXT)")
-kursor.executemany(
-    "INSERT INTO tugas VALUES (?)",
-    [("Belajar Python",), ("Membaca buku",), ("Mengerjakan tugas",)]
+mydb = mysql.connector.connect(
+    host="localhost",
+    user="yourusername",
+    password="yourpassword",
+    database="mydatabase"
 )
 
-kursor.execute("SELECT * FROM tugas")
+mycursor = mydb.cursor()
+mycursor.execute("SELECT * FROM customers ORDER BY address")
 
-for nomor, data in enumerate(kursor.fetchall(), 1):
-    print(nomor, data[0])
+hasil = mycursor.fetchall()
 
-koneksi.close()
+for data in hasil:
+    print(data)
 ```
 
-Output:
-
-```text
-1 Belajar Python
-2 Membaca buku
-3 Mengerjakan tugas
-```
-
-### Code snippet 3: menandai tugas selesai
-
-#### Menandai tugas pertama selesai
+#### Mengurutkan alamat secara terbalik
 
 ```python
-import sqlite3
+import mysql.connector
 
-koneksi = sqlite3.connect(":memory:")
-kursor = koneksi.cursor()
-
-kursor.execute("CREATE TABLE tugas (judul TEXT, selesai INTEGER)")
-kursor.execute("INSERT INTO tugas VALUES ('Belajar Python', 0)")
-
-kursor.execute("UPDATE tugas SET selesai = 1 WHERE judul = 'Belajar Python'")
-
-koneksi.commit()
-kursor.execute("SELECT * FROM tugas")
-print(kursor.fetchall())
-
-koneksi.close()
-```
-
-Output:
-
-```text
-[('Belajar Python', 1)]
-```
-
-#### Menandai tugas berdasarkan ID
-
-```python
-import sqlite3
-
-koneksi = sqlite3.connect(":memory:")
-kursor = koneksi.cursor()
-
-kursor.execute("CREATE TABLE tugas (id INTEGER, judul TEXT, selesai INTEGER)")
-kursor.execute("INSERT INTO tugas VALUES (1, 'Membaca buku', 0)")
-
-kursor.execute("UPDATE tugas SET selesai = 1 WHERE id = 1")
-
-koneksi.commit()
-kursor.execute("SELECT * FROM tugas")
-print(kursor.fetchall())
-
-koneksi.close()
-```
-
-Output:
-
-```text
-[(1, 'Membaca buku', 1)]
-```
-
-#### Menyelesaikan beberapa tugas
-
-```python
-import sqlite3
-
-koneksi = sqlite3.connect(":memory:")
-kursor = koneksi.cursor()
-
-kursor.execute("CREATE TABLE tugas (judul TEXT, selesai INTEGER)")
-kursor.executemany(
-    "INSERT INTO tugas VALUES (?, ?)",
-    [("Belajar SQL", 0), ("Mengerjakan tugas", 0)]
+mydb = mysql.connector.connect(
+    host="localhost",
+    user="yourusername",
+    password="yourpassword",
+    database="mydatabase"
 )
 
-kursor.execute("UPDATE tugas SET selesai = 1")
+mycursor = mydb.cursor()
+mycursor.execute("SELECT * FROM customers ORDER BY address DESC")
 
-koneksi.commit()
-kursor.execute("SELECT * FROM tugas")
-print(kursor.fetchall())
+hasil = mycursor.fetchall()
 
-koneksi.close()
+for data in hasil:
+    print(data)
 ```
 
-Output:
+### Code snippet 3: nama dengan ASC dan DESC
 
-```text
-[('Belajar SQL', 1), ('Mengerjakan tugas', 1)]
-```
-
-#### Mengubah status menjadi belum selesai
+#### Mengurutkan berdasarkan nama dengan ASC
 
 ```python
-import sqlite3
+import mysql.connector
 
-koneksi = sqlite3.connect(":memory:")
-kursor = koneksi.cursor()
-
-kursor.execute("CREATE TABLE tugas (judul TEXT, selesai INTEGER)")
-kursor.execute("INSERT INTO tugas VALUES ('Membaca buku', 1)")
-
-kursor.execute("UPDATE tugas SET selesai = 0 WHERE judul = 'Membaca buku'")
-
-koneksi.commit()
-kursor.execute("SELECT * FROM tugas")
-print(kursor.fetchall())
-
-koneksi.close()
-```
-
-Output:
-
-```text
-[('Membaca buku', 0)]
-```
-
-#### Menampilkan tugas yang sudah selesai
-
-```python
-import sqlite3
-
-koneksi = sqlite3.connect(":memory:")
-kursor = koneksi.cursor()
-
-kursor.execute("CREATE TABLE tugas (judul TEXT, selesai INTEGER)")
-kursor.executemany(
-    "INSERT INTO tugas VALUES (?, ?)",
-    [("Belajar Python", 1), ("Membaca buku", 0)]
+mydb = mysql.connector.connect(
+    host="localhost",
+    user="yourusername",
+    password="yourpassword",
+    database="mydatabase"
 )
 
-kursor.execute("SELECT * FROM tugas WHERE selesai = 1")
-print(kursor.fetchall())
+mycursor = mydb.cursor()
+mycursor.execute("SELECT * FROM customers ORDER BY name ASC")
 
-koneksi.close()
+hasil = mycursor.fetchall()
+
+for data in hasil:
+    print(data)
 ```
 
-Output:
-
-```text
-[('Belajar Python', 1)]
-```
-
-### Code snippet 4: menghapus tugas
-
-#### Menghapus tugas berdasarkan ID
+#### Menampilkan kolom nama dengan urutan DESC
 
 ```python
-import sqlite3
+import mysql.connector
 
-koneksi = sqlite3.connect(":memory:")
-kursor = koneksi.cursor()
-
-kursor.execute("CREATE TABLE tugas (id INTEGER, judul TEXT)")
-kursor.execute("INSERT INTO tugas VALUES (1, 'Belajar Python')")
-
-kursor.execute("DELETE FROM tugas WHERE id = 1")
-
-koneksi.commit()
-kursor.execute("SELECT * FROM tugas")
-print(kursor.fetchall())
-
-koneksi.close()
-```
-
-Output:
-
-```text
-[]
-```
-
-#### Menghapus tugas berdasarkan judul
-
-```python
-import sqlite3
-
-koneksi = sqlite3.connect(":memory:")
-kursor = koneksi.cursor()
-
-kursor.execute("CREATE TABLE tugas (judul TEXT)")
-kursor.executemany(
-    "INSERT INTO tugas VALUES (?)",
-    [("Membaca buku",), ("Belajar SQL",)]
+mydb = mysql.connector.connect(
+    host="localhost",
+    user="yourusername",
+    password="yourpassword",
+    database="mydatabase"
 )
 
-kursor.execute("DELETE FROM tugas WHERE judul = 'Membaca buku'")
+mycursor = mydb.cursor()
+mycursor.execute("SELECT name FROM customers ORDER BY name DESC")
 
-koneksi.commit()
-kursor.execute("SELECT * FROM tugas")
-print(kursor.fetchall())
+hasil = mycursor.fetchall()
 
-koneksi.close()
+for data in hasil:
+    print(data)
 ```
 
-Output:
+### Code snippet 4: alamat dengan ASC dan DESC
 
-```text
-[('Belajar SQL',)]
-```
-
-#### Menghapus tugas yang sudah selesai
+#### Mengurutkan berdasarkan alamat dengan ASC
 
 ```python
-import sqlite3
+import mysql.connector
 
-koneksi = sqlite3.connect(":memory:")
-kursor = koneksi.cursor()
-
-kursor.execute("CREATE TABLE tugas (judul TEXT, selesai INTEGER)")
-kursor.executemany(
-    "INSERT INTO tugas VALUES (?, ?)",
-    [("Belajar Python", 1), ("Membaca buku", 0)]
+mydb = mysql.connector.connect(
+    host="localhost",
+    user="yourusername",
+    password="yourpassword",
+    database="mydatabase"
 )
 
-kursor.execute("DELETE FROM tugas WHERE selesai = 1")
+mycursor = mydb.cursor()
+mycursor.execute("SELECT * FROM customers ORDER BY address ASC")
 
-koneksi.commit()
-kursor.execute("SELECT * FROM tugas")
-print(kursor.fetchall())
+hasil = mycursor.fetchall()
 
-koneksi.close()
+for data in hasil:
+    print(data)
 ```
 
-Output:
-
-```text
-[('Membaca buku', 0)]
-```
-
-#### Menghapus beberapa tugas berdasarkan kondisi
+#### Menampilkan kolom alamat dengan urutan DESC
 
 ```python
-import sqlite3
+import mysql.connector
 
-koneksi = sqlite3.connect(":memory:")
-kursor = koneksi.cursor()
-
-kursor.execute("CREATE TABLE tugas (judul TEXT)")
-kursor.executemany(
-    "INSERT INTO tugas VALUES (?)",
-    [("Belajar Python",), ("Belajar SQL",), ("Membaca buku",)]
+mydb = mysql.connector.connect(
+    host="localhost",
+    user="yourusername",
+    password="yourpassword",
+    database="mydatabase"
 )
 
-kursor.execute("DELETE FROM tugas WHERE judul LIKE 'Belajar%'")
+mycursor = mydb.cursor()
+mycursor.execute("SELECT address FROM customers ORDER BY address DESC")
 
-koneksi.commit()
-kursor.execute("SELECT * FROM tugas")
-print(kursor.fetchall())
+hasil = mycursor.fetchall()
 
-koneksi.close()
+for data in hasil:
+    print(data)
 ```
 
-Output:
+### Code snippet 5: berdasarkan nama dan alamat
 
-```text
-[('Membaca buku',)]
-```
-
-#### Menghapus semua tugas
+#### Mengurutkan berdasarkan nama dan alamat
 
 ```python
-import sqlite3
+import mysql.connector
 
-koneksi = sqlite3.connect(":memory:")
-kursor = koneksi.cursor()
-
-kursor.execute("CREATE TABLE tugas (judul TEXT)")
-kursor.executemany(
-    "INSERT INTO tugas VALUES (?)",
-    [("Belajar Python",), ("Membaca buku",)]
+mydb = mysql.connector.connect(
+    host="localhost",
+    user="yourusername",
+    password="yourpassword",
+    database="mydatabase"
 )
 
-kursor.execute("DELETE FROM tugas")
-
-koneksi.commit()
-kursor.execute("SELECT * FROM tugas")
-print(kursor.fetchall())
-
-koneksi.close()
-```
-
-Output:
-
-```text
-[]
-```
-
-### Code snippet 5: input dari pengguna
-
-#### Meminta nama tugas dari pengguna
-
-```python
-import sqlite3
-
-koneksi = sqlite3.connect(":memory:")
-kursor = koneksi.cursor()
-
-kursor.execute("CREATE TABLE tugas (judul TEXT)")
-
-judul = input("Masukkan nama tugas: ")
-
-kursor.execute("INSERT INTO tugas VALUES (?)", (judul,))
-
-koneksi.commit()
-kursor.execute("SELECT * FROM tugas")
-print(kursor.fetchall())
-
-koneksi.close()
-```
-
-#### Meminta pengguna melihat daftar tugas
-
-```python
-import sqlite3
-
-koneksi = sqlite3.connect(":memory:")
-kursor = koneksi.cursor()
-
-kursor.execute("CREATE TABLE tugas (judul TEXT)")
-kursor.executemany(
-    "INSERT INTO tugas VALUES (?)",
-    [("Belajar Python",), ("Membaca buku",)]
+mycursor = mydb.cursor()
+mycursor.execute(
+    "SELECT * FROM customers ORDER BY name, address"
 )
 
-input("Tekan Enter untuk melihat tugas: ")
+hasil = mycursor.fetchall()
 
-kursor.execute("SELECT * FROM tugas")
-print(kursor.fetchall())
-
-koneksi.close()
+for data in hasil:
+    print(data)
 ```
 
-#### Meminta ID tugas yang ingin diselesaikan
+#### Mengurutkan berdasarkan nama dan alamat secara menurun
 
 ```python
-import sqlite3
+import mysql.connector
 
-koneksi = sqlite3.connect(":memory:")
-kursor = koneksi.cursor()
-
-kursor.execute("CREATE TABLE tugas (id INTEGER, judul TEXT, selesai INTEGER)")
-kursor.execute("INSERT INTO tugas VALUES (1, 'Belajar Python', 0)")
-
-nomor = int(input("Masukkan ID tugas: "))
-
-kursor.execute(
-    "UPDATE tugas SET selesai = 1 WHERE id = ?", (nomor,)
+mydb = mysql.connector.connect(
+    host="localhost",
+    user="yourusername",
+    password="yourpassword",
+    database="mydatabase"
 )
 
-koneksi.commit()
-kursor.execute("SELECT * FROM tugas")
-print(kursor.fetchall())
+mycursor = mydb.cursor()
+mycursor.execute(
+    "SELECT * FROM customers ORDER BY name DESC, address DESC"
+)
 
-koneksi.close()
-```
+hasil = mycursor.fetchall()
 
-#### Meminta ID tugas yang ingin dihapus
-
-```python
-import sqlite3
-
-koneksi = sqlite3.connect(":memory:")
-kursor = koneksi.cursor()
-
-kursor.execute("CREATE TABLE tugas (id INTEGER, judul TEXT)")
-kursor.execute("INSERT INTO tugas VALUES (1, 'Membaca buku')")
-
-nomor = int(input("Masukkan ID tugas: "))
-
-kursor.execute("DELETE FROM tugas WHERE id = ?", (nomor,))
-
-koneksi.commit()
-kursor.execute("SELECT * FROM tugas")
-print(kursor.fetchall())
-
-koneksi.close()
-```
-
-#### Membuat menu pilihan tugas
-
-```python
-import sqlite3
-
-koneksi = sqlite3.connect(":memory:")
-kursor = koneksi.cursor()
-
-kursor.execute("CREATE TABLE tugas (judul TEXT)")
-
-while True:
-    print("\n1. Tambah tugas")
-    print("2. Lihat tugas")
-    print("3. Keluar")
-
-    pilihan = input("Pilih menu: ")
-
-    if pilihan == "1":
-        judul = input("Nama tugas: ")
-        kursor.execute("INSERT INTO tugas VALUES (?)", (judul,))
-        koneksi.commit()
-
-    elif pilihan == "2":
-        kursor.execute("SELECT * FROM tugas")
-        print(kursor.fetchall())
-
-    elif pilihan == "3":
-        break
-
-    else:
-        print("Pilihan tidak tersedia.")
-
-koneksi.close()
+for data in hasil:
+    print(data)
 ```
 
 ## Security and Privacy
 
-- Gunakan parameter (?) untuk setiap nilai dari input pengguna guna mencegah SQL Injection.
-- Validasi input, misalnya pastikan ID berupa angka. Pada contoh, `int()` akan memunculkan error jika pengguna mengetik huruf.
-- Periksa kondisi WHERE sebelum menjalankan UPDATE atau DELETE.
-- Jika database disimpan ke file, batasi akses ke file tersebut dan cadangkan secara berkala.
+- Jangan menyimpan password database langsung di dalam kode yang dibagikan. Gunakan variabel lingkungan atau file konfigurasi terpisah.
+- Berikan pengguna database hak akses seperlunya, misalnya hanya SELECT untuk membaca data.
+- Nama kolom dan arah urutan tidak dapat diisi melalui parameter (%s). Jika berasal dari input pengguna, cocokkan dengan daftar pilihan yang diizinkan:
+
+```python
+kolom_diizinkan = {"name", "address"}
+if kolom in kolom_diizinkan:
+    mycursor.execute(f"SELECT * FROM customers ORDER BY {kolom}")
+```
+
+- Tampilkan hanya kolom yang diperlukan, terutama jika tabel berisi data pribadi.
 
 ## Technical Summary
 
-Materi ini menggunakan Python dan modul sqlite3 untuk membuat program daftar tugas. Program menggunakan perintah SQL CREATE TABLE, INSERT, SELECT, UPDATE, dan DELETE untuk mengelola data tugas. Untuk menyimpan data secara permanen, ganti `":memory:"` dengan nama file seperti `"todo.db"`, gunakan `CREATE TABLE IF NOT EXISTS` dengan satu struktur tabel yang sama, dan panggil `commit()` setelah mengubah data.
+Perintah ORDER BY digunakan untuk mengurutkan hasil query MySQL berdasarkan kolom tertentu. Pengurutan dapat menggunakan ASC untuk urutan menaik dan DESC untuk urutan menurun. Dalam Python, perintah dijalankan menggunakan execute() dan hasilnya dapat diambil dengan fetchall().
 
 ## Spesifications
 
 - Bahasa pemrograman: Python 3
-- Modul: sqlite3 (bagian dari pustaka standar Python)
-- Database: SQLite
-- Antarmuka: terminal atau command prompt, menggunakan input() dan print()
+- Database: MySQL
+- Pustaka: MySQL Connector/Python (`pip install mysql-connector-python`)
+- Kebutuhan: server MySQL aktif, database `mydatabase`, dan tabel `customers` dengan kolom `name` dan `address`
+- Sintaks dasar: `SELECT kolom FROM nama_tabel ORDER BY kolom ASC|DESC;`
 
 ## Compability
 
 | Teknologi | Kompatibilitas | Keterangan |
 |---|---|---|
-| Python 3 | Didukung | Menggunakan modul bawaan sqlite3. |
-| SQLite | Didukung | Database yang digunakan pada seluruh contoh. |
-| Terminal / command prompt | Didukung | Untuk menjalankan input() dan print(). |
-| Aplikasi pengelola SQLite | Didukung jika memakai file | Database `:memory:` tidak menghasilkan file yang bisa dibuka. |
+| Python | Didukung | Melalui MySQL Connector/Python. |
+| Tipe data MySQL | Didukung | Antara lain teks, angka, dan tanggal. |
+| SELECT dan WHERE | Didukung | ORDER BY ditulis setelah WHERE. |
+| SQLite | Didukung dengan penyesuaian | Klausa ORDER BY serupa, tetapi koneksinya menggunakan modul sqlite3. |
+| PostgreSQL | Didukung dengan penyesuaian | Klausa ORDER BY serupa, tetapi memerlukan driver lain. |
 
 ## Reference
 
-- Python Software Foundation. (n.d.). *sqlite3 — DB-API 2.0 interface for SQLite databases*. https://docs.python.org/3/library/sqlite3.html
-- SQLite. (n.d.). *SQL as understood by SQLite*. https://www.sqlite.org/lang.html
-- W3Schools. (n.d.). *Python SQLite project*. https://www.w3schools.com/python/python_sqlite_project.asp
+- Oracle. (n.d.). *MySQL Connector/Python developer guide*. https://dev.mysql.com/doc/connector-python/en/
+- Oracle. (n.d.). *SELECT statement*. MySQL. https://dev.mysql.com/doc/refman/8.4/en/select.html
+- W3Schools. (n.d.). *Python MySQL order by*. https://www.w3schools.com/python/python_mysql_orderby.asp
