@@ -1,17 +1,14 @@
-| Field | Value |
-|---|---|
-| date | 2026-12-27 |
-| title | Python Syntax — Statements (Pernyataan) |
-| group | Python |
-| sorts | 4 |
-| terms | programming |
-| owner | Muhammad Abdul Aziz |
-| description | Dokumentasi materi Python Syntax — Statements (Pernyataan), mencakup pengertian, konsep utama, atribut penting, dan contoh penerapan dalam Python. |
-
+---
+date: 2026-12-27
+title: "Python Syntax — Statements (Pernyataan)"
+group: "Python"
+sorts: 4 
+terms: "programming"
+owner: Muhammad Abdul Aziz 
+description: "Documentation on Python Syntax — Statements, covering definitions, key concepts, important attributes, and examples of their application in Python"
 ---
 
 ## General
-
 Statement adalah instruksi yang dieksekusi oleh interpreter Python, baik berupa pernyataan tunggal (seperti assignment atau pemanggilan fungsi) maupun pernyataan majemuk (seperti `if`).
 
 | Aspek | Keterangan |
@@ -21,7 +18,6 @@ Statement adalah instruksi yang dieksekusi oleh interpreter Python, baik berupa 
 | Pemisah opsional sebaris | Titik koma (`;`, tidak disarankan untuk keterbacaan) |
 
 ## Attribute
-
 Jenis dan aturan pernyataan
 
 1. **Single statement:** satu instruksi yang ditulis dalam satu baris.
@@ -31,10 +27,10 @@ Jenis dan aturan pernyataan
 5. **Kesalahan penulisan:** dua pernyataan tidak dapat ditempel begitu saja dalam satu baris tanpa pemisah yang benar.
 
 ## Example
-
 Berikut lima potongan kode untuk memperlihatkan penerapan konsep **Python Syntax — Statements (Pernyataan)**.
 
-### Contoh 1 — Satu pernyataan
+### code snipet 1
+Satu pernyataan
 
 ```python
 print("Python menyenangkan!")
@@ -47,7 +43,8 @@ print("Python menyenangkan!")
 Python menyenangkan!
 ```
 
-### Contoh 2 — Beberapa pernyataan
+### code snipet 2
+Beberapa pernyataan
 
 ```python
 print("Selamat pagi")
@@ -64,7 +61,8 @@ Saya belajar Python
 Semoga berhasil
 ```
 
-### Contoh 3 — Pernyataan penugasan dan output
+### code snipet 3
+Pernyataan penugasan dan output
 
 ```python
 nama = "Aziz"
@@ -81,7 +79,8 @@ Aziz
 20
 ```
 
-### Contoh 4 — Beberapa statement dalam satu baris dengan titik koma
+### code snipet 4
+Beberapa statement dalam satu baris dengan titik koma
 
 ```python
 x = 5; y = 3; print(x + y)
@@ -94,7 +93,8 @@ x = 5; y = 3; print(x + y)
 8
 ```
 
-### Contoh 5 — Pernyataan kondisi yang berisi beberapa instruksi
+### code snipet 5
+Pernyataan kondisi yang berisi beberapa instruksi
 
 ```python
 nilai = 88
@@ -115,23 +115,19 @@ Pertahankan prestasimu.
 ```
 
 ## Security and Privacy
-
 Statement atau pernyataan adalah instruksi yang dijalankan oleh Python. Sebuah program tersusun dari satu atau lebih statement, misalnya assignment, pemanggilan fungsi, dan pernyataan kondisi.
 
 ## Technical Summary
-
 Statement dapat ditulis dalam satu baris atau beberapa baris. Umumnya satu statement ditulis per baris. Beberapa statement dapat dipisahkan dengan titik koma, tetapi penulisan terpisah per baris lebih mudah dibaca. Statement majemuk seperti `if` memiliki header yang diakhiri titik dua dan diikuti blok berindentasi.
 
-## Specifications
-
+## Spesifications
 - Bahasa: Python 3
 - Bentuk: simple statement dan compound statement.
 - Pemisah umum: baris baru.
 - Pemisah opsional dalam satu baris: titik koma `;`.
 - Blok statement: ditandai dengan indentasi.
-
-## Compatibility
-
+  
+## Compability
 | Lingkungan / Teknologi | Status Kompatibilitas | Catatan |
 |---|---|---|
 | Interpreter Python 3 (Windows, macOS, Linux) | Didukung | Menjalankan statement standar secara konsisten |
@@ -139,6 +135,5 @@ Statement dapat ditulis dalam satu baris atau beberapa baris. Umumnya satu state
 | Fitur sintaks spesifik | Bergantung versi | Sesuaikan dengan versi Python yang dipakai |
 
 ## Reference
-
 W3Schools. (n.d.). *Python syntax — statements*. https://www.w3schools.com/python/python_statements.asp  
 W3Schools. (n.d.). *Python tutorial*. https://www.w3schools.com/python/default.asp
