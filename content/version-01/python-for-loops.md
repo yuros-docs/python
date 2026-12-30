@@ -30,7 +30,6 @@ Catatan: Blok *else* TIDAK akan dieksekusi jika perulangan dihentikan oleh sebua
 menghindari kesalahan.
 
 ## Example
--
 
 ###  code snipet 1
 ```
