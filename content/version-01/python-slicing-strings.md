@@ -1,5 +1,5 @@
 ---
-date: 2026-12-28
+date: 2026-12-30T15:01:00+07:00
 title: "Slicing Strings"
 group: "Python"
 sorts: 25
@@ -69,4 +69,4 @@ print(tahun)
 | Indeks Negatif | `b[-5:-2]` | `b.slice(-5, -2)` | Tidak didukung langsung | Sangat praktis buat ambil bagian belakang teks |
 
 ## Reference
-- W3Schools - [Python - Slicing Strings](https://www.w3schools.com/python/python_strings_slicing.asp)
+- W3Schools. (n.d.). Python - Slicing strings. https://www.w3schools.com/python/python_strings_slicing.asp
