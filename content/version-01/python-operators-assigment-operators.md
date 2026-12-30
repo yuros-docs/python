@@ -45,42 +45,47 @@ Built-in Functions (`len()` dan `print()`)
 Contoh penggunaan Assignment Operators dalam Python meliputi penetapan nilai variabel, pembaruan nilai menggunakan operator penugasan, serta penggunaan Walrus Operator (`:=`) untuk menetapkan nilai variabel di dalam ekspresi.
 
 ### Code Snipet 1
-
-``angka = [1, 2, 3, 4, 5]
+```python
+angka = [1, 2, 3, 4, 5]
 if (jumlah := len(angka)) > 3:
     print(f"Daftar memiliki {jumlah} elemen")
 hasil :
-Daftar memiliki 5 elemen``
-
+Daftar memiliki 5 elemen
+```
 
 ### Code Snipet 2
-``buah = ["apel", "mangga", "jeruk", "anggur"]
+```python
+buah = ["apel", "mangga", "jeruk", "anggur"]
 if (jumlah := len(buah)) > 3:
     print(f"Daftar memiliki {jumlah} buah")
 hasil :
-Daftar memiliki 4 buah``
+Daftar memiliki 4 buah
+```
 
 ### Code Snipet 3
-``hewan = ["kucing", "ayam", "bebek", "sapi", "kuda"]
+```python
+hewan = ["kucing", "ayam", "bebek", "sapi", "kuda"]
 if (jumlah := len(hewan)) > 3:
     print(f"Daftar memiliki {jumlah} hewan")
 hasil :
-Daftar memiliki 5 hewan``
-
+Daftar memiliki 5 hewan
+```
 ### Code Snipet 4
-``warna = ["merah", "biru", "kuning", "hijau"]
+```python
+warna = ["merah", "biru", "kuning", "hijau"]
 if (jumlah := len(warna)) > 3:
     print(f"Daftar memiliki {jumlah} warna")
 hasil :
-Daftar memiliki 4 warna``
-
+Daftar memiliki 4 warna
+```
 ### Code Snipet 5
-``buku = ["novel", "komik", "dongeng", "cerpen", "puisi"]
+```python
+buku = ["novel", "komik", "dongeng", "cerpen", "puisi"]
 if (jumlah := len(buku)) > 3:
     print(f"Daftar memiliki {jumlah} buku")
 hasil :
-Daftar memiliki 5 buku``
-
+Daftar memiliki 5 buku
+```
 ## Security and Privacy
 Contoh kode tidak menggunakan data pribadi atau informasi sensitif.
 
