@@ -17,32 +17,41 @@ description: "Documentation output variables types in the python language"
 ## Example
 
 ###  code snipet 1
+```python
     x, y = "kita", "Bisa"   # Catatan: Jika ingin print harus sesuai urutan, agar tidak memunculkan error
     print(x)
     print(y) # Jika di jalankan kodenya akan menampilkan hasil yaitu Kita Bisa,
+```
 ###  code snipet 2
+```python
     x = y = z = 'Jeruk'
     print(x)
     print(y)
     prinz(z)  # Output yang akan muncul adalah Jeruk Jeruk Jeruk, karena ketiga variable tersebut isinya sama
+```
 ###  code snipet 3
+```python
     x = "Python"
     y = "itu"
     z = "seru"
     print(x, y, z) # Hasilnya akan muncul Python itu seru, # Berbeda jika kita menggunakan tanda +, karena akan memunculkan hasil Pytonituseru tanpa ada spasi
+```
 
 ###  code snipet 4
+```python
     x = "Python"
     y = "itu"
     z = "seru"
 print(x + y + z) # Akan menampilkan hasil Pythonituseru
+```
 ###  code snipet 5
+```python
     x = 5
     y = 10
     print(x + y) # Akan menampilkan hasilnya yaitu 15, karena operator + berlaku untuk angka dan semua operator matematika bisa, tetapi jika operator + digunakan diantara angka dan huruf, akan menampilkan hasil error.
+```
 
 ## Security and Privacy
-
 None
 
 ## Technical Summary
@@ -50,12 +59,12 @@ optimal
 
 
 ## Spesifications
-
 None
 
 ## Compability
-
-None
+| Komponen | Status Kompatibilitas | Catatan |
+|---|---|---|
+|Python| None| None |
 
 ## Reference
 
