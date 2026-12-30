@@ -1,5 +1,5 @@
 ---
-date: 2026-12-29T14:37+07:00
+date: 2026-12-29T14:37:00+07:00
 title: "python-dsa-Selection-Sort"
 group: "DSA"
 sorts: 247
