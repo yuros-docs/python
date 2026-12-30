@@ -27,8 +27,6 @@ Python dapat mengevaluasi berbagai jenis nilai sebagai *True* atau *False* dalam
 
 ## Example
 
-Conain of example of code
-
 ###  code snipet 1 - Pernyataan If
 ```
 A = 37
