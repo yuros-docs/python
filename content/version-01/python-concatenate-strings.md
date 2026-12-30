@@ -1,5 +1,5 @@
 ---
-date: 2026-12-28
+date: 2026-12-30T14:45:00+07:00
 title: "Concatenate Strings"
 group: "Python"
 sorts: 27
@@ -75,4 +75,4 @@ print(pesan)
 | Teks + Angka | Error (`TypeError`) | Otomatis jadi teks (`"A5"`) | Otomatis jadi teks (`"A5"`) | Di Python angka harus diubah ke `str()` dulu atau pakai f-string |
 
 ## Reference
-- W3Schools - [Python - String Concatenation](https://www.w3schools.com/python/python_strings_concatenate.asp)
+- W3Schools. (n.d.). Python - String concatenation. https://www.w3schools.com/python/python_strings_concatenate.asp
