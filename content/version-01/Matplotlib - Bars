@@ -1,8 +1,8 @@
 ---
 date: 2026-12-30T18:38:00+07:00
-title: "Diagram Batang di Matplotlib"
-group: "matplotlib"
-sorts: 6
+title: "Matplotlib Bars"
+group: "Python"
+sorts: 455
 terms: "programing"
 owner: Ahmad Faqih
 description: "Cara membuat diagram batang vertikal dan horizontal serta mengatur warna dan ketebalan batang"
