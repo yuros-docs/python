@@ -24,8 +24,6 @@ mengeksekusi blok yang cocok pertama.
 
 ## Example
 
-Conain of example of code
-
 ###  code snipet 1 - Pernyataan elif
 ```
 a = 33
