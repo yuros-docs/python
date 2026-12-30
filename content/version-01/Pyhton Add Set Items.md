@@ -173,7 +173,7 @@ print(s)  # hanya key yang masuk
 Hati-hati jika masukin data dari pengguna, mending dicek dulu sebelum ditambahin.
 
 ## Technical Summary
-`add()` rata-rata waktunya O(1). Kalau `update()`, tergantung seberapa banyak isi yang ditambahin.
+`add()` rata-rata waktunya O(1) dan `update()`, tergantung seberapa banyak isi yang ditambahin.
 
 ## Spesifications
 `add()` sama `update()` itu metode bawaan set.
