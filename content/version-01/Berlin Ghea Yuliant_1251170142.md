@@ -1,156 +1,129 @@
 ---
-date: 2026-12-27T23:17:00+07:00
-title: "python sqlite update"
+date: 2026-12-27T14:21:03+07:00
+title: "python mysql delete from by"
 group: "python"
-sorts: 1
+sorts: 117
 terms: "programming"
 owner: Berlin Ghea Yuliant
-description: "Cara memperbarui data dalam tabel SQLite menggunakan Python."
+description: "Mempelajari cara menghapus data tertentu dari tabel MySQL menggunakan perintah DELETE FROM melalui Python dan MySQL Connector."
 ---
 
 ## General
 
-Materi tentang penggunaan perintah UPDATE pada Python SQLite untuk mengubah atau memperbarui data yang sudah ada di dalam tabel database. Perintah ini dapat digunakan untuk mengubah isi data sesuai kebutuhan dengan menggunakan kondisi tertentu.
+DELETE FROM digunakan untuk menghapus satu atau beberapa data dari tabel MySQL. Perintah ini dapat digabungkan dengan WHERE agar hanya data yang memenuhi kondisi tertentu yang dihapus. Jika tidak menggunakan WHERE, seluruh data dalam tabel dapat terhapus.
 
 ## Attribute
 
 | Attribute | Pengertian | Fungsi |
 |---|---|---|
-| Security and Privacy | Aspek keamanan dan privasi yang berkaitan dengan perlindungan data dalam database SQLite. | Membantu melindungi data agar tidak diubah oleh pihak yang tidak memiliki izin. Penggunaan kondisi WHERE juga membantu membatasi data yang akan diperbarui. |
-| Data Integrity | Aspek yang berkaitan dengan keutuhan dan ketepatan data dalam database. | Memastikan perubahan data dilakukan pada informasi yang tepat sehingga data tetap konsisten dan tidak terjadi perubahan yang tidak diinginkan. |
-| Query Safety | Aspek keamanan dalam penulisan dan penggunaan perintah SQL. | Mengurangi risiko SQL Injection dengan menggunakan parameter (?) saat memasukkan nilai ke dalam perintah UPDATE. |
-| Update Control | Pengaturan terhadap proses pembaruan data dalam tabel. | Mengontrol data yang akan diperbarui menggunakan kondisi tertentu agar tidak semua baris berubah secara tidak sengaja. |
+| DELETE FROM | Perintah SQL untuk menghapus data dari tabel. | Menghapus satu atau beberapa data. |
+| WHERE | Klausa untuk menentukan kondisi data. | Membatasi data yang akan dihapus. |
+| execute() | Metode Python untuk menjalankan perintah SQL. | Menjalankan query DELETE FROM. |
+| commit() | Metode untuk menyimpan perubahan ke database. | Memastikan penghapusan data diterapkan. |
+| rowcount | Atribut untuk mengetahui jumlah baris yang terpengaruh. | Menampilkan jumlah data yang berhasil dihapus. |
+| %s | Placeholder untuk memasukkan nilai ke dalam query. | Membantu mencegah SQL Injection. |
+| Security and Privacy | Aspek keamanan dan privasi dalam pengolahan data. | Mengurangi risiko SQL Injection dan mencegah penghapusan data yang tidak diinginkan. |
 
 ## Example
 
-Setiap snippet berisi empat cara: mengubah data secara langsung, memakai variabel dengan tanda ? sebagai tempat nilai, menambahkan nilai, dan menghitung jumlah data yang berubah dengan `rowcount`.
+Setiap snippet membandingkan nilai yang ditulis langsung di query dengan cara yang lebih aman, yaitu memakai placeholder %s. Gunakan data latihan, karena penghapusan yang sudah di-commit tidak dapat dibatalkan. Jika data sudah terhapus oleh contoh sebelumnya, `rowcount` akan bernilai 0.
+
+### Code snippet 1: menghapus berdasarkan alamat
+
+#### Menghapus data berdasarkan alamat
+
+```python
+import mysql.connector
+
+mydb = mysql.connector.connect(
+    host="localhost",
+    user="yourusername",
+    password="yourpassword",
+    database="mydatabase"
+)
+
+mycursor = mydb.cursor()
+
+sql = "DELETE FROM customers WHERE address = 'Mountain 21'"
+
+mycursor.execute(sql)
+
+mydb.commit()
+
+print(mycursor.rowcount, "record(s) deleted")
+```
+
+#### Menghapus data berdasarkan alamat dengan parameter
+
+```python
+import mysql.connector
+
+mydb = mysql.connector.connect(
+    host="localhost",
+    user="yourusername",
+    password="yourpassword",
+    database="mydatabase"
+)
+
+mycursor = mydb.cursor()
+
+sql = "DELETE FROM customers WHERE address = %s"
+adr = ("Yellow Garden 2",)
+
+mycursor.execute(sql, adr)
+
+mydb.commit()
+
+print(mycursor.rowcount, "record(s) deleted")
+```
+
+### Code snippet 2: menghapus berdasarkan nama
+
+#### Menghapus data berdasarkan nama
+
+```python
+import mysql.connector
+
+mydb = mysql.connector.connect(
+    host="localhost",
+    user="yourusername",
+    password="yourpassword",
+    database="mydatabase"
+)
+
+## Attribute
+
+sql = "DELETE FROM customers WHERE name = 'John'"
+
+mycursor.execute(sql)
+
+mydb.commit()
+
+print(mycursor.rowcount, "record(s) deleted")
+```
+
+#### Menghapus data berdasarkan nama dengan parameter
+
+```python
+import mysql.connector
+
+### Instalasi MySQL Connector
 
 ### Code snippet 1: data siswa
 
-#### Mengubah nilai siswa
+sql = "DELETE FROM customers WHERE name = %s"
+nama = ("John",)
 
-```python
-import sqlite3
-
-con = sqlite3.connect(":memory:")
-cur = con.cursor()
-
-cur.execute("CREATE TABLE siswa (nama TEXT, nilai INTEGER)")
-cur.execute("INSERT INTO siswa VALUES ('Rani', 80)")
-cur.execute("INSERT INTO siswa VALUES ('Dina', 90)")
-
-cur.execute("UPDATE siswa SET nilai = 95 WHERE nama = 'Rani'")
-
-cur.execute("SELECT * FROM siswa")
-print(cur.fetchall())
-```
+mycursor.execute(sql, nama)
 
 Output:
 
-```text
-[('Rani', 95), ('Dina', 90)]
+print(mycursor.rowcount, "record(s) deleted")
 ```
 
-#### Mengubah nilai siswa dengan variabel
+### Code snippet 3: kondisi alamat tertentu
 
-```python
-import sqlite3
-
-con = sqlite3.connect(":memory:")
-cur = con.cursor()
-
-cur.execute("CREATE TABLE siswa (nama TEXT, nilai INTEGER)")
-cur.execute("INSERT INTO siswa VALUES ('Rani', 80)")
-
-nama = "Rani"
-nilai = 95
-
-cur.execute("UPDATE siswa SET nilai = ? WHERE nama = ?", (nilai, nama))
-
-cur.execute("SELECT * FROM siswa")
-print(cur.fetchall())
-```
-
-Output:
-
-```text
-[('Rani', 95)]
-```
-
-#### Menambahkan nilai siswa
-
-```python
-import sqlite3
-
-con = sqlite3.connect(":memory:")
-cur = con.cursor()
-
-cur.execute("CREATE TABLE siswa (nama TEXT, nilai INTEGER)")
-cur.execute("INSERT INTO siswa VALUES ('Rani', 80)")
-
-cur.execute("UPDATE siswa SET nilai = nilai + 10 WHERE nama = 'Rani'")
-
-cur.execute("SELECT * FROM siswa")
-print(cur.fetchall())
-```
-
-Output:
-
-```text
-[('Rani', 90)]
-```
-
-#### Menghitung data berubah: nilai di bawah 80
-
-```python
-import sqlite3
-
-con = sqlite3.connect(":memory:")
-cur = con.cursor()
-
-cur.execute("CREATE TABLE siswa (nama TEXT, nilai INTEGER)")
-cur.executemany("INSERT INTO siswa VALUES (?, ?)", [
-    ("Rani", 70), ("Dina", 90), ("Budi", 75)
-])
-
-cur.execute("UPDATE siswa SET nilai = 80 WHERE nilai < 80")
-
-print(cur.rowcount, "data berhasil diubah")
-```
-
-Output:
-
-```text
-2 data berhasil diubah
-```
-
-### Code snippet 2: data buku
-
-#### Mengubah harga buku
-
-```python
-import sqlite3
-
-con = sqlite3.connect(":memory:")
-cur = con.cursor()
-
-cur.execute("CREATE TABLE buku (judul TEXT, harga INTEGER)")
-cur.execute("INSERT INTO buku VALUES ('Novel', 50000)")
-cur.execute("INSERT INTO buku VALUES ('Komik', 20000)")
-
-cur.execute("UPDATE buku SET harga = 60000 WHERE judul = 'Novel'")
-
-cur.execute("SELECT * FROM buku")
-print(cur.fetchall())
-```
-
-Output:
-
-```text
-[('Novel', 60000), ('Komik', 20000)]
-```
-
-#### Mengubah harga buku dengan variabel
+#### Menghapus data dengan kondisi alamat tertentu
 
 ```python
 import sqlite3
@@ -161,45 +134,54 @@ cur = con.cursor()
 cur.execute("CREATE TABLE buku (judul TEXT, harga INTEGER)")
 cur.execute("INSERT INTO buku VALUES ('Novel', 50000)")
 
-judul = "Novel"
-harga = 60000
+mydb = mysql.connector.connect(
+    host="localhost",
+    user="yourusername",
+    password="yourpassword",
+    database="mydatabase"
+)
 
-cur.execute("UPDATE buku SET harga = ? WHERE judul = ?", (harga, judul))
+mycursor = mydb.cursor()
 
-cur.execute("SELECT * FROM buku")
-print(cur.fetchall())
-```
-
-Output:
-
-```text
-[('Novel', 60000)]
-```
+sql = "DELETE FROM customers WHERE address = 'Park Lane 38'"
 
 #### Menambahkan jumlah peminjaman buku
 
+mydb.commit()
+
+print(mycursor.rowcount, "record(s) deleted")
+```
+
+#### Menghapus data berdasarkan alamat tertentu dengan parameter
+
 ```python
 import sqlite3
 
 con = sqlite3.connect(":memory:")
 cur = con.cursor()
 
-cur.execute("CREATE TABLE buku (judul TEXT, jumlah INTEGER)")
-cur.execute("INSERT INTO buku VALUES ('Novel', 10)")
+mydb = mysql.connector.connect(
+    host="localhost",
+    user="yourusername",
+    password="yourpassword",
+    database="mydatabase"
+)
 
-cur.execute("UPDATE buku SET jumlah = jumlah + 3 WHERE judul = 'Novel'")
+mycursor = mydb.cursor()
 
-cur.execute("SELECT * FROM buku")
-print(cur.fetchall())
+sql = "DELETE FROM customers WHERE address = %s"
+alamat = ("Park Lane 38",)
+
+mycursor.execute(sql, alamat)
+
+mydb.commit()
+
+print(mycursor.rowcount, "record(s) deleted")
 ```
 
-Output:
+### Code snippet 4: nama lainnya dan input pengguna
 
-```text
-[('Novel', 13)]
-```
-
-#### Menghitung data berubah: harga di bawah Rp30.000
+#### Menghapus data berdasarkan nama lainnya
 
 ```python
 import sqlite3
@@ -212,20 +194,20 @@ cur.executemany("INSERT INTO buku VALUES (?, ?)", [
     ("Novel", 50000), ("Komik", 20000), ("Kamus", 25000)
 ])
 
-cur.execute("UPDATE buku SET harga = 30000 WHERE harga < 30000")
+mycursor = mydb.cursor()
 
-print(cur.rowcount, "data berhasil diubah")
-```
+sql = "DELETE FROM customers WHERE name = 'Peter'"
 
-Output:
-
-```text
-2 data berhasil diubah
-```
+mycursor.execute(sql)
 
 ### Code snippet 3: data barang
 
 #### Mengubah stok barang
+
+print(mycursor.rowcount, "record(s) deleted")
+```
+
+#### Menghapus data berdasarkan alamat menggunakan input
 
 ```python
 import sqlite3
@@ -237,45 +219,24 @@ cur.execute("CREATE TABLE barang (nama TEXT, stok INTEGER)")
 cur.execute("INSERT INTO barang VALUES ('Pensil', 20)")
 cur.execute("INSERT INTO barang VALUES ('Buku', 50)")
 
-cur.execute("UPDATE barang SET stok = 30 WHERE nama = 'Pensil'")
+mycursor = mydb.cursor()
+
+alamat = input("Masukkan alamat: ")
+
+sql = "DELETE FROM customers WHERE address = %s"
+
+mycursor.execute(sql, (alamat,))
 
 cur.execute("SELECT * FROM barang")
 print(cur.fetchall())
 ```
 
-Output:
-
-```text
-[('Pensil', 30), ('Buku', 50)]
+print(mycursor.rowcount, "record(s) deleted")
 ```
 
-#### Mengubah stok barang dengan variabel
+### Code snippet 5: menghapus berdasarkan nama dan alamat
 
-```python
-import sqlite3
-
-con = sqlite3.connect(":memory:")
-cur = con.cursor()
-
-cur.execute("CREATE TABLE barang (nama TEXT, stok INTEGER)")
-cur.execute("INSERT INTO barang VALUES ('Pensil', 20)")
-
-nama = "Pensil"
-stok = 40
-
-cur.execute("UPDATE barang SET stok = ? WHERE nama = ?", (stok, nama))
-
-cur.execute("SELECT * FROM barang")
-print(cur.fetchall())
-```
-
-Output:
-
-```text
-[('Pensil', 40)]
-```
-
-#### Menambahkan stok barang
+#### Menghapus data berdasarkan nama dan alamat
 
 ```python
 import sqlite3
@@ -514,43 +475,70 @@ cur.execute("UPDATE pemain SET skor = skor + 10 WHERE skor < 100")
 print(cur.rowcount, "data berhasil diubah")
 ```
 
-Output:
+sql = """
+DELETE FROM customers
+WHERE name = 'John' AND address = 'Mountain 21'
+"""
 
-```text
-2 data berhasil diubah
+mycursor.execute(sql)
+
+## Security and Privacy
+
+print(mycursor.rowcount, "record(s) deleted")
+```
+
+#### Menghapus data berdasarkan nama dan alamat dengan parameter
+
+```python
+import mysql.connector
+
+Python MySQL menggunakan modul mysql.connector untuk menghubungkan program Python dengan server MySQL. Modul ini dapat diinstal melalui perintah pip dan digunakan untuk membuat koneksi serta mengakses database.
+
+sql = "DELETE FROM customers WHERE name = %s AND address = %s"
+data = ("John", "Mountain 21")
+
+mycursor.execute(sql, data)
+
+| Teknologi | Kompatibilitas | Keterangan |
+|---|---|---|
+| Python | Didukung | Bahasa pemrograman yang digunakan. |
+| MySQL Server | Didukung | Tempat penyimpanan database. |
+| MySQL Connector/Python | Didukung | Penghubung antara Python dan MySQL. |
+| MySQL Workbench | Didukung | Membantu mengelola database. |
+
+print(mycursor.rowcount, "record(s) deleted")
 ```
 
 ## Security and Privacy
 
-- Periksa kondisi WHERE sebelum menjalankan UPDATE. Tanpa WHERE, seluruh baris dalam tabel akan berubah.
-- Gunakan parameter (?) untuk nilai yang berasal dari input pengguna guna mencegah SQL Injection.
-- Pada database berbentuk file, panggil `con.commit()` agar perubahan tersimpan (pada pengaturan bawaan modul sqlite3).
-- Cadangkan database sebelum memperbarui data penting dan batasi akses ke file database.
+- Periksa kondisi WHERE sebelum menjalankan DELETE.
+- Gunakan placeholder %s untuk nilai dari pengguna guna mencegah SQL Injection.
+- Cadangkan data penting sebelum menghapusnya.
+- Berikan hak DELETE hanya kepada akun yang memerlukannya.
+- Jangan menyimpan password database langsung di dalam kode yang dibagikan.
 
 ## Technical Summary
 
-Materi ini membahas penggunaan perintah UPDATE pada Python SQLite untuk memperbarui data yang sudah tersimpan di dalam tabel database. Pembaruan dapat dilakukan pada kolom tertentu maupun berdasarkan kondisi yang ditentukan menggunakan WHERE.
+Perintah DELETE FROM digunakan untuk menghapus data dari tabel MySQL berdasarkan kondisi tertentu. Dalam Python, perintah dijalankan menggunakan execute() dan perubahan disimpan menggunakan commit(). Atribut rowcount dapat digunakan untuk mengetahui jumlah data yang terhapus. Penggunaan placeholder %s membantu melindungi query dari SQL Injection.
 
 ## Spesifications
 
 - Bahasa pemrograman: Python 3
-- Modul: sqlite3 (bagian dari pustaka standar Python)
-- Database: SQLite
-- Jenis perintah SQL: Data Manipulation Language (DML)
-- Sintaks dasar: `UPDATE nama_tabel SET kolom = nilai WHERE kondisi;`
+- Pustaka: MySQL Connector/Python
+- Database: MySQL Server
+- Kebutuhan: server MySQL aktif, database `mydatabase`, dan tabel `customers`
 
 ## Compability
 
 | Teknologi | Kompatibilitas | Keterangan |
 |---|---|---|
-| Python 3 | Didukung | Menggunakan modul bawaan sqlite3. |
-| SQLite | Didukung | Database yang digunakan pada seluruh contoh. |
-| Windows, macOS, Linux | Didukung | Dapat dijalankan selama Python beserta modul sqlite3 tersedia. |
-| MySQL | Perlu penyesuaian | Sintaks UPDATE dasar serupa, tetapi memerlukan driver lain dan penanda parameter umumnya %s. |
-| PostgreSQL | Perlu penyesuaian | Sintaks UPDATE dasar serupa, tetapi memerlukan driver lain dan penanda parameter umumnya %s. |
+| Python | Didukung | Menjalankan perintah penghapusan. |
+| MySQL Connector/Python | Didukung | Mendukung placeholder %s. |
+| MySQL Server | Didukung | Memproses perintah DELETE FROM. |
+| Klausa WHERE | Didukung | Menentukan data yang ingin dihapus. |
 
 ## Reference
 
-- Python Software Foundation. (n.d.). *sqlite3 — DB-API 2.0 interface for SQLite databases*. https://docs.python.org/3/library/sqlite3.html
-- SQLite. (n.d.). *UPDATE*. https://www.sqlite.org/lang_update.html
-- W3Schools. (n.d.). *Python SQLite update table*. https://www.w3schools.com/python/python_sqlite_update.asp
+- Oracle. (n.d.). *MySQL Connector/Python developer guide*. https://dev.mysql.com/doc/connector-python/en/
+- Oracle. (n.d.). *DELETE statement*. MySQL. https://dev.mysql.com/doc/refman/8.4/en/delete.html
+- W3Schools. (n.d.). *Python MySQL delete from by*. https://www.w3schools.com/python/python_mysql_delete.asp

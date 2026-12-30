@@ -1,29 +1,30 @@
 ---
-Date: 2026-12-27 23:31:00 +0700
+Date: 2026-12-27 22:41:00 +0700
 Title: Python MySql
-Group: My Sql Drop Table
+Group: My Sql Delete
 Sorts: 1
 Terms: programming
 Owner: Berlin Ghea Yuliant
-Description: Mempelajari cara menghapus tabel dari database MySQL menggunakan perintah DROP TABLE melalui Python dan MySQL Connector.
+Description: Mempelajari cara menghapus data tertentu dari tabel MySQL menggunakan perintah DELETE FROM melalui Python dan MySQL Connector.
 ---
 
 # General
-DROP TABLE digunakan untuk menghapus tabel beserta seluruh data dan struktur di dalamnya dari database MySQL. Perintah ini berbeda dengan DELETE FROM, karena DELETE FROM hanya menghapus isi tabel, sedangkan DROP TABLE menghapus tabelnya sekaligus.
+DELETE FROM digunakan untuk menghapus satu atau beberapa data dari tabel MySQL. Perintah ini dapat digabungkan dengan WHERE agar hanya data yang memenuhi kondisi tertentu yang dihapus. Jika tidak menggunakan WHERE, seluruh data dalam tabel dapat terhapus.
 
 # Attributes
 | Attributes | Pengertian | Fungsi |
 |---|---|---|
-| DROP TABLE | Perintah SQL untuk menghapus tabel dari database. | Menghapus tabel beserta struktur dan seluruh datanya. |
-| IF EXISTS | Klausa untuk memeriksa keberadaan tabel sebelum dihapus. | Menghindari error jika tabel tidak ditemukan. |
-| execute() | Metode Python untuk menjalankan perintah SQL. | Menjalankan query DROP TABLE. |
-| MySQL Connector | Library Python untuk menghubungkan program dengan MySQL. | Menghubungkan Python ke database MySQL. |
-| Database | Tempat penyimpanan kumpulan tabel dan data. | Menjadi tempat tabel yang akan dihapus. |
-| Security and Privacy | Aspek keamanan dan privasi dalam pengolahan data. | Mencegah penghapusan tabel tanpa izin dan kehilangan data penting. |
+| DELETE FROM | Perintah SQL untuk menghapus data dari tabel. | Menghapus satu atau beberapa data. |
+| WHERE | Klausa untuk menentukan kondisi data. | Membatasi data yang akan dihapus. |
+| execute() | Metode Python untuk menjalankan perintah SQL. | Menjalankan query DELETE FROM. |
+| commit() | Metode untuk menyimpan perubahan ke database. | Memastikan penghapusan data diterapkan. |
+| rowcount | Atribut untuk mengetahui jumlah baris yang terpengaruh. | Menampilkan jumlah data yang berhasil dihapus. |
+| %s | Placeholder untuk memasukkan nilai ke dalam query. | Membantu mencegah SQL Injection. |
+| Security and Privacy | Aspek keamanan dan privasi dalam pengolahan data. | Mengurangi risiko SQL Injection dan mencegah penghapusan data yang tidak diinginkan. |
 
+# Hapus Rekaman
 
-# Hapus Tabel
-    Contoh 1 : Menghapus tabel customers
+    Contoh 1 : Menghapus data berdasarkan alamat
 import mysql.connector
 
 mydb = mysql.connector.connect(
@@ -35,12 +36,14 @@ mydb = mysql.connector.connect(
 
 mycursor = mydb.cursor()
 
-sql = "DROP TABLE customers"
+sql = "DELETE FROM customers WHERE address = 'Mountain 21'"
 mycursor.execute(sql)
 
-print("Tabel customers berhasil dihapus")
+mydb.commit()
 
-    Contoh 2 : Menghapus tabel students
+print(mycursor.rowcount, "record(s) deleted")
+
+    Contoh 2 : Menghapus data berdasarkan nama
 import mysql.connector
 
 mydb = mysql.connector.connect(
@@ -52,12 +55,14 @@ mydb = mysql.connector.connect(
 
 mycursor = mydb.cursor()
 
-sql = "DROP TABLE students"
+sql = "DELETE FROM customers WHERE name = 'John'"
 mycursor.execute(sql)
 
-print("Tabel students berhasil dihapus")
+mydb.commit()
 
-    Contoh 3 : Menghapus tabel books
+print(mycursor.rowcount, "record(s) deleted")
+
+    Contoh 3 : Menghapus data dengan kondisi alamat tertentu 
 import mysql.connector
 
 mydb = mysql.connector.connect(
@@ -69,12 +74,14 @@ mydb = mysql.connector.connect(
 
 mycursor = mydb.cursor()
 
-sql = "DROP TABLE books"
+sql = "DELETE FROM customers WHERE address = 'Park Lane 38'"
 mycursor.execute(sql)
 
-print("Tabel books berhasil dihapus")
+mydb.commit()
 
-    Contoh 4 : Menghapus tabel products
+print(mycursor.rowcount, "record(s) deleted")
+
+    Contoh 4 : Menghapus data berdasarkan nama lainnya
 import mysql.connector
 
 mydb = mysql.connector.connect(
@@ -86,12 +93,14 @@ mydb = mysql.connector.connect(
 
 mycursor = mydb.cursor()
 
-sql = "DROP TABLE products"
+sql = "DELETE FROM customers WHERE name = 'Peter'"
 mycursor.execute(sql)
 
-print("Tabel products berhasil dihapus")
+mydb.commit()
 
-    Contoh 5 : Menghapus tabel employyes
+print(mycursor.rowcount, "record(s) deleted")
+
+    Contoh 5 : Mednghapus data dan nama sesuai alamat
 import mysql.connector
 
 mydb = mysql.connector.connect(
@@ -103,13 +112,20 @@ mydb = mysql.connector.connect(
 
 mycursor = mydb.cursor()
 
-sql = "DROP TABLE employees"
+sql = """
+DELETE FROM customers
+WHERE name = 'John' AND address = 'Mountain 21'
+"""
+
 mycursor.execute(sql)
 
-print("Tabel employees berhasil dihapus")
+mydb.commit()
 
-# Hapus hanya jika ada
-    Contoh 1 : Menghapus tabel customers jika  tersedia
+print(mycursor.rowcount, "record(s) deleted")
+
+# Mencegah SQL Injection
+
+    Contoh 1 : Menghapus data berdasarkan alamat
 import mysql.connector
 
 mydb = mysql.connector.connect(
@@ -121,12 +137,16 @@ mydb = mysql.connector.connect(
 
 mycursor = mydb.cursor()
 
-sql = "DROP TABLE IF EXISTS customers"
-mycursor.execute(sql)
+sql = "DELETE FROM customers WHERE address = %s"
+adr = ("Yellow Garden 2",)
 
-print("Proses penghapusan selesai")
+mycursor.execute(sql, adr)
 
-    Contoh 2 : Menghapus tabel students jika tersedia 
+mydb.commit()
+
+print(mycursor.rowcount, "record(s) deleted")
+
+    Contoh 2 : Menghapus data berdasasrkan nama
 import mysql.connector
 
 mydb = mysql.connector.connect(
@@ -138,12 +158,16 @@ mydb = mysql.connector.connect(
 
 mycursor = mydb.cursor()
 
-sql = "DROP TABLE IF EXISTS students"
-mycursor.execute(sql)
+sql = "DELETE FROM customers WHERE name = %s"
+nama = ("John",)
 
-print("Proses penghapusan selesai")
+mycursor.execute(sql, nama)
 
-    Contoh 3 : Menghapus tabel books jika tersedia
+mydb.commit()
+
+print(mycursor.rowcount, "record(s) deleted")
+
+    Contoh 3 : DMenghapus data berdasarkan data lainnya
 import mysql.connector
 
 mydb = mysql.connector.connect(
@@ -155,12 +179,16 @@ mydb = mysql.connector.connect(
 
 mycursor = mydb.cursor()
 
-sql = "DROP TABLE IF EXISTS books"
-mycursor.execute(sql)
+sql = "DELETE FROM customers WHERE address = %s"
+alamat = ("Park Lane 38",)
 
-print("Proses penghapusan selesai")
+mycursor.execute(sql, alamat)
 
-    Contoh 4 : Menghapus tabel products jika tersedia
+mydb.commit()
+
+print(mycursor.rowcount, "record(s) deleted")
+
+    Contoh 4 : Menghapus data berdasarkan nama dan alamat
 import mysql.connector
 
 mydb = mysql.connector.connect(
@@ -172,12 +200,16 @@ mydb = mysql.connector.connect(
 
 mycursor = mydb.cursor()
 
-sql = "DROP TABLE IF EXISTS products"
-mycursor.execute(sql)
+sql = "DELETE FROM customers WHERE name = %s AND address = %s"
+data = ("John", "Mountain 21")
 
-print("Proses penghapusan selesai")
+mycursor.execute(sql, data)
 
-    Contoh 5 : Menghapus tabel employess jika tersedia
+mydb.commit()
+
+print(mycursor.rowcount, "record(s) deleted")
+
+    Contoh 5 : Menghapus data berdasarkan alamat menggunakan input
 import mysql.connector
 
 mydb = mysql.connector.connect(
@@ -189,14 +221,19 @@ mydb = mysql.connector.connect(
 
 mycursor = mydb.cursor()
 
-sql = "DROP TABLE IF EXISTS employees"
-mycursor.execute(sql)
+alamat = input("Masukkan alamat: ")
 
-print("Proses penghapusan selesai")
+sql = "DELETE FROM customers WHERE address = %s"
+
+mycursor.execute(sql, (alamat,))
+
+mydb.commit()
+
+print(mycursor.rowcount, "record(s) deleted")
 
 # Technical Summary
-Perintah DROP TABLE digunakan untuk menghapus tabel dari database MySQL secara permanen. Dalam Python, perintah dijalankan menggunakan execute() melalui MySQL Connector. Klausa IF EXISTS dapat ditambahkan untuk menghindari error ketika tabel yang ingin dihapus tidak tersedia.
+Perintah DELETE FROM digunakan untuk menghapus data dari tabel MySQL berdasarkan kondisi tertentu. Dalam Python, perintah dijalankan menggunakan execute() dan perubahan disimpan menggunakan commit(). Atribut rowcount dapat digunakan untuk mengetahui jumlah data yang terhapus. Penggunaan placeholder %s membantu melindungi query dari SQL Injection.
 # Compatibility
-DROP TABLE dapat digunakan melalui Python dengan bantuan MySQL Connector. Perintah ini kompatibel dengan MySQL Server dan dapat dijalankan melalui aplikasi pengelola database seperti MySQL Workbench. Penghapusan tabel juga dapat memengaruhi tabel lain yang memiliki hubungan foreign key.
+Perintah DELETE FROM dapat digunakan melalui Python dengan bantuan MySQL Connector. Perintah ini kompatibel dengan database MySQL dan dapat digabungkan dengan klausa WHERE untuk menentukan data yang ingin dihapus. Placeholder %s juga didukung oleh MySQL Connector untuk pengolahan nilai query secara lebih aman.
 # References
-https://www.w3schools.com/python/python_mysql_drop_table.asp
+https://www.w3schools.com/python/python_mysql_delete.asp
