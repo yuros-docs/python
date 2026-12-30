@@ -32,8 +32,8 @@ Boolean Values (True dan False)
 Contoh penggunaan Python Identity Operators dalam Python meliputi perbandingan identitas objek menggunakan operator is dan is not, serta perbandingan kesamaan nilai menggunakan operator ==.
 
 ### Code Snipet 1
-
-``x = ["apel", "mangga"]
+```python
+x = ["apel", "mangga"]
 y = ["apel", "mangga"]
 z = x
 print(x is z)
@@ -42,11 +42,12 @@ print(x == y)
 hasil :
 True
 False
-True``
-
+True
+```
 
 ### Code Snipet 2
-``x = [1, 2, 3]
+```python
+x = [1, 2, 3]
 y = [1, 2, 3]
 z = x
 print(x is z)
@@ -55,35 +56,39 @@ print(x == y)
 hasil :
 True
 False
-True``
+True
+```
 
 ### Code Snipet 3
-``x = ["apel", "mangga"]
+```python
+x = ["apel", "mangga"]
          y = ["apel", "mangga"]
          print(x == y)
          print(x is y)
          hasil :
          True
-         False``
-
+         False
+```
 ### Code Snipet 4
-``x = ["kucing", "kelinci"]
+```python
+x = ["kucing", "kelinci"]
          y = ["kucing", "kelinci"]
          print(x == y)
          print(x is y)
          hasil :
          True
-         False``
-
+         False
+```
 ### Code Snipet 5
-`` x = ["merah", "biru"]
+```python
+x = ["merah", "biru"]
          y = ["hijau", "kuning"]
          print(x == y)
          print(x is y)
          hasil :
          False
-         False``
-
+         False
+```
 ## Security and Privacy
 Contoh kode tidak menggunakan data pribadi atau informasi sensitif.
 
