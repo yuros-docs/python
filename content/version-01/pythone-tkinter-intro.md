@@ -1,5 +1,5 @@
 ---
-date: 2026-12-28 14:13:00 +0700
+date: 2026-12-28T14:13:00+07:00
 title: tkinter intro
 group: python
 sorts: 1
@@ -45,13 +45,16 @@ Contoh code dalam materi turtle shapes di W3Schools
 
 1. Jendela pertama: Membuat jendela 
 
+``` python
 import tkinter as tk  
 
 window = tk.TK()  
 window.mainloop()  
+```
 
 3. Judul dan ukuran jendela: Atur judul dan ukuran jendela
 
+``` python
 import tkinter as tk  
 
 window = tk.TK()  
@@ -59,12 +62,14 @@ window.title("My App")
 window.geometry("300x200")  
 
 window.mainloop()  
+```
 
 ## Example
 
 ###  code snipet 1
 - Judul dan ukuran jendela: Atur judul dan ukuran jendela
 
+``` python
 import tkinter as tk  
 
 window = tk.TK()  
@@ -72,10 +77,12 @@ window.title("My web")
 window.geometry("200x250")  
 
 window.mainloop()  
+```
 
 ###  code snipet 2
 - Judul dan ukuran jendela: Atur judul dan ukuran jendela
 
+``` python
 import tkinter as tk  
 
 window = tk.TK()  
@@ -83,32 +90,39 @@ window.title("Web Pintar")
 window.geometry("300x200")  
 
 window.mainloop()  
+```
 
 ###  code snipet 3
 - Jendela pertama: Membuat jendela
 
+``` python
 import tkinter as root
 
 window = root.Root()  
 window.mainloop()  
+```
 
 ###  code snipet 4
 - Judul dan ukuran jendela: Atur judul dan ukuran jendela
 
+``` python
 import tkinter as tk  
 
 window = tk.TK()  
 window.title("The Good Web")  
 window.geometry("300x250")  
+```
 
 ###  code snipet 5
 - Judul dan ukuran jendela: Atur judul dan ukuran jendela
 
+``` python
 import tkinter as tk  
 
 window = tk.TK()  
 window.title("Web Ahli")  
 window.geometry("350x250")  
+```
 
 ## Security and Privacy
 
