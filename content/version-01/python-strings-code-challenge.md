@@ -1,5 +1,5 @@
 ---
-date: 2026-12-28
+date: 2026-12-30T14:45:00+07:00
 title: "Python Strings - Code Challenge"
 group: "Python"
 sorts: 31
@@ -65,4 +65,4 @@ print(f"Hello, {name}!")
 | Sintaks `f"..."` | Didukung | Tidak didukung | Tidak didukung |
 
 ## Reference
-- W3Schools - [Python Strings](https://www.w3schools.com/python/python_strings.asp)
+- W3Schools. (n.d.). Python strings. https://www.w3schools.com/python/python_strings.asp
