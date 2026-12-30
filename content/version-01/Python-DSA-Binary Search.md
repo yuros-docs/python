@@ -235,14 +235,15 @@ Untuk menerapkan Binary Search diperlukan:
 
 ## Compability
 
-Binary Search dapat digunakan pada array atau list yang elemennya sudah diurutkan. 
-
-Algoritma ini dapat diterapkan pada kumpulan data angka maupun data lain yang memiliki urutan perbandingan yang jelas. 
-
-Data yang belum terurut harus diurutkan terlebih dahulu sebelum menggunakan Binary Search.
+| Teknologi / Komponen | Hubungan dengan Linear Search | Keterangan |
+|---|---|---|
+| Python | Bahasa pemrograman | Digunakan untuk menerapkan algoritma Binary Search. |
+| Python List | Struktur data | Dapat menyimpan kumpulan elemen yang akan dicari menggunakan Binary Search. |
+| Array | Struktur data | Menjadi kumpulan data yang diperiksa berdasarkan indeks. Elemen harus sudah terurut. |
+| Sorting Algorithm | Algoritma pengurutan | Digunakan untuk mengurutkan data sebelum Binary Search diterapkan apabila data belum terurut. |
+| Linear Search | algoritma pencarian | Dapat menjadi alternatif untuk mencari data yang belum terurut, sedangkan Binary Search membutuhkan data terurut. |
 
 ## Reference
 
-1. W3Wchools - Binary Search with Pythob:
-   https://www.w3schools.com/python/python_dsa_binarysearch.asp
+- W3Schools. (n.d.). Binary search with Python. https://www.w3schools.com/python/python_dsa_binarysearch.asp
    
