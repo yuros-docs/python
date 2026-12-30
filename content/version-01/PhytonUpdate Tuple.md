@@ -1,17 +1,17 @@
 ---
 date: 2026-12-28 11:05:00 +0700
-title: Perbarui Tuple  
-group: Tuple Pyhton
+title: perbarui tuple  
+group: tuple pyhton
 sorts: 1
 terms: programming
-owner: Tiara Sasa Sabilah  
-description: Membahas cara memperbarui isi tuple dalam Python
+owner: tiara sasa sabilah  
+description: membahas cara memperbarui isi tuple dalam Python
 ---
-# General 
-## Update Tuples 
+## General 
+**Update Tuples**
 Tuple merupakan tipe data dalam Phyton yang bersifat _immutable_ yang berarti isi tuple itu tidak bisa dibuah, ditambahkan, ataupun dihapus secara langsung. Setelah di buat, meskipun begitu ada beberapa cara yang bisa di gunakan untuk mengatasinya dengan cara mengubahnya menjadi list terlebih dahulu, seletah isi list di perbarui list tersebut bisa di ubah kembali menjadi tuple.  
 
-# Attributes  
+## Attributes  
 | Fungsi | Pengertian |
 |---|---|
 | `list()` | Mengubah tuple menjadi list. |
@@ -21,8 +21,8 @@ Tuple merupakan tipe data dalam Phyton yang bersifat _immutable_ yang berarti is
 | `+=` | Menggabungkan tuple dengan tuple lainnya |
 | `del` | Menghapus tuple secara keseluruhan |  
 
-# Examples  
-## Examples 1: Mengubah Nilai Tuple  
+## Examples  
+**Examples 1: Mengubah Nilai Tuple** 
 
 x = ("apple", "banana", "cherry")
 y = list(x)
@@ -66,7 +66,7 @@ print(x)
     kota = tuple(data)  
     print(kota)
 
-## Examples 2: Tambah Item  
+**Examples 2: Tambah Item**  
 thistuple = ("apple", "banana", "cherry")  
 y = list(thistuple)  
 y.append("orange")  
@@ -109,7 +109,7 @@ print(thistuple)
     nama = tuple(data)  
     print(nama)
 
-## Examples 3: Menambahkan Tuple ke Tuple  
+**Examples 3: Menambahkan Tuple ke Tuple**  
 thistuple = ("apple", "banana", "cherry")  
 y = ("orange",)  
 thistuple += y
@@ -142,7 +142,7 @@ print(thistuple)
     data += (True,)  
     print(data)
 
-## Examples 4: Hapus Item  
+**Examples 4: Hapus Item**  
 thistuple = ("apple", "banana", "cherry")  
 y = list(thistuple)  
 y.remove("apple")  
@@ -185,7 +185,7 @@ print(thistuple)
     nilai = tuple(data)  
     print(nilai)
 
-## Examples 5: del   
+**Examples 5: del**   
 thistuple = ("apple", "banana", "cherry")  
 del thistuple  
 print(thistuple)  
@@ -215,17 +215,17 @@ print(thistuple)
     except NameError:  
     print("Tuple sudah dihapus")
 
-# Security and Privacy 
+## Security and Privacy 
 Tidak ada dampak khusus, hanya saja Tuple merupakan tipe data yang digunanakn untuk menyimpan beberapa nilai dalam satu variabel.  
 
-# Technical Summary 
+## Technical Summary 
 Proses mengubah tuple sebenarnya dilakukan dengan membuat objek tuple baru, bukan mengubah tuple lama secara langsung. Semakin banyak item yang terdapat di dalam tuple, semakin banyak data yang perlu diproses. Proses ini memiliki kompleksitas waktu O(n).
 
-# Specifications 
+## Specifications 
 Tuple itu tipe data bawaan Python
 
-# Compatibility 
+## Compatibility 
 Semua contoh kode pada materi ini dapat dijalankan menggunakan Python 3.
 
-# Referenes 
+## Referenes 
 W3Schools: https://www.w3schools.com/python/python_tuples_update.asp
