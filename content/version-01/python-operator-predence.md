@@ -48,29 +48,33 @@ Membership Operators
 ## Example
 Contoh penggunaan Python Operator Precedence dalam Python meliputi operasi aritmetika dan penggunaan tanda kurung untuk menentukan urutan pelaksanaan operasi serta menghasilkan nilai akhir dari suatu ekspresi.
 ### Code Snipet 1
-
-``print((6 + 3) - (6 + 3))
-hasil : 0``
-
+```python
+print((6 + 3) - (6 + 3))
+hasil : 0
+```
 
 ### Code Snipet 2
-``print(100 + 5 * 3)
-hasil : 115``
-
+```python
+print(100 + 5 * 3)
+hasil : 115
+```
 ### Code Snipet 3
-``print(200 + 9 * 2)
-hasil : 218``
-
+```python
+print(200 + 9 * 2)
+hasil : 218
+```
 ### Code Snipet 4
-``print(10 + 2 - 5 + 3)
+```python
+print(10 + 2 - 5 + 3)
 hasil :
-10``
-
+10
+```
 ### Code Snipet 5
-``print(9 + 4 - 8 + 2)
+```python
+print(9 + 4 - 8 + 2)
 hasil :
-7``
-
+7
+```
 ## Security and Privacy
 Contoh kode tidak menggunakan data pribadi atau informasi sensitif.
 
