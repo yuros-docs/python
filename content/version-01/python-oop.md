@@ -171,7 +171,11 @@ program ini berjalan Optimal
 ## Spesifications
 none
 ## Compability
-Pemrograman berorientasi objek merupakan fitur inti yang didukung di seluruh versi Python 3, serta sudah tersedia pada Python 2 meskipun versi tersebut tidak lagi didukung secara resmi. Contoh pada bagian `Example` menggunakan `f-string`, sehingga memerlukan Python 3.6 ke atas agar seluruh kode dapat berjalan tanpa error. Kode ini dapat dijalankan di Windows, macOS, dan Linux sesuai interpreter Python yang terpasang.
-## Reference
-
-- https://www.w3schools.com/python/python_oop.asp
+| Teknologi / Versi | Dukungan OOP (`class`) | Dukungan `f-string` | Keterangan |
+| :--- | :---: | :---: | :--- |
+| Python 3.6 ke atas | Ya | Ya | Seluruh konsep OOP dan contoh kode pada bagian `Example` berjalan tanpa error. |
+| Python 3.0 – 3.5 | Ya | Tidak | Konsep OOP didukung penuh, tetapi `code snipet` 2, 3, dan 5 memakai `f-string` sehingga perlu diubah ke `.format()` agar tidak menghasilkan *SyntaxError*. |
+| Python 2 (tidak lagi didukung resmi) | Ya | Tidak | Fitur OOP sudah tersedia, namun `f-string` belum tersedia dan versi ini tidak lagi didukung resmi. |
+| Sistem Operasi (Windows, macOS, Linux) | Ya | Ya | Bergantung pada versi interpreter Python yang terpasang. |
+| Framework & Library Python (Django, Flask, Pandas, NumPy) | Ya | Ya | OOP merupakan fitur inti Python, sehingga dapat digunakan bersama pustaka lain pada versi Python yang sesuai. |## Reference
+W3Schools. (n.d.). *Python OOP*. https://www.w3schools.com/python/python_oop.asp
