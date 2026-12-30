@@ -1,5 +1,5 @@
 ---
-date: 2026-12-24T09:00:00+0700
+date: 2026-12-24T09:00:00+07:00
 title: Python Magic Methods (__init__ dan __repr__)
 group: python
 sorts: 13
@@ -150,7 +150,7 @@ print(Point(2, 3) + Point(1, 1))   # Point(3, 4)
 3. Karena `__str__` tidak didefinisikan, Python memakai `__repr__`.
 4. `__init__` harus mengembalikan `None`, sedangkan `__repr__` harus mengembalikan string.
 
-## Specifications
+## Spesifications
 
 | Item | Spesifikasi |
 |---|---|
@@ -159,7 +159,7 @@ print(Point(2, 3) + Point(1, 1))   # Point(3, 4)
 | Versi minimum untuk contoh | Python 3.6 (karena f-string) |
 | Dependensi eksternal | Tidak ada |
 
-## Compatibility
+## Compability
 
 | Teknologi | Kompatibel | Keterangan |
 |---|---|---|
