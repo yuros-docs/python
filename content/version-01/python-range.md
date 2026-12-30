@@ -1,10 +1,10 @@
 ---
 date: 2026-12-29T09:00:00+07:00
-title: Range
-group: Python
+title: "Range"
+group: "Python"
 sorts: 10
-terms: Database
-owner: Renayla Nawwaf Putri Marenda
+terms: "programming"
+owner: "Renayla Nawwaf Putri Marenda"
 description: Membuat urutan angka dengan range
 ---
 
