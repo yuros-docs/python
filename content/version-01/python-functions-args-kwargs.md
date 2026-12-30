@@ -1,11 +1,11 @@
 ---
 date: 2026-12-29T09:00:00+07:00
-title: Functions – *args / **kwargs
-group: Python
+title: "Functions – *args / **kwargs"
+group: "Python"
 sorts: 3
-terms: database
-owner: Renayla Nawwaf Putri Marenda
-description: Menerima jumlah argument yang tidak tentu
+terms: "programming"
+owner: "Renayla Nawwaf Putri Marenda"
+description: "Menerima jumlah argument yang tidak tentu"
 ---
 
 ---
