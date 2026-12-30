@@ -1,5 +1,5 @@
 ---
-date: 2026-12-29
+date: 2026-12-29T14:35+07:00
 title: "python-dsa-Insertion Sort"
 group: "DSA"
 sorts: 248
@@ -193,7 +193,10 @@ None
 ## Spesifications
 None
 ## Compability
-Basic Desktop Computer
+|Komponen|Keterangan|
+|---|---|
+|perangkat|Basic Desktop Computer (Windows, macOS, Linux)|
+|runtime|python 3.x|
 
 ## Reference
 - W3Schools. (n.d.). Python - Insertion Sort. https://www.w3schools.com/python/python_dsa_insertionsort.asp(Diakses pada 29 Desember 2026).
