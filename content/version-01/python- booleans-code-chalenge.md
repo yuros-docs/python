@@ -17,37 +17,43 @@ Comparison Operators (> dan ==).
 Boolean Function (bool()).
 
 ## Example
-``print(10 > 9)
+print(10 > 9)
 print(10 == 9)
 print(bool("Hello"))
-print(bool(0))``
+print(bool(0))
 
-``Output:
+Output:
 True
 False
 True
-False``
+False
 
 ### Code Sniper 1
-``print(10 > 9)
-Output: True``
+```python
+print(10 > 9)
+Output: True
+```
 
-### Code Sniper 1
-``print(10 == 9)
+### Code Sniper 2
+```python
+print(10 == 9)
 Output: False``
-
-### Code Sniper 1
-``print(bool("Hello"))
-Output: True``
-
-### Code Sniper 1
-``print(bool(0))
-Output: False``
-
-### Code Sniper 1
-``print(bool("Python"))
-Output: True``
-
+```
+### Code Sniper 3
+```python
+print(bool("Hello"))
+Output: True
+```
+### Code Sniper 4
+```python
+print(bool(0))
+Output: False
+```
+### Code Sniper 5
+```python
+print(bool("Python"))
+Output: True
+```
 ## Security and Privacy
 Contoh kode tidak menggunakan data pribadi atau informasi sensitif.
 
@@ -58,7 +64,6 @@ Mempelajari penggunaan Boolean untuk menentukan hasil suatu perbandingan dan kon
 Menggunakan nilai True, False, operator perbandingan, dan fungsi bool().
 
 ## Compability
-## Compatibility
 
 | Komponen | Keterangan |
 |---|---|
