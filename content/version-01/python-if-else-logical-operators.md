@@ -44,8 +44,6 @@ Memahami cara kerja operator logika dengan nilai yang berbeda:
 
 ## Example
 
-Conain of example of code
-
 ###  code snipet 1 - Memerika apakah a lebih besar dari b, AND apakah c lebih besar dari a
 ```
 a = 200
