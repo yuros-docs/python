@@ -1,5 +1,5 @@
 ---
-date: 2026-12-29T14:18+07:00
+date: 2026-12-29T09:00:00+07:00
 title: "python-sqlite-create-table"
 group: "DSA"
 sorts: 254
