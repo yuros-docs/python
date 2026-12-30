@@ -1,25 +1,25 @@
 ---
 date: 2026-12-28 18:50:00 +0700
-title: Loop Sets
-group: Python Sets
+title: set loop
+group: python sets
 sorts: 72
 terms: programming
-owner: Tiara Sasa Sabilah
-description: Membahas cara melakukan perulangan pada set di Python
+owner: tiara sasa sabilah
+description: membahas cara melakukan perulangan pada set di python
 ---
-# General
-## Loop Sets
+## General
+**Loop Sets**  
 Kita bisa membaca semua item di dalam set memakai perulangan `for`. Karena set tidak punya indeks, itemnya tidak bisa dipanggil pakai nomor urut.
 
-# Attributes
+## Attributes
 | Fungsi/Perintah | Pengertian |
 |---|---|
 | `for` | Membaca item satu per satu |
 | `sorted()` | Mengurutkan item, hasilnya list |
 | `enumerate()` | Memberi nomor urut saat perulangan |
 
-# Examples
-## Examples 1: Loop dengan for 
+## Examples
+**Examples 1: Loop dengan for**   
 thisset = {"apple", "banana", "cherry"}  
 for x in thisset:  
     print(x)  
@@ -47,17 +47,17 @@ for n in {1, 2, 3, 4}:
 for i, nama in enumerate(sorted({"Citra", "Andi"}), 1):  
     print(i, nama)  
 
-# Security and Privacy
+## Security and Privacy
 Tidak ada dampak khusus.
 
-# Technical Summary
+## Technical Summary
 Membaca semua item set membutuhkan waktu O(n).
 
-# Specifications
+## Specifications
 Set adalah *iterable*, jadi bisa langsung dipakai di perulangan `for`.
 
-# Compatibility
+## Compatibility
 Semua contoh bisa dijalankan di Python 3.
 
-# References
+## References
 W3Schools: https://www.w3schools.com/python/python_sets_loop.asp 
