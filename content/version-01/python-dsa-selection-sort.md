@@ -1,5 +1,5 @@
 ---
-date: 2026-12-29
+date: 2026-12-29T14:37+07:00
 title: "python-dsa-Selection-Sort"
 group: "DSA"
 sorts: 247
@@ -174,7 +174,10 @@ None
 ## Spesifications
 None
 ## Compability
-Basic Desktop Computer
+|Komponen|Keterangan|
+|---|---|
+|perangkat|Basic Desktop Computer (Windows, macOS, Linux)|
+|runtime|python 3.x|
 
 ## Reference
 - W3Schools. (n.d.). Python - Selection Sort.https://www.w3schools.com/python/python_dsa_selectionsort.asp (Diakses pada 29 Desember 2026).
