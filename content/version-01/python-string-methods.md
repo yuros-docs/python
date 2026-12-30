@@ -1,5 +1,5 @@
 ---
-date: 2026-12-28
+date: 2026-12-30T15:10:00+07:00
 title: "Python String Methods"
 group: "Python"
 sorts: 29
@@ -70,4 +70,5 @@ print(x)
 | `.join()` | Didukung | Didukung | `array.join()` |
 
 ## Reference
-- W3Schools - [Python String Methods](https://www.w3schools.com/python/python_strings_methods.asp)
+- W3Schools. (n.d.). Python - String methods. https://www.w3schools.com/python/python_strings_methods.asp
+
