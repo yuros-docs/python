@@ -1,26 +1,32 @@
 ---
-date: 2026-12-27 13:04:00 +0700
-title: python sqlite save to file
-group: python
+date: 2026-12-27T13:04:00+07:00
+title: "python sqlite save to file"
+group: "python"
 sorts: 108
-terms: programming
+terms: "programming"
 owner: Berlin Ghea Yuliant
-description:  materi tentang cara menyimpan database ke dalam sebuah file agar data yang telah dibuat tidak hilang ketika program ditutup dan dapat digunakan kembali saat dibutuhkan.
+description: "Materi tentang cara menyimpan database ke dalam sebuah file agar data yang telah dibuat tidak hilang ketika program ditutup dan dapat digunakan kembali saat dibutuhkan."
 ---
 
 ## General
-Materi tentang penggunaan SQLite Project pada Python untuk membuat aplikasi sederhana yang dapat menyimpan dan mengelola daftar tugas (To-Do List) dalam database. Program ini memungkinkan pengguna untuk menambahkan, menampilkan, memperbarui, dan menghapus data tugas sesuai kebutuhan.
 
-## Attributes
+Materi tentang cara menyimpan database SQLite ke dalam sebuah file menggunakan Python. Dengan memberikan nama file pada `sqlite3.connect()`, data tetap tersimpan setelah program ditutup dan dapat dibuka, ditambah, diubah, atau dihapus kembali.
 
-| Attributes | Pengertian | Fungsi |
+## Attribute
+
+| Attribute | Pengertian | Fungsi |
 |---|---|---|
-| Security and Privacy | Aspek keamanan dan privasi yang berkaitan dengan penggunaan perintah ORDER BY pada database SQLite. | Mengurutkan data tanpa mengubah isi data asli. Informasi sensitif yang ditampilkan tetap perlu dilindungi melalui pengaturan hak akses database. |
-| Data Integrity | Aspek yang berkaitan dengan keutuhan dan ketepatan data dalam database. | Memastikan proses pengurutan tidak mengubah atau merusak data yang tersimpan di dalam tabel. |
-| Query Safety | Aspek keamanan dalam penulisan dan penggunaan perintah SQL. | Membantu menghindari kesalahan dalam penyusunan query, termasuk menggunakan parameter dengan tepat saat nilai pengurutan ditentukan dari input pengguna. |
+| Security and Privacy | Aspek keamanan dan privasi data yang disimpan dalam file database. | Melindungi file database agar tidak diakses, disalin, atau diubah oleh pihak yang tidak berwenang. |
+| Data Integrity | Aspek yang berkaitan dengan keutuhan dan ketepatan data dalam database. | Memastikan data yang tersimpan tetap utuh dan sesuai, termasuk dengan menyimpan perubahan melalui commit(). |
+| Query Safety | Aspek keamanan dalam penulisan dan penggunaan perintah SQL. | Mengurangi risiko SQL Injection dengan menggunakan parameter (?) untuk nilai dari input pengguna. |
 
-## Simpan dalam sebuah file
-    Contoh 1 : Menyimpan database SQLite ke dalam file bernama perpustakaan
+## Example
+
+Jalankan snippet secara berurutan. Jika snippet 1 atau 2 dijalankan berulang, data yang sama akan tersimpan lebih dari sekali.
+
+### Code snippet 1: menyimpan database ke file perpustakaan.db
+
+```python
 import sqlite3
 
 koneksi = sqlite3.connect("perpustakaan.db")
@@ -31,8 +37,11 @@ kursor.execute("INSERT INTO buku VALUES ('Katalogisasi')")
 
 koneksi.commit()
 koneksi.close()
+```
 
-    Contoh 2 : Menyimpan beberapa data buku ke dalam database.
+### Code snippet 2: menyimpan beberapa data buku
+
+```python
 import sqlite3
 
 koneksi = sqlite3.connect("perpustakaan.db")
@@ -44,8 +53,11 @@ kursor.execute("INSERT INTO buku VALUES ('Metadata')")
 
 koneksi.commit()
 koneksi.close()
+```
 
-    Contoh 3 : Membuka database yang sudah disimpan dan menampilkan datanya.
+### Code snippet 3: membuka database dan menampilkan data
+
+```python
 import sqlite3
 
 koneksi = sqlite3.connect("perpustakaan.db")
@@ -57,8 +69,17 @@ hasil = kursor.fetchall()
 print(hasil)
 
 koneksi.close()
+```
 
-     Contoh 4 : Mengubah data buku yang sudah tersimpan di dalam database.
+Output (setelah snippet 1 dan 2 dijalankan sekali):
+
+```text
+[('Katalogisasi',), ('Kearsipan',), ('Metadata',)]
+```
+
+### Code snippet 4: mengubah data buku yang tersimpan
+
+```python
 import sqlite3
 
 koneksi = sqlite3.connect("perpustakaan.db")
@@ -71,8 +92,11 @@ kursor.execute(
 
 koneksi.commit()
 koneksi.close()
+```
 
-    Contoh 5 : Menghapus data buku tertentu dari database.
+### Code snippet 5: menghapus data buku tertentu
+
+```python
 import sqlite3
 
 koneksi = sqlite3.connect("perpustakaan.db")
@@ -85,12 +109,36 @@ kursor.execute(
 
 koneksi.commit()
 koneksi.close()
+```
+
+## Security and Privacy
+
+- Simpan file database di folder yang aksesnya terbatas. SQLite bawaan tidak mengenkripsi file maupun menyediakan akun pengguna.
+- Cadangkan file database secara berkala.
+- Jangan mengunggah file database berisi data pribadi ke repositori publik.
 
 ## Technical Summary
-Materi ini menggunakan modul sqlite3 pada Python untuk membuat dan mengakses database SQLite dalam bentuk file. Nama file database ditentukan melalui fungsi sqlite3.connect(). Perintah commit() digunakan untuk menyimpan perubahan, sedangkan close() digunakan untuk menutup koneksi database setelah selesai digunakan.
 
-## Compatibility
-SQLite dapat digunakan bersama Python melalui modul bawaan sqlite3. File database SQLite juga dapat dibuka dan dikelola menggunakan aplikasi atau teknologi lain yang mendukung format SQLite, seperti DB Browser for SQLite. Dengan begitu, database yang dibuat melalui Python dapat digunakan kembali di lingkungan lain yang kompatibel.
+Materi ini menggunakan modul sqlite3 pada Python untuk membuat dan mengakses database SQLite dalam bentuk file. Nama file ditentukan melalui fungsi `sqlite3.connect()`. Perintah `commit()` digunakan untuk menyimpan perubahan, sedangkan `close()` digunakan untuk menutup koneksi setelah selesai.
 
-## References
-https://www.w3schools.com/python/python_sqlite_file.asp
+## Spesifications
+
+- Bahasa pemrograman: Python 3
+- Modul: sqlite3 (bagian dari pustaka standar Python)
+- Database: SQLite, disimpan dalam file `perpustakaan.db`
+- Lokasi file: path relatif dihitung dari folder kerja saat program dijalankan
+
+## Compability
+
+| Teknologi | Kompatibilitas | Keterangan |
+|---|---|---|
+| Python 3 | Didukung | Menggunakan modul bawaan sqlite3. |
+| DB Browser for SQLite | Didukung | Dapat membuka dan mengelola file database. |
+| Windows, macOS, Linux | Didukung | Format file SQLite dapat dipindahkan antarsistem operasi. |
+| Aplikasi lain yang mendukung SQLite | Didukung | File yang sama dapat digunakan kembali. |
+
+## Reference
+
+- Python Software Foundation. (n.d.). *sqlite3 — DB-API 2.0 interface for SQLite databases*. https://docs.python.org/3/library/sqlite3.html
+- SQLite. (n.d.). *Database file format*. https://www.sqlite.org/fileformat.html
+- W3Schools. (n.d.). *Python SQLite file*. https://www.w3schools.com/python/python_sqlite_file.asp
