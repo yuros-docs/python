@@ -1,17 +1,17 @@
 ---
 date: 2026-12-29
-title: "python-sqlite-create-table"
+title: "python-sqlite-insert"
 group: "DSA"
-sorts: 245
+sorts: 255
 terms: "Python Documentation"
 owner: Tiara Nurul Ajri
-description: "Python DSA -create-table Translation"
+description: "Python DSA-Insert-Translation"
 ---
 
 ## General
 
 
-### Membuat Sebuah Tabel
+    Membuat Sebuah Tabel
 Sebuah Tabel Menyimpan Data Dalam Baris Dan Kolom, Seperti Lembar Kerja (Spreadsheet). Setiap Kolom Memiliki Nama, Dan Setiap Baris Merupakan Satu Rekaman (Record).
 
 Gunakan Pernyataan 'CREATE TABLE' Untuk Membuat Tabel. Tuliskan Nama Tabel, Lalu Cantumkan Kolom-Kolomnya Di Dalam Tanda Kurung:
@@ -21,30 +21,34 @@ Membuat Sebuah Tabel Nama-Nama Pemain:
       CREATE TABLE players
       (name TEXT, score INTEGER)
     """)
-Tabelnaya Telah Memiliki Dua Kolom, 'Name Dan 'Score'. Tetapi Belum Ada Baris, Kamu Akan Menambhkan Baris Di Bab Selanjutnya.
+Tabelnya Telah Memiliki Dua Kolom, 'Name Dan 'Score'. Tetapi Belum Ada Baris, Kamu Akan Menambahkan Baris Di Bab Selanjutnya.
 
 Sebuah Contoh Di Halaman Ini Hanya Menunjukkan KOde Untuk Pernyataan SQL. Klik "Try It Youself" Untuk Melihat Kode Lengkapnya, Dengan 'import sqlite3' Dan 'CONNECT()'.
 ### Tipe Tipe Data 
 Setelah Setiap Kolom Nama, Tulis Tipe Data Dari Kolom. Sebuah Tipe Data Meberi Tahu Jenis Data Apa Yang Kolom Simpan.
-------
-Data Type|Gunakan Itu Untuk|Nilai Contoh|
-TEXT|Text|Emil|
-Integer|Seluruh nomor|120|
-REAL|Nomor Desimal|9.5|
-Di SQL, Nilai Teks Dituli Di Tanda Kutip Tunggal, Seperti'Emil'
+
+|Data Type|Gunakan Itu Untuk|Nilai Contoh|
+|---|---|---|
+|TEXT|Text|Emil|
+|Integer|Seluruh nomor|120|
+|REAL|Nomor Desimal|9.5|
+Di SQL, Nilai Teks Ditulis Di Tanda Kutip Tunggal, Seperti'Emil'
 
 ### Cek Jika Sebuah Ada 
 SQLite Menyimpan Sebuah list Dari Seluruh Tabel Di Tabel Spesial Bernama 'sqlite_master'. Pilih Dari Situ Untuk Melihat Nama Dari Tabelmu: 
 Contoh
+```python
     cur.execute("""
       SELECT name FROM sqlite_master
     """)
     print(cur.fetchall())
-    Setiap Baris Di hasil Adalah Tuple. Baris Ini Hanya mEMILIKI Sat Nilai, Sebuah Nama Tabel, Jadi Sebuah Tuple Ditulis Dengan Koma Di Ujungnya ('Players',).
+```
+    Setiap Baris Di hasil Adalah Tuple. Baris Ini Hanya Memiliki Satu Nilai, Sebuah Nama Tabel, Jadi Sebuah Tuple Ditulis Dengan Koma Di Ujungnya ('Players',).
 ### Tabelnya Sudah Ada
 Jika Kamu Mencoba Membuat Sebuah Tabel Ynag Sudah Ada, Kamu Mendapat Sebuah Error:
 Contoh 
 Membuat Tabel Yang Sama Dua Kali:
+```python
     cur.execute("""
   CREATE TABLE players
   (name TEXT, score INTEGER)
@@ -53,8 +57,9 @@ Membuat Tabel Yang Sama Dua Kali:
   CREATE TABLE players
   (name TEXT, score INTEGER)
 """)
+```
 ### JIka Tabelnya Tidak Ada
-Tambahkan 'IF NOT EXISTS' Untuk Hanay Mebuat Sebauh Tabel Jika Itu Tidak muncul:
+Tambahkan 'IF NOT EXISTS' Untuk Hanya Mebuatt Sebuah Tabel Jika Itu Tidak muncul:
 Contoh
 Tidak Error, Bahkan Jika Tabelnya Sudah Ada:
 ```python 
@@ -66,14 +71,15 @@ cur.execute("""
   CREATE TABLE IF NOT EXISTS players
   (name TEXT, score INTEGER)
 """)
-
+```
 Kali Ini Tidak Ada Kesalahan. Pernyataan Kedua Tidak Melakukan Apa Pun Karena Tabel Tersebut Sudah Ada.
 
 Hal Ini Berguna Ketika Basis Data Disimpan Dalam Sebuah Berkas. Saat Program Dijalankan Untuk Pertama Kalinya, Tabel Akan Dibuat. Pada Kesempatan Berikutnya, Tabel Tersebut Sudah Tersedia, Sehingga Tidak Ada Tindakan Apa Pun Yang Terjadi. Anda Akan Melihat Hal Ini Dalam Bab Mengenai Penyimpanan Basis Data Sqlite Ke Dalam Berkas.
 ### Beri Setiap Baris Sebuah ID/Pengenal
 Seringnya Berguna Untuk Memberi Setiap Baris Nomor Unik, Jadi Kmau Dapat Menemukan Barisnya Dengan Tepat nanti, Bahkan Jika 2 Baris Punya Nama Yang Sama.
-Tambahkan Sebuah kolom Dengan Tipe 'Integer Primary Key', SQLite Llau Memberi Setiap Baris Baru Nomor Selanjtnya Secara Otomatis:
+Tambahkan Sebuah kolom Dengan Tipe 'Integer Primary Key', SQLite Llau Memberi Setiap Baris Baru Nomor Selanjutnya Secara Otomatis:
 Contoh: Membuat Sebuah Tabel Dengan Kolom Id, Dan 2 Baris:
+```python
 cur.execute("""
   CREATE TABLE players (
     id INTEGER PRIMARY KEY,
@@ -86,7 +92,7 @@ cur.execute("""
   VALUES ('Emil', 120), ('Tobias', 95)
 """)
 con.commit()
-
+```
 Saat ebuah Tabel Mempunyai Banyak Kolom, Kodenya Lebih Mudah Dibaca Jika Kmau Menulis Tiap Kolom Barisny Sendiri, Seperti Di Contoh.
 Pernyataan 'Insert' Hanya Memberi Nilai Untuk 'Nma Dan 'SKOR', Jadi SQLite Mengsis 'ID'. Kmau Akan Belajar Bagaimana Untuk Memasukkan Barisan Di Bab Selanjutnya.
 
@@ -96,7 +102,7 @@ Komponen | Keterangan |
 |Tuple |tipe data di Python yang dipakai untuk menyimpan kumpulan nilai (mirip seperti list), tetapi tidak bisa diubah isinya (immutable) setelah dibuat |
 
 ## Example
-###  code snipet 1
+###  code snippet 1
 Pencarian Basic
 
 ```python
@@ -120,7 +126,7 @@ print(con.execute("SELECT * FROM inventaris").fetchall())
 # Output: [('BRG01', 15)]
 
 ```
-###  code snipet 2
+###  code snippet 2
 
 ```python
 import sqlite3
@@ -141,7 +147,7 @@ print(insert_aman(con, "budi@mail.com", 20))  # Output: True
 print(insert_aman(con, "ani@mail.com", 15))   # Output: Gagal menyimpan data: CHECK constraint failed... -> False
 
 ```
-###  code snipet 3
+###  code snippet 3
 ```python
 import sqlite3
 
@@ -161,7 +167,7 @@ print(con.execute("SELECT * FROM log_sistem").fetchall())
 # Output: [('User berhasil login', '2026-12-29 10:08:00')]
 
 ```
-###  code snipet 4
+###  code snippet 4
 
 ```Python
 import sqlite3
@@ -184,7 +190,7 @@ print(buat_tiket(con, "Perbaikan Jaringan"))
 # Output: (1, 'Perbaikan Jaringan', 'Terbuka')
 
 ```
-###  code snipet 5
+###  code snippet 5
 ```Python
 import sqlite3
 
