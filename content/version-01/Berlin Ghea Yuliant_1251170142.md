@@ -1,30 +1,36 @@
 ---
-Date: 2026-12-27 14:21:03 +0700
-Title: Python MySql
-Group: My Sql Delete From By
-Sorts: 1
-Terms: programming
-Owner: Berlin Ghea Yuliant
-Description: Mempelajari cara menghapus data tertentu dari tabel MySQL menggunakan perintah DELETE FROM melalui Python dan MySQL Connector.
+date: 2026-12-27T13:04:00+07:00
+title: "python mysql order by"
+group: "python"
+sorts: 1
+terms: "programming"
+owner: Berlin Ghea Yuliant
+description: "Mempelajari cara mengurutkan data dari tabel MySQL berdasarkan kolom tertentu menggunakan perintah ORDER BY."
 ---
 
-# General
-DELETE FROM digunakan untuk menghapus satu atau beberapa data dari tabel MySQL. Perintah ini dapat digabungkan dengan WHERE agar hanya data yang memenuhi kondisi tertentu yang dihapus. Jika tidak menggunakan WHERE, seluruh data dalam tabel dapat terhapus.
+## General
 
-# Attributes
-| Attributes | Pengertian | Fungsi |
+ORDER BY digunakan untuk mengurutkan data yang diambil dari tabel MySQL. Pengurutan dapat dilakukan secara menaik menggunakan ASC atau menurun menggunakan DESC. Jika arah urutan tidak ditentukan, ORDER BY mengurutkan data secara menaik (ASC).
+
+## Attribute
+
+| Attribute | Pengertian | Fungsi |
 |---|---|---|
-| DELETE FROM | Perintah SQL untuk menghapus data dari tabel. | Menghapus satu atau beberapa data. |
-| WHERE | Klausa untuk menentukan kondisi data. | Membatasi data yang akan dihapus. |
-| execute() | Metode Python untuk menjalankan perintah SQL. | Menjalankan query DELETE FROM. |
-| commit() | Metode untuk menyimpan perubahan ke database. | Memastikan penghapusan data diterapkan. |
-| rowcount | Atribut untuk mengetahui jumlah baris yang terpengaruh. | Menampilkan jumlah data yang berhasil dihapus. |
-| %s | Placeholder untuk memasukkan nilai ke dalam query. | Membantu mencegah SQL Injection. |
-| Security and Privacy | Aspek keamanan dan privasi dalam pengolahan data. | Mengurangi risiko SQL Injection dan mencegah penghapusan data yang tidak diinginkan. |
+| ORDER BY | Perintah SQL untuk mengurutkan data berdasarkan kolom tertentu. | Mengatur urutan data yang ditampilkan. |
+| ASC | Pengurutan data secara menaik. | Mengurutkan data dari A–Z atau angka terkecil ke terbesar. |
+| DESC | Pengurutan data secara menurun. | Mengurutkan data dari Z–A atau angka terbesar ke terkecil. |
+| SELECT | Perintah untuk mengambil data dari tabel. | Menentukan data yang akan ditampilkan dan diurutkan. |
+| execute() | Metode Python untuk menjalankan perintah SQL. | Menjalankan query ORDER BY. |
+| fetchall() | Metode untuk mengambil seluruh hasil query. | Mengambil semua data yang sudah diurutkan. |
+| Security and Privacy | Aspek keamanan dan privasi dalam pengolahan data. | Memastikan akses data dibatasi sesuai hak pengguna. |
 
-# Hapus Rekaman
+## Example
 
-    Contoh 1 : Menghapus data berdasarkan alamat
+### Code snippet 1:
+
+#### Mengurutkan berdasarkan nama
+
+```python
 import mysql.connector
 
 mydb = mysql.connector.connect(
@@ -35,15 +41,17 @@ mydb = mysql.connector.connect(
 )
 
 mycursor = mydb.cursor()
+mycursor.execute("SELECT * FROM customers ORDER BY name")
 
-sql = "DELETE FROM customers WHERE address = 'Mountain 21'"
-mycursor.execute(sql)
+hasil = mycursor.fetchall()
 
-mydb.commit()
+for data in hasil:
+    print(data)
+```
 
-print(mycursor.rowcount, "record(s) deleted")
+#### Mengurutkan nama secara terbalik
 
-    Contoh 2 : Menghapus data berdasarkan nama
+```python
 import mysql.connector
 
 mydb = mysql.connector.connect(
@@ -54,15 +62,19 @@ mydb = mysql.connector.connect(
 )
 
 mycursor = mydb.cursor()
+mycursor.execute("SELECT * FROM customers ORDER BY name DESC")
 
-sql = "DELETE FROM customers WHERE name = 'John'"
-mycursor.execute(sql)
+hasil = mycursor.fetchall()
 
-mydb.commit()
+for data in hasil:
+    print(data)
+```
 
-print(mycursor.rowcount, "record(s) deleted")
+### Code snippet 2: berdasarkan alamat
 
-    Contoh 3 : Menghapus data dengan kondisi alamat tertentu 
+#### Mengurutkan berdasarkan alamat
+
+```python
 import mysql.connector
 
 mydb = mysql.connector.connect(
@@ -73,15 +85,17 @@ mydb = mysql.connector.connect(
 )
 
 mycursor = mydb.cursor()
+mycursor.execute("SELECT * FROM customers ORDER BY address")
 
-sql = "DELETE FROM customers WHERE address = 'Park Lane 38'"
-mycursor.execute(sql)
+hasil = mycursor.fetchall()
 
-mydb.commit()
+for data in hasil:
+    print(data)
+```
 
-print(mycursor.rowcount, "record(s) deleted")
+#### Mengurutkan alamat secara terbalik
 
-    Contoh 4 : Menghapus data berdasarkan nama lainnya
+```python
 import mysql.connector
 
 mydb = mysql.connector.connect(
@@ -92,15 +106,19 @@ mydb = mysql.connector.connect(
 )
 
 mycursor = mydb.cursor()
+mycursor.execute("SELECT * FROM customers ORDER BY address DESC")
 
-sql = "DELETE FROM customers WHERE name = 'Peter'"
-mycursor.execute(sql)
+hasil = mycursor.fetchall()
 
-mydb.commit()
+for data in hasil:
+    print(data)
+```
 
-print(mycursor.rowcount, "record(s) deleted")
+### Code snippet 3: nama dengan ASC dan DESC
 
-    Contoh 5 : Mednghapus data dan nama sesuai alamat
+#### Mengurutkan berdasarkan nama dengan ASC
+
+```python
 import mysql.connector
 
 mydb = mysql.connector.connect(
@@ -111,21 +129,17 @@ mydb = mysql.connector.connect(
 )
 
 mycursor = mydb.cursor()
+mycursor.execute("SELECT * FROM customers ORDER BY name ASC")
 
-sql = """
-DELETE FROM customers
-WHERE name = 'John' AND address = 'Mountain 21'
-"""
+hasil = mycursor.fetchall()
 
-mycursor.execute(sql)
+for data in hasil:
+    print(data)
+```
 
-mydb.commit()
+#### Menampilkan kolom nama dengan urutan DESC
 
-print(mycursor.rowcount, "record(s) deleted")
-
-# Mencegah SQL Injection
-
-    Contoh 1 : Menghapus data berdasarkan alamat
+```python
 import mysql.connector
 
 mydb = mysql.connector.connect(
@@ -136,17 +150,19 @@ mydb = mysql.connector.connect(
 )
 
 mycursor = mydb.cursor()
+mycursor.execute("SELECT name FROM customers ORDER BY name DESC")
 
-sql = "DELETE FROM customers WHERE address = %s"
-adr = ("Yellow Garden 2",)
+hasil = mycursor.fetchall()
 
-mycursor.execute(sql, adr)
+for data in hasil:
+    print(data)
+```
 
-mydb.commit()
+### Code snippet 4: alamat dengan ASC dan DESC
 
-print(mycursor.rowcount, "record(s) deleted")
+#### Mengurutkan berdasarkan alamat dengan ASC
 
-    Contoh 2 : Menghapus data berdasasrkan nama
+```python
 import mysql.connector
 
 mydb = mysql.connector.connect(
@@ -157,17 +173,17 @@ mydb = mysql.connector.connect(
 )
 
 mycursor = mydb.cursor()
+mycursor.execute("SELECT * FROM customers ORDER BY address ASC")
 
-sql = "DELETE FROM customers WHERE name = %s"
-nama = ("John",)
+hasil = mycursor.fetchall()
 
-mycursor.execute(sql, nama)
+for data in hasil:
+    print(data)
+```
 
-mydb.commit()
+#### Menampilkan kolom alamat dengan urutan DESC
 
-print(mycursor.rowcount, "record(s) deleted")
-
-    Contoh 3 : DMenghapus data berdasarkan data lainnya
+```python
 import mysql.connector
 
 mydb = mysql.connector.connect(
@@ -178,17 +194,19 @@ mydb = mysql.connector.connect(
 )
 
 mycursor = mydb.cursor()
+mycursor.execute("SELECT address FROM customers ORDER BY address DESC")
 
-sql = "DELETE FROM customers WHERE address = %s"
-alamat = ("Park Lane 38",)
+hasil = mycursor.fetchall()
 
-mycursor.execute(sql, alamat)
+for data in hasil:
+    print(data)
+```
 
-mydb.commit()
+### Code snippet 5: berdasarkan nama dan alamat
 
-print(mycursor.rowcount, "record(s) deleted")
+#### Mengurutkan berdasarkan nama dan alamat
 
-    Contoh 4 : Menghapus data berdasarkan nama dan alamat
+```python
 import mysql.connector
 
 mydb = mysql.connector.connect(
@@ -199,17 +217,19 @@ mydb = mysql.connector.connect(
 )
 
 mycursor = mydb.cursor()
+mycursor.execute(
+    "SELECT * FROM customers ORDER BY name, address"
+)
 
-sql = "DELETE FROM customers WHERE name = %s AND address = %s"
-data = ("John", "Mountain 21")
+hasil = mycursor.fetchall()
 
-mycursor.execute(sql, data)
+for data in hasil:
+    print(data)
+```
 
-mydb.commit()
+#### Mengurutkan berdasarkan nama dan alamat secara menurun
 
-print(mycursor.rowcount, "record(s) deleted")
-
-    Contoh 5 : Menghapus data berdasarkan alamat menggunakan input
+```python
 import mysql.connector
 
 mydb = mysql.connector.connect(
@@ -220,20 +240,54 @@ mydb = mysql.connector.connect(
 )
 
 mycursor = mydb.cursor()
+mycursor.execute(
+    "SELECT * FROM customers ORDER BY name DESC, address DESC"
+)
 
-alamat = input("Masukkan alamat: ")
+hasil = mycursor.fetchall()
 
-sql = "DELETE FROM customers WHERE address = %s"
+for data in hasil:
+    print(data)
+```
 
-mycursor.execute(sql, (alamat,))
+## Security and Privacy
 
-mydb.commit()
+- Jangan menyimpan password database langsung di dalam kode yang dibagikan. Gunakan variabel lingkungan atau file konfigurasi terpisah.
+- Berikan pengguna database hak akses seperlunya, misalnya hanya SELECT untuk membaca data.
+- Nama kolom dan arah urutan tidak dapat diisi melalui parameter (%s). Jika berasal dari input pengguna, cocokkan dengan daftar pilihan yang diizinkan:
 
-print(mycursor.rowcount, "record(s) deleted")
+```python
+kolom_diizinkan = {"name", "address"}
+if kolom in kolom_diizinkan:
+    mycursor.execute(f"SELECT * FROM customers ORDER BY {kolom}")
+```
 
-# Technical Summary
-Perintah DELETE FROM digunakan untuk menghapus data dari tabel MySQL berdasarkan kondisi tertentu. Dalam Python, perintah dijalankan menggunakan execute() dan perubahan disimpan menggunakan commit(). Atribut rowcount dapat digunakan untuk mengetahui jumlah data yang terhapus. Penggunaan placeholder %s membantu melindungi query dari SQL Injection.
-# Compatibility
-Perintah DELETE FROM dapat digunakan melalui Python dengan bantuan MySQL Connector. Perintah ini kompatibel dengan database MySQL dan dapat digabungkan dengan klausa WHERE untuk menentukan data yang ingin dihapus. Placeholder %s juga didukung oleh MySQL Connector untuk pengolahan nilai query secara lebih aman.
-# References
-https://www.w3schools.com/python/python_mysql_delete.asp
+- Tampilkan hanya kolom yang diperlukan, terutama jika tabel berisi data pribadi.
+
+## Technical Summary
+
+Perintah ORDER BY digunakan untuk mengurutkan hasil query MySQL berdasarkan kolom tertentu. Pengurutan dapat menggunakan ASC untuk urutan menaik dan DESC untuk urutan menurun. Dalam Python, perintah dijalankan menggunakan execute() dan hasilnya dapat diambil dengan fetchall().
+
+## Spesifications
+
+- Bahasa pemrograman: Python 3
+- Database: MySQL
+- Pustaka: MySQL Connector/Python (`pip install mysql-connector-python`)
+- Kebutuhan: server MySQL aktif, database `mydatabase`, dan tabel `customers` dengan kolom `name` dan `address`
+- Sintaks dasar: `SELECT kolom FROM nama_tabel ORDER BY kolom ASC|DESC;`
+
+## Compability
+
+| Teknologi | Kompatibilitas | Keterangan |
+|---|---|---|
+| Python | Didukung | Melalui MySQL Connector/Python. |
+| Tipe data MySQL | Didukung | Antara lain teks, angka, dan tanggal. |
+| SELECT dan WHERE | Didukung | ORDER BY ditulis setelah WHERE. |
+| SQLite | Didukung dengan penyesuaian | Klausa ORDER BY serupa, tetapi koneksinya menggunakan modul sqlite3. |
+| PostgreSQL | Didukung dengan penyesuaian | Klausa ORDER BY serupa, tetapi memerlukan driver lain. |
+
+## Reference
+
+- Oracle. (n.d.). *MySQL Connector/Python developer guide*. https://dev.mysql.com/doc/connector-python/en/
+- Oracle. (n.d.). *SELECT statement*. MySQL. https://dev.mysql.com/doc/refman/8.4/en/select.html
+- W3Schools. (n.d.). *Python MySQL order by*. https://www.w3schools.com/python/python_mysql_orderby.asp
