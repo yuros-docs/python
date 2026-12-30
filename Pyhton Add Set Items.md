@@ -1,6 +1,6 @@
 ---
 date: 2026-12-28 17:40:00 +0700
-title: atambahkan item set
+title: tambahkan item set
 group: python sets
 sorts: 70
 terms: programming
