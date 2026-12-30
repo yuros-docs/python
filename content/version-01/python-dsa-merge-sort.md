@@ -271,10 +271,20 @@ Merge Sort menggunakan dua fungsi utama, yaitu mergeSort() dan merge().
 
 ## Compability
 
-Dapat digunakan pada Python yang mendukung fungsi, list, perulangan while, kondisi if, pemotongan list (slicing), dan pemanggilan fungsi secara rekursif.
+| Teknologi / Komponen | Hubungan dengan Merge Sort | Keterangan |
+|---|---|---|
+| Python | Bahasa pemrograman | Digunakan untuk menerapkan algoritma Merge Sort. |
+| Python List | Struktur data | Menyimpan kumpulan elemen yang akan dibagi dan diurutkan. |
+| len() | Fungsi bawaan python | Digunakan untuk mengetahui jumlah elemen dalam list dan menentukan kondisi berhenti rekursi. |
+| List Slicing | Operasi list | Digunakan untuk membagi list menjadi bagian kiri dan kanan menggunakan arr[:mid] dan arr[mid:]. |
+| mergesort() | Fungsi rekursi | Membagi list menjadi bagian lebih kecil dan mengurutkan setiap bagian. |
+| merge() | Fungsi penggabungan | Menggabungkan dua list yang sudah terurut menjadi satu list terurut. |
+| append() | Metode list | Menambahkan elemen ke dalam list hasil penggabungan. |
+| extend() | Metode list | Menambahkan seluruh elemen yang tersisa dari list kiri atau kanan ke list hasil. |
+| while dan if | Struktur kontrol | Digunakan untuk membandingkan elemen dan menentukan urutan penggabungan. |
+| Recursion | Teknik pemrograman | Memungkinkan proses pembagian dan pengurutan dilakukan berulang hingga mencapai kondisi dasar. |
 
 ## Reference
 
-1. W3Schools - Merge Sort with Python
-   https://www.w3schools.com/python/python_dsa_mergesort.asp
+- W3Schools. (n.d.). Merge sort with Python. https://www.w3schools.com/python/python_dsa_mergesort.asp
    
