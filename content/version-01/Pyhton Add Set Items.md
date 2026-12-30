@@ -28,7 +28,7 @@ thisset.add("orange")
 print(thisset)
 ```
 
-**Example 1.1**
+**Example 1.1** 
 
 ```python
 angka = {1, 2}
