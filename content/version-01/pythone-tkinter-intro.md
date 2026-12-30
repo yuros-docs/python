@@ -2,7 +2,7 @@
 date: 2026-12-28T14:13:00+07:00
 title: tkinter intro
 group: python
-sorts: 1
+sorts: 69
 terms: programing
 owner: Nadiya Noviana Lestari
 description: pengenala tkinter
