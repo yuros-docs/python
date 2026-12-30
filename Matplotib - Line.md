@@ -1,30 +1,30 @@
 ---
 date: 2026-12-30T18:04:00+07:00
 title: "Matplotlib Line"
-group: "matplotlib"
+group: "Python"
 sorts: 450
 terms: "programing"
 owner: Ahmad Faqih
-description: "How to change line style, color, and width, and draw multiple lines with Matplotlib"
+description: "Cara mengubah gaya, warna, dan tebal garis, serta menggambar beberapa garis dengan Matplotlib"
 ---
 
 ## General
 
-Matplotlib is a Python plotting library. `plt.plot()` connects data points with a line, and keyword arguments control how that line looks. This document covers line style, color, width, and drawing several lines in one chart.
+Matplotlib adalah pustaka Python untuk membuat grafik. `plt.plot()` menghubungkan titik data dengan garis, dan argumen kata kunci mengatur tampilan garis tersebut. Dokumen ini membahas gaya garis, warna, tebal, dan cara menggambar beberapa garis dalam satu grafik.
 
-If you pass only y values, Matplotlib uses their positions (0, 1, 2, ...) as x values.
+Jika hanya nilai y yang diberikan, Matplotlib memakai posisinya (0, 1, 2, ...) sebagai nilai x.
 
 ## Attribute
 
-| Attribute | Short form | Value | Default |
+| Atribut | Bentuk singkat | Nilai | Bawaan |
 |---|---|---|---|
-| `linestyle` | `ls` | Style name or symbol (see below) | `'solid'` |
-| `color` | `c` | Color name, short code, or hex code | Next color in the color cycle |
-| `linewidth` | `lw` | Number, in points | `1.5` |
+| `linestyle` | `ls` | Nama atau simbol gaya (lihat di bawah) | `'solid'` |
+| `color` | `c` | Nama warna, kode singkat, atau kode hex | Warna berikutnya dalam siklus warna |
+| `linewidth` | `lw` | Angka, dalam point | `1.5` |
 
-Line styles:
+Gaya garis:
 
-| Name | Symbol |
+| Nama | Simbol |
 |---|---|
 | `'solid'` | `'-'` |
 | `'dotted'` | `':'` |
@@ -34,9 +34,9 @@ Line styles:
 
 ## Example
 
-Each snippet runs on its own.
+Setiap potongan kode dapat dijalankan sendiri.
 
-###  Code snippet 1: line style
+###  Potongan kode 1: gaya garis
 
 ```python
 import matplotlib.pyplot as plt
@@ -48,7 +48,7 @@ plt.plot(ypoints, linestyle='dotted')
 plt.show()
 ```
 
-###  Code snippet 2: short syntax
+###  Potongan kode 2: penulisan singkat
 
 ```python
 import matplotlib.pyplot as plt
@@ -60,7 +60,7 @@ plt.plot(ypoints, ls='--')
 plt.show()
 ```
 
-###  Code snippet 3: line color
+###  Potongan kode 3: warna garis
 
 ```python
 import matplotlib.pyplot as plt
@@ -68,13 +68,13 @@ import numpy as np
 
 ypoints = np.array([3, 8, 1, 10])
 
-plt.plot(ypoints, color='r')            # short code
-plt.plot(ypoints + 1, c='#4CAF50')      # hex code
-plt.plot(ypoints + 2, c='hotpink')      # color name
+plt.plot(ypoints, color='r')            # kode singkat
+plt.plot(ypoints + 1, c='#4CAF50')      # kode hex
+plt.plot(ypoints + 2, c='hotpink')      # nama warna
 plt.show()
 ```
 
-###  Code snippet 4: line width
+###  Potongan kode 4: tebal garis
 
 ```python
 import matplotlib.pyplot as plt
@@ -86,7 +86,7 @@ plt.plot(ypoints, linewidth=20.5)
 plt.show()
 ```
 
-###  Code snippet 5: multiple lines
+###  Potongan kode 5: beberapa garis
 
 ```python
 import matplotlib.pyplot as plt
@@ -96,49 +96,49 @@ x = np.array([0, 1, 2, 3])
 y1 = np.array([3, 8, 1, 10])
 y2 = np.array([6, 2, 7, 11])
 
-plt.plot(x, y1, label='Series 1')
-plt.plot(x, y2, label='Series 2')
+plt.plot(x, y1, label='Data 1')
+plt.plot(x, y2, label='Data 2')
 plt.legend()
 plt.show()
 
-# Same two lines in a single call (without labels):
+# Dua garis yang sama dalam satu pemanggilan (tanpa label):
 # plt.plot(x, y1, x, y2)
 ```
 
 ## Security and Privacy
 
-- Charts can expose personal or confidential data. Remove or aggregate it before sharing an image.
-- Do not unpickle saved figure objects from untrusted sources, because Python's `pickle` can execute arbitrary code.
-- Install packages from trusted sources such as PyPI, and keep them updated.
+- Grafik dapat memperlihatkan data pribadi atau rahasia. Hapus atau agregasikan sebelum gambar dibagikan.
+- Jangan melakukan unpickle pada objek figure dari sumber yang tidak tepercaya, karena `pickle` di Python dapat menjalankan kode sembarang.
+- Pasang paket dari sumber tepercaya seperti PyPI dan selalu perbarui.
 
 ## Technical Summary
 
-- Each call to `plt.plot()` adds one or more `Line2D` objects to the current axes.
-- When one call draws several lines, its keyword arguments apply to all of them.
-- `plt.show()` displays the figure. Use `plt.savefig('chart.png')` before it to save the chart to a file.
-- Pass `linewidth` as a number (`20.5`), not as text (`'20.5'`).
+- Setiap pemanggilan `plt.plot()` menambahkan satu atau lebih objek `Line2D` ke axes yang sedang aktif.
+- Jika satu pemanggilan menggambar beberapa garis, argumen kata kuncinya berlaku untuk semua garis.
+- `plt.show()` menampilkan figure. Panggil `plt.savefig('chart.png')` sebelumnya untuk menyimpan grafik ke file.
+- Berikan `linewidth` sebagai angka (`20.5`), bukan teks (`'20.5'`).
 
 ## Specifications
 
-| Item | Detail |
+| Item | Keterangan |
 |---|---|
-| Language | Python 3.11 or later (for Matplotlib 3.11) |
-| Library | Matplotlib 3.11 |
-| Main module | `matplotlib.pyplot` |
-| Data support | Python lists and NumPy arrays |
-| Output formats | Includes PNG, PDF, and SVG |
+| Bahasa | Python 3.11 atau lebih baru (untuk Matplotlib 3.11) |
+| Pustaka | Matplotlib 3.11 |
+| Modul utama | `matplotlib.pyplot` |
+| Dukungan data | List Python dan array NumPy |
+| Format keluaran | Antara lain PNG, PDF, dan SVG |
 
 ## Compatibility
 
-| Technology | Compatibility | Note |
+| Teknologi | Kompatibilitas | Catatan |
 |---|---|---|
-| NumPy | Yes | Arrays can be plotted directly |
-| pandas | Yes | `Series` and `DataFrame` columns can be plotted |
-| Jupyter Notebook | Yes | Charts appear inside the notebook |
-| Windows, macOS, Linux | Yes | Interactive windows need a GUI backend |
-| Server without a display | Yes | Use the `Agg` backend and save to a file |
+| NumPy | Ya | Array dapat diplot langsung |
+| pandas | Ya | Kolom `Series` dan `DataFrame` dapat diplot |
+| Jupyter Notebook | Ya | Grafik tampil di dalam notebook |
+| Windows, macOS, Linux | Ya | Jendela interaktif memerlukan backend GUI |
+| Server tanpa layar | Ya | Gunakan backend `Agg` dan simpan ke file |
 
 ## Reference
 
-- Matplotlib Development Team. (n.d.). *matplotlib.pyplot.plot*. Matplotlib. Retrieved December 30, 2026, from https://matplotlib.org/stable/api/_as_gen/matplotlib.pyplot.plot.html
-- W3Schools. (n.d.). *Matplotlib line*. Retrieved December 30, 2026, from https://www.w3schools.com/python/matplotlib_line.asp
+- Matplotlib Development Team. (t.t.). *matplotlib.pyplot.plot*. Matplotlib. Diakses 30 Desember 2026, dari https://matplotlib.org/stable/api/_as_gen/matplotlib.pyplot.plot.html
+- W3Schools. (t.t.). *Matplotlib line*. Diakses 30 Desember 2026, dari https://www.w3schools.com/python/matplotlib_line.asp
