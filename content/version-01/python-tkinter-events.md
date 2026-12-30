@@ -1,5 +1,5 @@
 ---
-date: 2026-12-28 00:19:00 +0700
+date: 2026-12-28T00:19:00+07:00
 title: tkinter events
 group: python
 sorts: 74
