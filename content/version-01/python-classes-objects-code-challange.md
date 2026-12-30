@@ -163,7 +163,14 @@ program ini berjalan Optimal
 ## Spesifications
 none
 ## Compability
-Pembuatan class, metode `__init__()`, dan pemanggilan metode pada object merupakan fitur inti yang didukung di seluruh versi Python 3, serta tersedia pada Python 2 yang sudah tidak didukung secara resmi. Contoh pada bagian `Example` menggunakan `f-string`, sehingga memerlukan Python 3.6 ke atas agar seluruh kode dapat berjalan tanpa error. Kode ini dapat dijalankan di Windows, macOS, dan Linux sesuai interpreter Python yang terpasang.
+| Teknologi / Versi | Dukungan `class`, `__init__()` & Metode | Dukungan `f-string` | Keterangan |
+| :--- | :---: | :---: | :--- |
+| Python 3.6 ke atas | Ya | Ya | Pembuatan class, metode `__init__()`, pemanggilan metode, kode penyelesaian tantangan, serta seluruh contoh pada bagian `Example` berjalan tanpa error. |
+| Python 3.0 – 3.5 | Ya | Tidak | Fitur class, `__init__()`, dan metode didukung penuh sehingga kode penyelesaian tantangan berjalan normal, tetapi `code snipet` 1–5 memakai `f-string` sehingga perlu diubah ke `.format()` agar tidak menghasilkan *SyntaxError*. |
+| Python 2 (tidak lagi didukung resmi) | Ya | Tidak | Fitur class, `__init__()`, dan metode sudah tersedia (disarankan mewarisi `object` untuk perilaku *new-style class*), namun `f-string` belum tersedia dan versi ini sudah tidak lagi didukung resmi. |
+| Sistem Operasi (Windows, macOS, Linux) | Ya | Ya | Bergantung pada versi interpreter Python lokal yang terpasang, atau dapat dijalankan langsung melalui editor interaktif di browser. |
+| Framework & Library Python (Django, Flask, Pandas, NumPy) | Ya | Ya | Merupakan fitur inti Python, sehingga dapat digunakan bersama pustaka lain pada versi Python yang sesuai. |
+
 ## Reference
 
-- https://www.w3schools.com/python/python_challenges_classes.asp
+W3Schools. (n.d.). *Python classes/objects code challenge*. https://www.w3schools.com/python/python_challenges_classes.asp
