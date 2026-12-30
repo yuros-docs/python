@@ -2,16 +2,16 @@
 date: 2026-12-29
 title: "python-dsa-Counting Sort"
 group: "DSA"
-sorts: 
+sorts: 250
 terms: "Python Documentation"
 owner: Tiara Nurul Ajri
-description: "Python DSA -Counting Sort- Translation"
+description: "Python DSA -Counting Sort-Translation"
 ---
 
 ## General
 
 
-### Sebuah Algoritma Counting Sort Menyusun/Mensortir Sebuah SArray Dengan Menghitung Berapa Kali Setiap Data muncul.
+    Sebuah Algoritma Counting Sort Menyusun/Mensortir Sebuah Array Dengan Menghitung Berapa Kali Setiap Data muncul.
 Counting Sort Tidak Membandingkan Berbagai data Seperti Algoritma Sorting Sebelumnya Yang Telah Kita Lihat, Dan Hanya Bekerja Di Integer Non-Negatif.
 Lebih Jauhnya, Counting Sort Itu Cepat Saat Jangkauan Data Memungkinkan (K) Itu Lebih Kecil Daripada Jumlah Data  (N).
 Bagaimana Cara Bekerjanya: 
@@ -20,15 +20,17 @@ Bagaimana Cara Bekerjanya:
 3. Untuk Setiap Data, Dihitung Dengan Menambahkan Data Pada Indeks Yang Bersesuaian Di Dalam Array Penghitung.
 4. Setelah Menghitung Semua Data, Array Penghitung Ditelusuri Untuk Menyusun Array Yang Telah terurut.
 5. Untuk Setiap jumlah Dalam Penghitung, Buat Elemen Sebanyak Jumlah Tersebut Dengan Data Yang Sesuai Dengan Indeks Pada Array Penghitung.
-    ### Syarat-Syarat Untuk Counting Sort
-Inilah Alasan Kenpaa Counting Sort Dibilang Hanya Berjalan Untuk Cakupan Terbatas Dari Data Integer Non-Negatif.
+
+     Syarat-Syarat Untuk Counting Sort
+Inilah Alasan Kenapa Counting Sort Dibilang Hanya Berjalan Untuk Cakupan Terbatas Dari Data Integer Non-Negatif.
 - Data Integer: Counting Sort Mengandalkan Kemunculan Perhitungan Dari Data Tertentu, Jadi Mereka Harus Berbentuk Integer. Dengan Integer, Setiap Data Cocok Dengan Indeks ( Untuk Data non negatif), Dan Terdapat Sejumlah Data Berbeda Yang Terbatas, Sehingga Banyaknya Kemungkinan Data Yang Berbeda (k) Itu Tidak Terlalu Besar Dibandingkan Dengan Jumlah Data n.
-- Nilai Non Negatif: Counting Sort Itu Biasanya Diimplementasikan Dengan Membuat Sebuah Array Untuk Dihitung. Saat Sebuah Algoritma Berjalan Melalui Sebuah Data Untuk Disortir, Data x Itu Dihitung Dengan Meningkatkan Sebuah Array Data Yang Terhitung Di Indeks X. Jika Kita Mencoba Menyortir Data Negatif, Kita Dapat Meendapatkan Masalah Dalam Menyortir Data -3, Karena Indeks -3 Akan Ada Di Luar Array Yang Dihitung.
+- Nilai Non Negatif: Counting Sort Itu Biasanya Diimplementasikan Dengan Membuat Sebuah Array Untuk Dihitung. Saat Sebuah Algoritma Berjalan Melalui Sebuah Data Untuk Disortir, Data x Itu Dihitung Dengan Meningkatkan Sebuah Array Data Yang Terhitung Di Indeks X. Jika Kita Mencoba Menyortir Data Negatif, Kita Dapat Mendapatkan Masalah Dalam Menyortir Data -3, Karena Indeks -3 Akan Ada Di Luar Array Yang Dihitung.
 - Cakupan Data Terbatas: Jika Jumlah Kemungkinan Data Berbada Akan Diurutkan (k) Lebih Besar Daripada Julah Nilai Yang Akan Diurutkan (n), Maka Array Perhitungan Yang Diperlukan Untuk Proses Pengurutan Akan Lebih Besar Daripada Array Asli Yang Akan Diurutkan, Sehingga Algoritma Tersebut Menjadi Tidak Efektif.
-    ### Cara Kerja Manual 
+
+     Cara Kerja Manual 
 Langkah 1: Kita Mulai Dengan Sebuah Array Yang Belum Tersortir
 myArray = [ 2, 3, 0, 2, 3, 2]
-Langkah 2: Kita Buat Array Lain Untuk Menhitung Berapa Banyak Setiap Data Di Sana. Array Ini Punya 4 Elemn, untuk Menyimpan Data 0 Sampai 3.
+Langkah 2: Kita Buat Array Lain Untuk Menghitung Berapa Banyak Setiap Data Di Sana. Array Ini Punya 4 Elemn, untuk Menyimpan Data 0 Sampai 3.
 myArray = [ 2, 3, 0, 2, 3, 2]
 countArray = [ 0, 0, 0, 0]
 Langkah 3: Sekarang Ayo Hitung, Elemen Pertama Adalah 2, Jadi Kita Harus Menambahkan Nilai Pada Elemen Array Penghitung Di Indeks 2.
@@ -81,16 +83,15 @@ def countingSort(arr):
       count[i] -= 1
 
   return arr
-
 mylist = [4, 2, 2, 6, 3, 3, 1, 6, 5, 2, 3]
 mysortedlist = countingSort(mylist)
 print(mysortedlist)
 ```
-### Kompleksitas Waktu Counting Sort
+    Kompleksitas Waktu Counting Sort
 Seberapa Cepat Algoritma Counting Sort Berjalan Bergantung Pada Cakupan Kemungkinan Data k Dan Jumlah Data-Data n
 Umumnya, Kompleksitas Waktu Untuk Counting Sort Adalah  O(n+k).
-Di Skenario Terbaik, Cakupan Kemungkinan Data Berbeda k Itu Sangat Kecil Dibandingkan Dengan Jumlah Data n Dan Counting Sort Memiliki Kopleksitas  Waktu O(n).
-Tetapi Di Skenario Terburuk, Sebuah Cakupan Kemungkinan Data-Data k Itu Sangat Besar Dibandingkan Dengan Jumlah Data-Data Dan Counting Sort Dapat memiliki Kompleksitas Waktu O(N2) Atau Lebih Buruk.
+Di Skenario Terbaik, Cakupan Kemungkinan Data Berbeda k Itu Sangat Kecil Dibandingkan Dengan Jumlah Data n Dan Counting Sort Memiliki Kompleksitas  Waktu O(n).
+Tetapi Di Skenario Terburuk, Sebuah Cakupan Kemungkinan Data-Data k Itu Sangat Besar Dibandingkan Dengan Jumlah Data-Data Dan Counting Sort Dapat memiliki Kompleksitas Waktu O(N^2) Atau Lebih Buruk.
 Sebagaimana Kurva Yang Dapat Dilihat, Penting Untuk Mempertimbangkan Rentang Nilai Dibandingkan Dengan Jumlah Nilai Yang Akan Diurutkan Sebelum Memilih Counting Sort Sebagai Algoritma Anda. Selain Itu, Seperti Yang Telah Disebutkan Di Bagian Atas Halaman, Perlu Diingat Bahwa Counting Sort Hanya Dapat Digunakan Untuk Nilai Bilangan Bulat Non-Negatif.
 
 Seperti Yang Telah Disampaikan Sebelumnya: Jika Nilai Angka-Angka Yang Akan Diurutkan Sangat Bervariasi (Nilai *K* Besar), Sementara Jumlah Angka Yang Akan Diurutkan Sedikit (Nilai *N* Kecil), Maka Algoritma Counting Sort Menjadi Tidak Efektif.
@@ -103,10 +104,10 @@ Jika Nilai *N* Dan *K* Disimpan Tetap, Maka Skenario "Acak" (*Random*), "Menurun
 Komponen | Keterangan |
 |:--- |:--- |
 |num = arr.pop(0) | mengambil elemen paling depan lalu menggeser seluruh sisa elemen di belakangnya ke kiri|
-|for i in range(len(count))| loop yang mengecek setiap angka dari 0 sampai 6.
+|for i in range(len(count))| loop yang mengecek setiap angka dari 0 sampai 6 |
 ## Example
-###  code snipet 1
-Pencarian Basic
+###  code snippet 1
+Counting Sort Dasar
 ```python
 def counting_sort_stable(arr):
     max_val = max(arr)
@@ -115,12 +116,10 @@ def counting_sort_stable(arr):
 
     for num in arr:
         count[num] += 1
-
-    # Ubah count menjadi posisi indeks kumulatif
+  
     for i in range(1, len(count)):
         count[i] += count[i - 1]
 
-    # Susun dari belakang agar stabil
     for num in reversed(arr):
         output[count[num] - 1] = num
         count[num] -= 1
@@ -131,7 +130,7 @@ print(counting_sort_stable([4, 2, 2, 6, 3, 1]))
 # Output: [1, 2, 2, 3, 4, 6]
 
 ```
-###  code snipet 2
+###  code snippet 2
 
 ```python
 def counting_sort_string(teks):
@@ -148,7 +147,7 @@ print(counting_sort_string("algoritma"))
 # Output: aagilmort
 
 ```
-###  code snipet 3
+###  code snippet 3
 ```python
 def counting_sort_siswa(data_siswa, max_nilai=100):
     wadah = [[] for _ in range(max_nilai + 1)]
@@ -170,9 +169,9 @@ print(counting_sort_siswa(siswa))
 # Output: [{'nama': 'Budi', 'nilai': 85}, {'nama': 'Cici', 'nilai': 85}, {'nama': 'Ani', 'nilai': 95}]
 
 ```
-###  code snipet 4
+###  code snippet 4
 
-```Python
+```python
 from collections import Counter
 
 def counting_sort_counter(arr):
@@ -186,10 +185,9 @@ def counting_sort_counter(arr):
 
 print(counting_sort_counter([4, 2, 2, 6, 3, 3, 1]))
 # Output: [1, 2, 2, 3, 3, 4, 6]
-
 ```
-###  code snipet 5
-```Python
+###  code snippet 5
+```python
 def counting_sort_trace(arr):
     count = [0] * (max(arr) + 1)
     for num in arr:
