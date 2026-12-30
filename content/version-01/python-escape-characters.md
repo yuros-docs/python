@@ -1,5 +1,5 @@
 ---
-date: 2026-12-28
+date: 2026-12-30T14:45:00+07:00
 title: "Python Escape Characters"
 group: "Python"
 sorts: 28
@@ -64,4 +64,4 @@ print(txt)
 | Baris baru & Tab (`\n`, `\t`) | Didukung | Didukung | Didukung |
 
 ## Reference
-- W3Schools - [Python Escape Characters](https://www.w3schools.com/python/python_strings_escape.asp)
+- W3Schools. (n.d.). Python - Escape characters.https://www.w3schools.com/python/python_strings_escape.asp
