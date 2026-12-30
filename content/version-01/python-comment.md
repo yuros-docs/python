@@ -17,16 +17,20 @@ description: "Berisikan tentang penjelasan comment di dalam python"
 ## Example
 
 ###  code snipet 1
+```python
    print(saya) # Ini komen untuk menjelaskan
+```
 ###  code snipet 2
+```python
     x = 1 
     y = 2
     z = 3
     print(x)
     print(y)
     prinz(z)  # Jelaskan dengan komen
-
+```
 ###  code snipet 3
+```python
     """
     Jelaskan dengan komen disini
     """
@@ -34,21 +38,24 @@ description: "Berisikan tentang penjelasan comment di dalam python"
     y = 'Semangat' 
     print (x)
     print (y) 
-
+```
 
 ###  code snipet 4
+```python
     """
     Jelaskan dengan komen disini
     """
     x = 4
     x = "Sally" # Bisa jelaskan arti x dengan komen ini
-    print(x)  
+    print(x) 
+```
 ###  code snipet 5
+```python
     x = 4
     X = "Sally" # Jelaskan dengan rinci alur program tersebut dengan komen ini
     print(x)
     print(X)
-
+```
 ## Security and Privacy
 None
 
@@ -57,12 +64,12 @@ Optimal
 
 
 ## Spesifications
-
 None
 
 ## Compability
-
-None
+| Komponen | Status Kompatibilitas | Catatan |
+|---|---|---|
+|Python| None| None |
 
 ## Reference
 
