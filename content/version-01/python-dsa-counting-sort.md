@@ -175,10 +175,19 @@ Counting Sort menggunakan fungsi countingSort(arr) untuk mengurutkan daftar.
 
 ## Compability
 
-Dapat digunakan pada Python yang mendukung list, fungsi, perulangan while dan for, serta metode list seperti pop() dan append().
+| Teknologi / Komponen | Hubungan dengan Counting Sort | Keterangan |
+|---|---|---|
+| Python | Bahasa pemrograman | Digunakan untuk menerapkan algoritma Selection Sort. |
+| Python List | Struktur data | Menyimpan kumpulan elemen yang akan diurutkan. |
+| max() | Fungsi bawaan python | Digunakan untuk menemukan nilai terbesar sebagai dasar menentukan ukuran counting array. |
+| len() | Fungsi bawaan python | Digunakan untuk mengetahui jumlah elemen dalam list. |
+| range() | Fungsi bawaan python | Menghasilkan urutan indeks untuk menelusuri counting array. |
+| append() | Metode list | Menambahkan kembali nilai ke daftar berdasarkan hasil perhitungan. |
+| pop() | Metode list | Menghapus dan mengambil elemen dari daftar yang akan diurutkan. |
+| while dan for | Struktur perulangan | Digunakan untuk menghitung frekuensi kemunculan nilai dan membentuk kembali daftar terurut. |
+| Counting Array | Struktur data tambahan | Menyimpan jumlah kemunculan setiap nilai berdasarkan indeksnya. |
 
 ## Reference
 
-1. W3Schools - Counting Sort with Python
-   https://www.w3schools.com/python/python_dsa_countingsort.asp
+- W3Schools. (n.d.). Counting sort with Python. https://www.w3schools.com/python/python_dsa_countingsort.asp
    
