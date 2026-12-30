@@ -1,17 +1,17 @@
 ---
 date: 2026-12-28 13:46:00 +0700
-title: Perulangan Tuple
-group: Tuple Python
+title: perulangan tuple
+group: tuple python
 sorts: 63
 terms: programming
-owner: Tiara Sasa Sabilah
-description: Membahas cara melakukan perulangan pada tuple di Python
+owner: tiara sasa sabilah
+description: membahas cara melakukan perulangan pada tuple di python
 ---
-# General
-## Loop Tuples
+## General
+**Loop Tuples**  
 Loop atau perulangan dipakai untuk mengambil item tuple satu per satu. Caranya bisa pakai `for`, nomor indeks, atau `while`.
 
-# Attributes
+## Attributes
 | Fungsi/Perintah | Pengertian |
 |---|---|
 | `for` | Mengulang untuk setiap item |
@@ -19,8 +19,8 @@ Loop atau perulangan dipakai untuk mengambil item tuple satu per satu. Caranya b
 | `range()` | Membuat deretan angka |
 | `len()` | Menghitung jumlah item |
 
-# Examples
-## Examples 1: Loop dengan for  
+## Examples
+**Examples 1: Loop dengan for**  
 thistuple = ("apple", "banana", "cherry")  
 for x in thistuple:  
     print(x)
@@ -127,17 +127,17 @@ while i < len(warna):
     print(warna[i])  
     i += 2  
 
-# Security and Privacy
+## Security and Privacy
 Tidak ada dampak khusus. Berhati-hati jika menampilkan data pribadi lewat perulangan.
 
-# Technical Summary
+## Technical Summary
 Membaca semua item tuple memiliki kompleksitas waktu O(n).
 
-# Specifications
+## Specifications
 Tuple adalah *iterable*, jadi bisa langsung dipakai di perulangan `for`.
 
-# Compatibility
+## Compatibility
 Semua contoh bisa dijalankan di Python 3.
 
-# References
+## References
 W3Schools: https://www.w3schools.com/python/python_tuples_loop.asp 
