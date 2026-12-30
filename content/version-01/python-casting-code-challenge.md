@@ -1,5 +1,5 @@
 ---
-date: 2026-12-28
+date: 2026-12-30T13:50:00+07:00
 title: "Python Casting - Code Challenge"
 group: "Python"
 sorts: 23
@@ -63,4 +63,4 @@ print("Skor akhir: " + str(skor))
 | `float(35)` | `35.0` | `35` | `(float) 35` | Otomatis ditambah `.0` di belakangnya |
 
 ## Reference
-- W3Schools - [Python Casting](https://www.w3schools.com/python/python_casting.asp)
+- W3Schools. (n.d.). Python casting. https://www.w3schools.com/python/python_casting.asp
