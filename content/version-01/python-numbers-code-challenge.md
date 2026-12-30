@@ -1,5 +1,5 @@
 ---
-date: 2026-12-28
+date: 2026-12-30T13:48:00+07:00
 title: "Python Numbers - Code Challenge"
 group: "Python"
 sorts: 21
@@ -70,5 +70,5 @@ print(desimal)
 | `z = 2 + 3j` | `complex` | Nggak didukung | Nggak didukung | Fitur matematika bawaan Python |
 
 ## Reference
-- W3Schools - [Python Numbers](https://www.w3schools.com/python/python_numbers.asp)
+W3Schools. (n.d.). Python numbers. https://www.w3schools.com/python/python_numbers.asp
 
