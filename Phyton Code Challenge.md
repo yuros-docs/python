@@ -1,17 +1,17 @@
 ---
 date: 2026-12-28 12:45:00 +0700
-title: Tantangan Kode Tuple
-group: Tuple Python
+title: tantangan kode tuple
+group: tuple python
 sorts: 67
 terms: programming
-owner: Tiara Sasa Sabilah
-description: Tantangan menulis kode tentang tuple di Python
+owner: tiara sasa sabilah
+description: tantangan menulis kode tentang tuple di Python
 ---
-# General
-## Code Challenge
+## General
+**code Challenge**  
 Code Challenge dipakai untuk melatih kemampuan menulis kode tuple. Coba kerjakan sendiri dulu, baru cocokkan dengan jawabannya.
 
-# Attributes
+## Attributes
 | Fungsi | Pengertian |
 |---|---|
 | `max()` | Mencari nilai terbesar |
@@ -19,8 +19,8 @@ Code Challenge dipakai untuk melatih kemampuan menulis kode tuple. Coba kerjakan
 | `sum()` | Menjumlahkan angka |
 | `sorted()` | Mengurutkan item, hasilnya list |
 
-# Examples
-## Examples 1: Ubah Isi Tuple
+## Examples
+**Examples 1: Ubah Isi Tuple**   
 **Tantangan 1.1:** Ganti `"banana"` menjadi `"kiwi"` di dalam tuple.  
 **Jawaban:**  
 t = ("apple", "banana")  
@@ -56,7 +56,7 @@ print(tuple(a * 2 for a in t))
 t = (0, 5, 0)  
 print(tuple(1 if a == 0 else a for a in t))  
 
-## Examples 2: Olah Nilai
+**Examples 2: Olah Nilai**
 **Tantangan 2.1:** Cari nilai tertinggi.  
 **Jawaban:**  
 nilai = (70, 95, 80)  
@@ -86,7 +86,7 @@ print(tuple(n for n in t if n >= 75))
 t = (1, 2, 3, 4, 6)  
 print(len([a for a in t if a % 2 == 0]))  
 
-## Examples 3: Data Siswa
+**Examples 3: Data Siswa**
 **Tantangan 3.1:** Bongkar data siswa lalu tampilkan.  
 **Jawaban:**  
 siswa = ("Sari", 17, "XI")  
@@ -114,16 +114,16 @@ print(("Andi",) + ("Budi",))
 **Jawaban:**  
 print(tuple(sorted(("Citra", "Andi", "Budi"))))  
 
-# Security and Privacy
+## Security and Privacy
 Tidak ada dampak khusus, sebaiknya pakai data contoh saja bukan data pribadi asli.
 
-# Technical Summary
+## Technical Summary
 Tantangan mencakup mengubah isi tuple, mengolah angka, dan mengelola data sederhana.
 
-# Specifications
+## Specifications
 Tuple adalah tipe data bawaan Python.
 
-# Compatibility
+## Compatibility
 Semua jawaban bisa dijalankan di Python 3.
 
 # References
