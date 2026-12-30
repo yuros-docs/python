@@ -91,7 +91,7 @@ mydb = mysql.connector.connect(
     database="mydatabase"
 )
 
-mycursor = mydb.cursor()
+## Attribute
 
 sql = "DELETE FROM customers WHERE name = 'John'"
 
@@ -107,21 +107,16 @@ print(mycursor.rowcount, "record(s) deleted")
 ```python
 import mysql.connector
 
-mydb = mysql.connector.connect(
-    host="localhost",
-    user="yourusername",
-    password="yourpassword",
-    database="mydatabase"
-)
+### Instalasi MySQL Connector
 
-mycursor = mydb.cursor()
+Sebelum menggunakan MySQL dengan Python, pasang MySQL Connector terlebih dahulu. Buka terminal atau CMD, lalu jalankan:
 
 sql = "DELETE FROM customers WHERE name = %s"
 nama = ("John",)
 
 mycursor.execute(sql, nama)
 
-mydb.commit()
+Setelah instalasi selesai, MySQL Connector sudah bisa digunakan dalam program Python. Lima contoh berikut menguji apakah connector terpasang dan dapat terhubung. Contoh 3 sampai 5 memerlukan server MySQL yang sedang berjalan.
 
 print(mycursor.rowcount, "record(s) deleted")
 ```
@@ -144,7 +139,7 @@ mycursor = mydb.cursor()
 
 sql = "DELETE FROM customers WHERE address = 'Park Lane 38'"
 
-mycursor.execute(sql)
+### Code snippet 2: Memeriksa versi connector
 
 mydb.commit()
 
@@ -182,11 +177,10 @@ print(mycursor.rowcount, "record(s) deleted")
 ```python
 import mysql.connector
 
-mydb = mysql.connector.connect(
+koneksi = mysql.connector.connect(
     host="localhost",
-    user="yourusername",
-    password="yourpassword",
-    database="mydatabase"
+    user="root",
+    password=""
 )
 
 mycursor = mydb.cursor()
@@ -195,7 +189,7 @@ sql = "DELETE FROM customers WHERE name = 'Peter'"
 
 mycursor.execute(sql)
 
-mydb.commit()
+### Code snippet 4: Memeriksa status koneksi
 
 print(mycursor.rowcount, "record(s) deleted")
 ```
@@ -205,11 +199,10 @@ print(mycursor.rowcount, "record(s) deleted")
 ```python
 import mysql.connector
 
-mydb = mysql.connector.connect(
+koneksi = mysql.connector.connect(
     host="localhost",
-    user="yourusername",
-    password="yourpassword",
-    database="mydatabase"
+    user="root",
+    password=""
 )
 
 mycursor = mydb.cursor()
@@ -220,7 +213,8 @@ sql = "DELETE FROM customers WHERE address = %s"
 
 mycursor.execute(sql, (alamat,))
 
-mydb.commit()
+koneksi.close()
+```
 
 print(mycursor.rowcount, "record(s) deleted")
 ```
@@ -232,14 +226,14 @@ print(mycursor.rowcount, "record(s) deleted")
 ```python
 import mysql.connector
 
-mydb = mysql.connector.connect(
-    host="localhost",
-    user="yourusername",
-    password="yourpassword",
-    database="mydatabase"
-)
+try:
+    koneksi = mysql.connector.connect(
+        host="localhost",
+        user="root",
+        password=""
+    )
 
-mycursor = mydb.cursor()
+    print("Koneksi berhasil")
 
 sql = """
 DELETE FROM customers
@@ -248,7 +242,7 @@ WHERE name = 'John' AND address = 'Mountain 21'
 
 mycursor.execute(sql)
 
-mydb.commit()
+## Security and Privacy
 
 print(mycursor.rowcount, "record(s) deleted")
 ```
@@ -258,21 +252,19 @@ print(mycursor.rowcount, "record(s) deleted")
 ```python
 import mysql.connector
 
-mydb = mysql.connector.connect(
-    host="localhost",
-    user="yourusername",
-    password="yourpassword",
-    database="mydatabase"
-)
-
-mycursor = mydb.cursor()
+Python MySQL menggunakan modul mysql.connector untuk menghubungkan program Python dengan server MySQL. Modul ini dapat diinstal melalui perintah pip dan digunakan untuk membuat koneksi serta mengakses database.
 
 sql = "DELETE FROM customers WHERE name = %s AND address = %s"
 data = ("John", "Mountain 21")
 
 mycursor.execute(sql, data)
 
-mydb.commit()
+| Teknologi | Kompatibilitas | Keterangan |
+|---|---|---|
+| Python | Didukung | Bahasa pemrograman yang digunakan. |
+| MySQL Server | Didukung | Tempat penyimpanan database. |
+| MySQL Connector/Python | Didukung | Penghubung antara Python dan MySQL. |
+| MySQL Workbench | Didukung | Membantu mengelola database. |
 
 print(mycursor.rowcount, "record(s) deleted")
 ```
