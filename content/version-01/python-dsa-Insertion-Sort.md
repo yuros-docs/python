@@ -1,5 +1,5 @@
 ---
-date: 2026-12-29T14:35+07:00
+date: 2026-12-29T14:35:00+07:00
 title: "python-dsa-Insertion Sort"
 group: "DSA"
 sorts: 248
