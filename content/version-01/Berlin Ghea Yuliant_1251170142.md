@@ -1,17 +1,17 @@
 ---
-Date: 2026-12-27 17:04:00 +0700
-Title: Python MySql
-Group: My Sql Create Table
-Sorts: 1
-Terms: programming
+date: 2026-12-27 17:04:00 +0700
+title: python mysql create table
+group: python
+sorts: 112
+terms: programming
 owner: Berlin Ghea Yuliant
-Description: Mempelajari cara membuat tabel baru di dalam database MySQL menggunakan Python dan MySQL Connector.
+description: Mempelajari cara membuat tabel baru di dalam database MySQL menggunakan Python dan MySQL Connector.
 ---
 
-# General
+## General
 Materi ini membahas cara membuat tabel pada database MySQL menggunakan Python. Pembuatan tabel dilakukan dengan perintah SQL CREATE TABLE melalui fungsi execute() pada MySQL Connector. Tabel digunakan untuk menyimpan data dalam bentuk baris dan kolom. Setiap kolom dapat memiliki nama dan tipe data tertentu, serta dapat dilengkapi dengan aturan seperti PRIMARY KEY untuk menentukan identitas unik setiap data.
 
-# Attributes
+## Attributes
 | Attributes | Pengertian | Fungsi |
 |---|---|---|
 | Table Creation | Proses membuat tabel baru dalam database. | Menyediakan struktur untuk menyimpan data. |
@@ -21,7 +21,7 @@ Materi ini membahas cara membuat tabel pada database MySQL menggunakan Python. P
 | PRIMARY KEY | Kunci utama yang memiliki nilai unik pada setiap baris. | Membedakan setiap data dalam tabel. |
 | Security and Privacy | Aspek keamanan dan privasi dalam pengelolaan tabel. | Mengatur hak akses agar data hanya dapat dikelola oleh pengguna yang berwenang. |
 
-# Membuat Tabel
+## Membuat Tabel
     Contoh 1 : Membuat tabel customers
 import mysql.connector
 
@@ -132,7 +132,7 @@ CREATE TABLE IF NOT EXISTS products (
 print("Tabel products tersedia")
 mydb.close()
 
-# Check if Table Exists
+## Check if Table Exists
     Contoh 1 : Menampilkan semua tabel
 import mysql.connector
 
@@ -351,9 +351,9 @@ ADD COLUMN id INT AUTO_INCREMENT PRIMARY KEY
 print("Primary Key tabel products berhasil ditambahkan")
 mydb.close()
 
-# Technical Summary
+## Technical Summary
 Pembuatan tabel menggunakan Python dilakukan melalui MySQL Connector dengan perintah SQL CREATE TABLE. Setiap tabel dapat memiliki beberapa kolom dengan tipe data yang berbeda, seperti VARCHAR untuk teks dan INT untuk angka. Untuk menentukan identitas unik setiap baris, dapat digunakan PRIMARY KEY dan AUTO_INCREMENT. Jika ingin memeriksa tabel yang tersedia, gunakan SHOW TABLES, sedangkan ALTER TABLE digunakan untuk mengubah struktur tabel yang sudah ada.
-# Compatibility
+## Compatibility
 Fitur Create Table dapat digunakan bersama Python, MySQL Server, dan MySQL Connector/Python. Python berfungsi menjalankan perintah, MySQL Connector/Python menghubungkan program dengan database, sedangkan MySQL Server memproses dan menyimpan struktur tabel. Tabel yang dibuat juga dapat dilihat dan dikelola melalui aplikasi seperti MySQL Workbench.
-# References
+## References
 https://www.w3schools.com/python/python_mysql_create_table.asp
