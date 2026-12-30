@@ -15,8 +15,6 @@ Dapat juga menggunakan garis tunggal if / else untuk memilih nilai dan menetapka
 kondisional, tetapi usahakan tetap singkat agar mudah dibaca.
 
 ## Attribute
--
-
 Pernyataan if singkat dan operator ternary harus digunakan ketika:
 - Syarat dan tindakannya sederhana.
 - Hal ini meningkatkan keterbacaan kode.
