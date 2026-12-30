@@ -1,5 +1,5 @@
 ---
-date: 2026-12-29
+date: 2026-12-29T13:34+07:00
 title: "python-sqlite-where"
 group: "DSA"
 sorts: 257
@@ -196,7 +196,7 @@ None
 ## Spesifications
 None
 ## Compability
-Basic Desktop Computer
+|Basic Desktop Computer|
 
 ## Reference
 - W3Schools. (n.d.). Python -SQLite Where part. https://www.w3schools.com/python/python_sqlite_where.asp (Diakses pada 29 Desember 2026).
