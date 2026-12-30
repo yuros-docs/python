@@ -1,11 +1,11 @@
 ---
 date: 2026-12-29T09:00:00+07:00
-title: Functions – Scope
-group: Python
+title: "Functions–Scope"
+group: "Python"
 sorts: 4
-terms: database
-owner: Renayla Nawwaf Putri Marenda
-description: Wilayah berlakunya variabel di Python
+terms: "programming"
+owner: "Renayla Nawwaf Putri Marenda"
+description: "Wilayah berlakunya variabel di Python"
 ---
 
 ---
