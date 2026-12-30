@@ -26,31 +26,35 @@ Variable and Value Operations
 Contoh penggunaan Python Operators dalam Python meliputi operasi penjumlahan menggunakan operator `+` pada dua nilai, variabel dengan nilai, serta dua variabel.
 
 ### Code Snipet 1
-
-``print(10 + 5)``
-
+```python
+print(10 + 5)
+```
 
 ### Code Snipet 2
-``sum1 = 100 + 50
+```python
+sum1 = 100 + 50
 sum2 = sum1 + 250
-print(sum2)``
-
+print(sum2)
+```
 ### Code Snipet 3
-``sum1 = 100 + 50
+```python
+sum1 = 100 + 50
 sum2 = sum1 + 250
 sum3 = sum2 + sum2
-print(sum3)``
-
+print(sum3)
+```
 ### Code Snipet 4
-``a = 20
+```python
+a = 20
 b = 30
 hasil = a + b
-print(hasil)``
-
+print(hasil)
+```
 ### Code Snipet 5
-``sum1 = 100 + 50
-print(sum1)``
-
+```python
+sum1 = 100 + 50
+print(sum1)
+```
 ## Security and Privacy
 Contoh kode tidak menggunakan data pribadi atau informasi sensitif.
 
