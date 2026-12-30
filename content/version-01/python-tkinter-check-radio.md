@@ -1,5 +1,5 @@
 ---
-date: 2026-12-29 00:54:00 +0700
+date: 2026-12-29T00:54:00+07:00
 title: tkinter check and radio
 group: python
 sorts: 75
