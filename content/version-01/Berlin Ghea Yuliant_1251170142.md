@@ -1,18 +1,37 @@
 ---
-Date: 2026-12-27 13:04:00 +0700
-Title: Python 
-Group: Proyek SQLite
-Sorts: 1
-Terms: programming
+date: 2026-12-27T13:04:00+07:00
+title: "python sqlite project"
+group: "python"
+sorts: 1
+terms: "programming"
 owner: Berlin Ghea Yuliant
-Description:  Materi tentang pembuatan program daftar tugas (To-Do List) menggunakan Python. Program ini dapat digunakan untuk menambahkan tugas, menampilkan daftar tugas, menandai tugas yang sudah selesai, dan menghapus tugas. Data tugas disimpan dalam file database agar tetap tersedia saat program dijalankan kembali
+description: "Materi tentang pembuatan program daftar tugas (To-Do List) menggunakan Python dan SQLite untuk menambahkan tugas, menampilkan daftar tugas, menandai tugas yang sudah selesai, dan menghapus tugas."
 ---
 
-# General
+## General
+
 Materi tentang pembuatan proyek sederhana berupa daftar tugas (To-Do List) menggunakan Python. Proyek ini memungkinkan pengguna untuk menambahkan, menampilkan, memperbarui status, dan menghapus daftar tugas yang tersimpan dalam database.
 
-# The Table
-    Contoh 1 : Membuat tabel tugas
+## Attribute
+
+| Attribute | Pengertian | Fungsi |
+|---|---|---|
+| CREATE TABLE | Perintah SQL untuk membuat tabel. | Menyiapkan tempat penyimpanan tugas. |
+| INSERT | Perintah SQL untuk menambahkan data. | Menambahkan tugas baru. |
+| SELECT | Perintah SQL untuk mengambil data. | Menampilkan daftar tugas. |
+| UPDATE | Perintah SQL untuk mengubah data. | Menandai status tugas. |
+| DELETE | Perintah SQL untuk menghapus data. | Menghapus tugas. |
+| input() | Fungsi Python untuk menerima masukan. | Meminta data dari pengguna. |
+
+## Example
+
+Setiap contoh memakai database sementara (`:memory:`), sehingga dapat dijalankan sendiri-sendiri. Data akan hilang setelah koneksi ditutup.
+
+### Code snippet 1: membuat tabel
+
+#### Membuat tabel tugas
+
+```python
 import sqlite3
 
 koneksi = sqlite3.connect(":memory:")
@@ -27,9 +46,19 @@ CREATE TABLE tugas (
 """)
 
 print("Tabel berhasil dibuat")
-koneksi.close()
 
-    Contoh 2 :  Membuat tabel kegiatan
+koneksi.close()
+```
+
+Output:
+
+```text
+Tabel berhasil dibuat
+```
+
+#### Membuat tabel kegiatan
+
+```python
 import sqlite3
 
 koneksi = sqlite3.connect(":memory:")
@@ -43,9 +72,19 @@ CREATE TABLE kegiatan (
 """)
 
 print("Tabel kegiatan berhasil dibuat")
-koneksi.close()
 
-    Contoh 3 : Membuat tabel dengan status
+koneksi.close()
+```
+
+Output:
+
+```text
+Tabel kegiatan berhasil dibuat
+```
+
+#### Membuat tabel dengan status
+
+```python
 import sqlite3
 
 koneksi = sqlite3.connect(":memory:")
@@ -60,9 +99,19 @@ CREATE TABLE tugas (
 """)
 
 print("Tabel berhasil dibuat")
-koneksi.close()
 
-    Contoh 4 : Membuat tabel dan menambahkan data
+koneksi.close()
+```
+
+Output:
+
+```text
+Tabel berhasil dibuat
+```
+
+#### Membuat tabel dan menambahkan data
+
+```python
 import sqlite3
 
 koneksi = sqlite3.connect(":memory:")
@@ -75,8 +124,17 @@ kursor.execute("SELECT * FROM tugas")
 print(kursor.fetchall())
 
 koneksi.close()
+```
 
-    Contoh 5 : Membuat tabel dan menambahkan beberapa data
+Output:
+
+```text
+[('Belajar Python',)]
+```
+
+#### Membuat tabel dan menambahkan beberapa data
+
+```python
 import sqlite3
 
 koneksi = sqlite3.connect(":memory:")
@@ -96,9 +154,19 @@ kursor.execute("SELECT * FROM tugas")
 print(kursor.fetchall())
 
 koneksi.close()
+```
 
-# Tampilkan Tugas
-    Contoh 1 : Menampilkan semua tugas
+Output:
+
+```text
+[('Membaca buku',), ('Mengerjakan tugas',), ('Belajar SQL',)]
+```
+
+### Code snippet 2: menampilkan tugas
+
+#### Menampilkan semua tugas
+
+```python
 import sqlite3
 
 koneksi = sqlite3.connect(":memory:")
@@ -112,8 +180,17 @@ kursor.execute("SELECT * FROM tugas")
 print(kursor.fetchall())
 
 koneksi.close()
+```
 
-    Contoh 2 : Menampilkan judul tugas
+Output:
+
+```text
+[('Belajar Python',), ('Membaca buku',)]
+```
+
+#### Menampilkan judul tugas
+
+```python
 import sqlite3
 
 koneksi = sqlite3.connect(":memory:")
@@ -123,12 +200,21 @@ kursor.execute("CREATE TABLE tugas (judul TEXT)")
 kursor.execute("INSERT INTO tugas VALUES ('Belajar Python')")
 kursor.execute("INSERT INTO tugas VALUES ('Membaca buku')")
 
-kursor.execute("SELECT * FROM tugas")
+kursor.execute("SELECT judul FROM tugas")
 print(kursor.fetchall())
 
 koneksi.close()
+```
 
-    Contoh 3 : Menampilkan tugas berdasarkan ID
+Output:
+
+```text
+[('Belajar Python',), ('Membaca buku',)]
+```
+
+#### Menampilkan tugas berdasarkan ID
+
+```python
 import sqlite3
 
 koneksi = sqlite3.connect(":memory:")
@@ -144,8 +230,17 @@ kursor.execute("SELECT * FROM tugas WHERE id = 1")
 print(kursor.fetchall())
 
 koneksi.close()
+```
 
-    Contoh 4 : Menampilkan tugas yang belum selesai
+Output:
+
+```text
+[(1, 'Belajar Python')]
+```
+
+#### Menampilkan tugas yang belum selesai
+
+```python
 import sqlite3
 
 koneksi = sqlite3.connect(":memory:")
@@ -167,8 +262,17 @@ kursor.execute("SELECT * FROM tugas WHERE selesai = 0")
 print(kursor.fetchall())
 
 koneksi.close()
+```
 
-     Contoh 5 : Menampilkan daftar tugas dengan nomor
+Output:
+
+```text
+[('Belajar SQL', 0)]
+```
+
+#### Menampilkan daftar tugas dengan nomor
+
+```python
 import sqlite3
 
 koneksi = sqlite3.connect(":memory:")
@@ -186,9 +290,21 @@ for nomor, data in enumerate(kursor.fetchall(), 1):
     print(nomor, data[0])
 
 koneksi.close()
+```
 
-# Tandai Tugas sebagai Selesai
-    Contoh 1 : Menandai tugas pertama selesai
+Output:
+
+```text
+1 Belajar Python
+2 Membaca buku
+3 Mengerjakan tugas
+```
+
+### Code snippet 3: menandai tugas selesai
+
+#### Menandai tugas pertama selesai
+
+```python
 import sqlite3
 
 koneksi = sqlite3.connect(":memory:")
@@ -204,8 +320,17 @@ kursor.execute("SELECT * FROM tugas")
 print(kursor.fetchall())
 
 koneksi.close()
+```
 
-    Contoh 2 : Menandai tugas berdasarkan ID
+Output:
+
+```text
+[('Belajar Python', 1)]
+```
+
+#### Menandai tugas berdasarkan ID
+
+```python
 import sqlite3
 
 koneksi = sqlite3.connect(":memory:")
@@ -221,8 +346,17 @@ kursor.execute("SELECT * FROM tugas")
 print(kursor.fetchall())
 
 koneksi.close()
+```
 
-     Contoh 3 : Menyelesaikan beberapa tugas
+Output:
+
+```text
+[(1, 'Membaca buku', 1)]
+```
+
+#### Menyelesaikan beberapa tugas
+
+```python
 import sqlite3
 
 koneksi = sqlite3.connect(":memory:")
@@ -241,8 +375,17 @@ kursor.execute("SELECT * FROM tugas")
 print(kursor.fetchall())
 
 koneksi.close()
+```
 
-    Contoh 4 : Mengubah status menjadi belum selesai
+Output:
+
+```text
+[('Belajar SQL', 1), ('Mengerjakan tugas', 1)]
+```
+
+#### Mengubah status menjadi belum selesai
+
+```python
 import sqlite3
 
 koneksi = sqlite3.connect(":memory:")
@@ -258,8 +401,17 @@ kursor.execute("SELECT * FROM tugas")
 print(kursor.fetchall())
 
 koneksi.close()
+```
 
-    Contoh 5 : Menampilkan tugas yang sudah selesai
+Output:
+
+```text
+[('Membaca buku', 0)]
+```
+
+#### Menampilkan tugas yang sudah selesai
+
+```python
 import sqlite3
 
 koneksi = sqlite3.connect(":memory:")
@@ -275,9 +427,19 @@ kursor.execute("SELECT * FROM tugas WHERE selesai = 1")
 print(kursor.fetchall())
 
 koneksi.close()
+```
 
-# Hapus Tugas
-    Contoh 1 : Menghapus tugas berdasarkan ID
+Output:
+
+```text
+[('Belajar Python', 1)]
+```
+
+### Code snippet 4: menghapus tugas
+
+#### Menghapus tugas berdasarkan ID
+
+```python
 import sqlite3
 
 koneksi = sqlite3.connect(":memory:")
@@ -293,8 +455,17 @@ kursor.execute("SELECT * FROM tugas")
 print(kursor.fetchall())
 
 koneksi.close()
+```
 
-    Contoh 2 : Menghapus tugas berdasarkan judul
+Output:
+
+```text
+[]
+```
+
+#### Menghapus tugas berdasarkan judul
+
+```python
 import sqlite3
 
 koneksi = sqlite3.connect(":memory:")
@@ -313,8 +484,17 @@ kursor.execute("SELECT * FROM tugas")
 print(kursor.fetchall())
 
 koneksi.close()
+```
 
-    Contoh 3 : Menghapus tugas yang sudah selesai
+Output:
+
+```text
+[('Belajar SQL',)]
+```
+
+#### Menghapus tugas yang sudah selesai
+
+```python
 import sqlite3
 
 koneksi = sqlite3.connect(":memory:")
@@ -333,8 +513,17 @@ kursor.execute("SELECT * FROM tugas")
 print(kursor.fetchall())
 
 koneksi.close()
+```
 
-    Contoh 4 : Menghapus beberapa tugas berdasarkan kondisi
+Output:
+
+```text
+[('Membaca buku', 0)]
+```
+
+#### Menghapus beberapa tugas berdasarkan kondisi
+
+```python
 import sqlite3
 
 koneksi = sqlite3.connect(":memory:")
@@ -353,8 +542,17 @@ kursor.execute("SELECT * FROM tugas")
 print(kursor.fetchall())
 
 koneksi.close()
+```
 
-    Contoh 5 : Menghapus semua tugas
+Output:
+
+```text
+[('Membaca buku',)]
+```
+
+#### Menghapus semua tugas
+
+```python
 import sqlite3
 
 koneksi = sqlite3.connect(":memory:")
@@ -373,9 +571,19 @@ kursor.execute("SELECT * FROM tugas")
 print(kursor.fetchall())
 
 koneksi.close()
+```
 
-# Tanyakan kepada Pengguna
-    Contoh 1 : Meminta nama tugas dari pengguna
+Output:
+
+```text
+[]
+```
+
+### Code snippet 5: input dari pengguna
+
+#### Meminta nama tugas dari pengguna
+
+```python
 import sqlite3
 
 koneksi = sqlite3.connect(":memory:")
@@ -392,8 +600,11 @@ kursor.execute("SELECT * FROM tugas")
 print(kursor.fetchall())
 
 koneksi.close()
+```
 
-    Contoh 2 : Meminta pengguna melihat daftar tugas
+#### Meminta pengguna melihat daftar tugas
+
+```python
 import sqlite3
 
 koneksi = sqlite3.connect(":memory:")
@@ -411,8 +622,11 @@ kursor.execute("SELECT * FROM tugas")
 print(kursor.fetchall())
 
 koneksi.close()
+```
 
-    Contoh 3 : Meminta ID tugas yang ingin diselesaikan
+#### Meminta ID tugas yang ingin diselesaikan
+
+```python
 import sqlite3
 
 koneksi = sqlite3.connect(":memory:")
@@ -432,8 +646,11 @@ kursor.execute("SELECT * FROM tugas")
 print(kursor.fetchall())
 
 koneksi.close()
+```
 
-    Contoh 4 : Meminta ID tugas yang ingin dihapus
+#### Meminta ID tugas yang ingin dihapus
+
+```python
 import sqlite3
 
 koneksi = sqlite3.connect(":memory:")
@@ -451,8 +668,11 @@ kursor.execute("SELECT * FROM tugas")
 print(kursor.fetchall())
 
 koneksi.close()
+```
 
-    Contoh 5 : Membuat menu pilihan tugas
+#### Membuat menu pilihan tugas
+
+```python
 import sqlite3
 
 koneksi = sqlite3.connect(":memory:")
@@ -483,13 +703,37 @@ while True:
         print("Pilihan tidak tersedia.")
 
 koneksi.close()
+```
 
-# Technical Summary
-Materi ini menggunakan Python dan modul sqlite3 untuk membuat program daftar tugas. Database disimpan dalam file todo.db. Program menggunakan perintah SQL seperti CREATE TABLE, INSERT, SELECT, UPDATE, dan DELETE untuk mengelola data tugas.
-# Compatibility
-Program ini dapat dijalankan menggunakan Python yang mendukung modul sqlite3. Database todo.db juga dapat dibuka melalui aplikasi lain yang mendukung format SQLite. Program dijalankan melalui terminal atau command prompt karena menggunakan fungsi input() dan print().
-# References
-https://www.w3schools.com/python/python_sqlite_project.asp
+## Security and Privacy
 
+- Gunakan parameter (?) untuk setiap nilai dari input pengguna guna mencegah SQL Injection.
+- Validasi input, misalnya pastikan ID berupa angka. Pada contoh, `int()` akan memunculkan error jika pengguna mengetik huruf.
+- Periksa kondisi WHERE sebelum menjalankan UPDATE atau DELETE.
+- Jika database disimpan ke file, batasi akses ke file tersebut dan cadangkan secara berkala.
 
+## Technical Summary
 
+Materi ini menggunakan Python dan modul sqlite3 untuk membuat program daftar tugas. Program menggunakan perintah SQL CREATE TABLE, INSERT, SELECT, UPDATE, dan DELETE untuk mengelola data tugas. Untuk menyimpan data secara permanen, ganti `":memory:"` dengan nama file seperti `"todo.db"`, gunakan `CREATE TABLE IF NOT EXISTS` dengan satu struktur tabel yang sama, dan panggil `commit()` setelah mengubah data.
+
+## Spesifications
+
+- Bahasa pemrograman: Python 3
+- Modul: sqlite3 (bagian dari pustaka standar Python)
+- Database: SQLite
+- Antarmuka: terminal atau command prompt, menggunakan input() dan print()
+
+## Compability
+
+| Teknologi | Kompatibilitas | Keterangan |
+|---|---|---|
+| Python 3 | Didukung | Menggunakan modul bawaan sqlite3. |
+| SQLite | Didukung | Database yang digunakan pada seluruh contoh. |
+| Terminal / command prompt | Didukung | Untuk menjalankan input() dan print(). |
+| Aplikasi pengelola SQLite | Didukung jika memakai file | Database `:memory:` tidak menghasilkan file yang bisa dibuka. |
+
+## Reference
+
+- Python Software Foundation. (n.d.). *sqlite3 — DB-API 2.0 interface for SQLite databases*. https://docs.python.org/3/library/sqlite3.html
+- SQLite. (n.d.). *SQL as understood by SQLite*. https://www.sqlite.org/lang.html
+- W3Schools. (n.d.). *Python SQLite project*. https://www.w3schools.com/python/python_sqlite_project.asp
