@@ -1,293 +1,136 @@
 ---
-date: 2026-12-27T13:04:00+07:00
-title: "python mysql order by"
+date: 2026-12-27T14:57:00+07:00
+title: "python mysql get started"
 group: "python"
-sorts: 1
+sorts: 108
 terms: "programming"
 owner: Berlin Ghea Yuliant
-description: "Mempelajari cara mengurutkan data dari tabel MySQL berdasarkan kolom tertentu menggunakan perintah ORDER BY."
+description: "Pengenalan penggunaan MySQL dengan Python untuk menghubungkan program Python ke database MySQL menggunakan MySQL Connector."
 ---
 
 ## General
 
-ORDER BY digunakan untuk mengurutkan data yang diambil dari tabel MySQL. Pengurutan dapat dilakukan secara menaik menggunakan ASC atau menurun menggunakan DESC. Jika arah urutan tidak ditentukan, ORDER BY mengurutkan data secara menaik (ASC).
+Materi tentang pengenalan penggunaan MySQL dengan Python untuk menghubungkan program Python ke database MySQL. Dengan menggunakan MySQL Connector, Python dapat terhubung dan berkomunikasi dengan server MySQL sehingga pengguna bisa mengakses serta mengelola data dalam database.
 
 ## Attribute
 
 | Attribute | Pengertian | Fungsi |
 |---|---|---|
-| ORDER BY | Perintah SQL untuk mengurutkan data berdasarkan kolom tertentu. | Mengatur urutan data yang ditampilkan. |
-| ASC | Pengurutan data secara menaik. | Mengurutkan data dari A–Z atau angka terkecil ke terbesar. |
-| DESC | Pengurutan data secara menurun. | Mengurutkan data dari Z–A atau angka terbesar ke terkecil. |
-| SELECT | Perintah untuk mengambil data dari tabel. | Menentukan data yang akan ditampilkan dan diurutkan. |
-| execute() | Metode Python untuk menjalankan perintah SQL. | Menjalankan query ORDER BY. |
-| fetchall() | Metode untuk mengambil seluruh hasil query. | Mengambil semua data yang sudah diurutkan. |
-| Security and Privacy | Aspek keamanan dan privasi dalam pengolahan data. | Memastikan akses data dibatasi sesuai hak pengguna. |
+| Security and Privacy | Aspek keamanan dan privasi dalam penggunaan MySQL dengan Python. | Menjaga username dan password database agar tidak diketahui pihak yang tidak berwenang. |
+| Database Connection | Hubungan antara program Python dengan server MySQL. | Menghubungkan Python ke server MySQL agar dapat mengakses database. |
+| MySQL Connector | Modul penghubung antara Python dan MySQL. | Memungkinkan Python berkomunikasi dengan database MySQL. |
+| Database Access | Proses mengakses database melalui Python. | Memungkinkan pengguna mengambil dan mengelola data dalam database. |
 
 ## Example
 
-### Code snippet 1:
+### Instalasi MySQL Connector
 
-#### Mengurutkan berdasarkan nama
+Sebelum menggunakan MySQL dengan Python, pasang MySQL Connector terlebih dahulu. Buka terminal atau CMD, lalu jalankan:
 
-```python
-import mysql.connector
-
-mydb = mysql.connector.connect(
-    host="localhost",
-    user="yourusername",
-    password="yourpassword",
-    database="mydatabase"
-)
-
-mycursor = mydb.cursor()
-mycursor.execute("SELECT * FROM customers ORDER BY name")
-
-hasil = mycursor.fetchall()
-
-for data in hasil:
-    print(data)
+```bash
+pip install mysql-connector-python
 ```
 
-#### Mengurutkan nama secara terbalik
+Setelah instalasi selesai, MySQL Connector sudah bisa digunakan dalam program Python. Lima contoh berikut menguji apakah connector terpasang dan dapat terhubung. Contoh 3 sampai 5 memerlukan server MySQL yang sedang berjalan.
+
+### Code snippet 1: Mengimpor MySQL Connector
 
 ```python
 import mysql.connector
 
-mydb = mysql.connector.connect(
-    host="localhost",
-    user="yourusername",
-    password="yourpassword",
-    database="mydatabase"
-)
-
-mycursor = mydb.cursor()
-mycursor.execute("SELECT * FROM customers ORDER BY name DESC")
-
-hasil = mycursor.fetchall()
-
-for data in hasil:
-    print(data)
+print("MySQL Connector berhasil diimpor")
 ```
 
-### Code snippet 2: berdasarkan alamat
-
-#### Mengurutkan berdasarkan alamat
+### Code snippet 2: Memeriksa versi connector
 
 ```python
 import mysql.connector
 
-mydb = mysql.connector.connect(
-    host="localhost",
-    user="yourusername",
-    password="yourpassword",
-    database="mydatabase"
-)
-
-mycursor = mydb.cursor()
-mycursor.execute("SELECT * FROM customers ORDER BY address")
-
-hasil = mycursor.fetchall()
-
-for data in hasil:
-    print(data)
+print("Versi Connector:", mysql.connector.__version__)
 ```
 
-#### Mengurutkan alamat secara terbalik
+### Code snippet 3: Menguji koneksi ke MySQL
 
 ```python
 import mysql.connector
 
-mydb = mysql.connector.connect(
+koneksi = mysql.connector.connect(
     host="localhost",
-    user="yourusername",
-    password="yourpassword",
-    database="mydatabase"
+    user="root",
+    password=""
 )
 
-mycursor = mydb.cursor()
-mycursor.execute("SELECT * FROM customers ORDER BY address DESC")
-
-hasil = mycursor.fetchall()
-
-for data in hasil:
-    print(data)
+print("Koneksi berhasil")
+koneksi.close()
 ```
 
-### Code snippet 3: nama dengan ASC dan DESC
-
-#### Mengurutkan berdasarkan nama dengan ASC
+### Code snippet 4: Memeriksa status koneksi
 
 ```python
 import mysql.connector
 
-mydb = mysql.connector.connect(
+koneksi = mysql.connector.connect(
     host="localhost",
-    user="yourusername",
-    password="yourpassword",
-    database="mydatabase"
+    user="root",
+    password=""
 )
 
-mycursor = mydb.cursor()
-mycursor.execute("SELECT * FROM customers ORDER BY name ASC")
+if koneksi.is_connected():
+    print("MySQL terhubung")
 
-hasil = mycursor.fetchall()
-
-for data in hasil:
-    print(data)
+koneksi.close()
 ```
 
-#### Menampilkan kolom nama dengan urutan DESC
+### Code snippet 5: Menguji koneksi dengan try-except
 
 ```python
 import mysql.connector
 
-mydb = mysql.connector.connect(
-    host="localhost",
-    user="yourusername",
-    password="yourpassword",
-    database="mydatabase"
-)
+try:
+    koneksi = mysql.connector.connect(
+        host="localhost",
+        user="root",
+        password=""
+    )
 
-mycursor = mydb.cursor()
-mycursor.execute("SELECT name FROM customers ORDER BY name DESC")
+    print("Koneksi berhasil")
 
-hasil = mycursor.fetchall()
+except mysql.connector.Error as error:
+    print("Koneksi gagal:", error)
 
-for data in hasil:
-    print(data)
-```
-
-### Code snippet 4: alamat dengan ASC dan DESC
-
-#### Mengurutkan berdasarkan alamat dengan ASC
-
-```python
-import mysql.connector
-
-mydb = mysql.connector.connect(
-    host="localhost",
-    user="yourusername",
-    password="yourpassword",
-    database="mydatabase"
-)
-
-mycursor = mydb.cursor()
-mycursor.execute("SELECT * FROM customers ORDER BY address ASC")
-
-hasil = mycursor.fetchall()
-
-for data in hasil:
-    print(data)
-```
-
-#### Menampilkan kolom alamat dengan urutan DESC
-
-```python
-import mysql.connector
-
-mydb = mysql.connector.connect(
-    host="localhost",
-    user="yourusername",
-    password="yourpassword",
-    database="mydatabase"
-)
-
-mycursor = mydb.cursor()
-mycursor.execute("SELECT address FROM customers ORDER BY address DESC")
-
-hasil = mycursor.fetchall()
-
-for data in hasil:
-    print(data)
-```
-
-### Code snippet 5: berdasarkan nama dan alamat
-
-#### Mengurutkan berdasarkan nama dan alamat
-
-```python
-import mysql.connector
-
-mydb = mysql.connector.connect(
-    host="localhost",
-    user="yourusername",
-    password="yourpassword",
-    database="mydatabase"
-)
-
-mycursor = mydb.cursor()
-mycursor.execute(
-    "SELECT * FROM customers ORDER BY name, address"
-)
-
-hasil = mycursor.fetchall()
-
-for data in hasil:
-    print(data)
-```
-
-#### Mengurutkan berdasarkan nama dan alamat secara menurun
-
-```python
-import mysql.connector
-
-mydb = mysql.connector.connect(
-    host="localhost",
-    user="yourusername",
-    password="yourpassword",
-    database="mydatabase"
-)
-
-mycursor = mydb.cursor()
-mycursor.execute(
-    "SELECT * FROM customers ORDER BY name DESC, address DESC"
-)
-
-hasil = mycursor.fetchall()
-
-for data in hasil:
-    print(data)
+finally:
+    if 'koneksi' in locals() and koneksi.is_connected():
+        koneksi.close()
 ```
 
 ## Security and Privacy
 
-- Jangan menyimpan password database langsung di dalam kode yang dibagikan. Gunakan variabel lingkungan atau file konfigurasi terpisah.
-- Berikan pengguna database hak akses seperlunya, misalnya hanya SELECT untuk membaca data.
-- Nama kolom dan arah urutan tidak dapat diisi melalui parameter (%s). Jika berasal dari input pengguna, cocokkan dengan daftar pilihan yang diizinkan:
-
-```python
-kolom_diizinkan = {"name", "address"}
-if kolom in kolom_diizinkan:
-    mycursor.execute(f"SELECT * FROM customers ORDER BY {kolom}")
-```
-
-- Tampilkan hanya kolom yang diperlukan, terutama jika tabel berisi data pribadi.
+- Contoh memakai user `root` dengan password kosong hanya untuk latihan di komputer sendiri. Untuk penggunaan nyata, beri password kuat dan buat user dengan hak akses seperlunya.
+- Jangan menyimpan password langsung di dalam kode yang dibagikan. Gunakan variabel lingkungan atau file konfigurasi terpisah.
+- Tutup koneksi setelah selesai digunakan.
 
 ## Technical Summary
 
-Perintah ORDER BY digunakan untuk mengurutkan hasil query MySQL berdasarkan kolom tertentu. Pengurutan dapat menggunakan ASC untuk urutan menaik dan DESC untuk urutan menurun. Dalam Python, perintah dijalankan menggunakan execute() dan hasilnya dapat diambil dengan fetchall().
+Python MySQL menggunakan modul mysql.connector untuk menghubungkan program Python dengan server MySQL. Modul ini dapat diinstal melalui perintah pip dan digunakan untuk membuat koneksi serta mengakses database.
 
 ## Spesifications
 
 - Bahasa pemrograman: Python 3
-- Database: MySQL
-- Pustaka: MySQL Connector/Python (`pip install mysql-connector-python`)
-- Kebutuhan: server MySQL aktif, database `mydatabase`, dan tabel `customers` dengan kolom `name` dan `address`
-- Sintaks dasar: `SELECT kolom FROM nama_tabel ORDER BY kolom ASC|DESC;`
+- Pustaka: MySQL Connector/Python
+- Database: MySQL Server
+- Koneksi pada contoh: host `localhost`
 
 ## Compability
 
 | Teknologi | Kompatibilitas | Keterangan |
 |---|---|---|
-| Python | Didukung | Melalui MySQL Connector/Python. |
-| Tipe data MySQL | Didukung | Antara lain teks, angka, dan tanggal. |
-| SELECT dan WHERE | Didukung | ORDER BY ditulis setelah WHERE. |
-| SQLite | Didukung dengan penyesuaian | Klausa ORDER BY serupa, tetapi koneksinya menggunakan modul sqlite3. |
-| PostgreSQL | Didukung dengan penyesuaian | Klausa ORDER BY serupa, tetapi memerlukan driver lain. |
+| Python | Didukung | Bahasa pemrograman yang digunakan. |
+| MySQL Server | Didukung | Tempat penyimpanan database. |
+| MySQL Connector/Python | Didukung | Penghubung antara Python dan MySQL. |
+| MySQL Workbench | Didukung | Membantu mengelola database. |
 
 ## Reference
 
 - Oracle. (n.d.). *MySQL Connector/Python developer guide*. https://dev.mysql.com/doc/connector-python/en/
-- Oracle. (n.d.). *SELECT statement*. MySQL. https://dev.mysql.com/doc/refman/8.4/en/select.html
-- W3Schools. (n.d.). *Python MySQL order by*. https://www.w3schools.com/python/python_mysql_orderby.asp
+- Python Package Index. (n.d.). *mysql-connector-python*. https://pypi.org/project/mysql-connector-python/
+- W3Schools. (n.d.). *Python MySQL*. https://www.w3schools.com/python/python_mysql_getstarted.asp
