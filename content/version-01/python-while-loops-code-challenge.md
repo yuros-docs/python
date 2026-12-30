@@ -1,5 +1,5 @@
 ---
-date: 2026-12-28T22:37:00 +07:00
+date: 2026-12-28T22:37:00+07:00
 title: "python while loops code challenge"
 group: "python"
 sorts: 76
@@ -20,11 +20,9 @@ while i < 6:
 Mengulang dari i = 0 selama i kurang dari 6, menaikkan i satu per satu, melewati pencetakan saat i == 3 dengan continue, dan mencetak 1, 2, 4, 5, 6.
 
 ## Attribute
--
+Catatan: while loops menekankan bahwa kondisi diperiksa sebelum blok dijalankan, sehingga variabel penghitung atau syarat berhenti harus diperbarui di dalam badan loop
 
 ## Example
-
-Conain of example of code
 
 ###  code snipet 1
 ```
