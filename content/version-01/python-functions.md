@@ -15,46 +15,6 @@ description: "Dasar pembuatan dan pemanggilan fungsi di Python"
 ## General
 *Function* (fungsi) itu kumpulan kode yang dikasih nama dan baru jalan kalau dipanggil. Gunanya supaya tidak perlu menulis kode yang sama berkali-kali. Dibuat pakai `def`, dan isinya harus menjorok (indentasi). Nama fungsi diawali huruf atau `_`, hanya boleh huruf, angka, dan `_`, serta huruf besar/kecil dibedakan.
 
-## Contoh 1: Membuat dan memanggil
-```python
-def sapa():
-    print("Halo!")
-
-sapa()
-```
-
-## Contoh 2: Dipanggil berkali-kali
-```python
-def garis():
-    print("-----")
-
-garis()
-garis()
-```
-
-## Contoh 3: Mengembalikan nilai
-```python
-def angka_favorit():
-    return 7
-
-print(angka_favorit())
-```
-
-## Contoh 4: Mengubah suhu
-```python
-def ke_celsius(f):
-    return (f - 32) * 5 / 9
-
-print(ke_celsius(212))  # 100.0
-```
-
-## Contoh 5: Fungsi kosong dengan pass
-```python
-def nanti():
-    pass  # belum ada isi
-```
-
-
 ## Attribute
 | Atribut | Keterangan |
 |---|---|
@@ -146,4 +106,4 @@ Pernyataan `def` mendefinisikan fungsi saat baris tersebut dijalankan. Badan fun
 | Anotasi tipe | 3.0 | Tidak diperiksa saat program berjalan |
 
 ## Reference
-https://www.w3schools.com/python/default.asp
+W3Schools. (n.d.). Python functions. Retrieved December 28, 2026, from https://www.w3schools.com/python/python_functions.asp
