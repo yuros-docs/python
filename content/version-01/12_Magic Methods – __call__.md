@@ -108,6 +108,7 @@ output: 30000
 
 ### 5. Contoh penggunaan `__call__()`
 
+# contoh 1
 class Nilai:
     def __init__(self, nilai1, nilai2, nilai3):
         self.nilai1 = nilai1
@@ -122,6 +123,71 @@ siswa = Nilai(80, 90, 85)
 print(siswa())
 
 output : 85.0
+
+# contoh 2
+class Persegi:
+    def __init__(self, sisi):
+        self.sisi = sisi
+
+    def __call__(self):
+        return self.sisi * self.sisi
+
+persegi = Persegi(5)
+
+print(persegi())
+
+output 
+25
+
+# contoh 3
+
+class Belanja:
+    def __init__(self, harga, jumlah):
+        self.harga = harga
+        self.jumlah = jumlah
+
+    def __call__(self):
+        return self.harga * self.jumlah
+
+barang 
+belanja(10000, 3)
+
+print(barang())
+
+ouput 
+30000
+
+# contoh 4 
+
+class Greeting:
+    def __init__(self, nama):
+        self.nama = nama
+
+    def __call__(self):
+        return f"Halo, {self.nama}! Selamat datang."
+
+sapa = Greeting("Nadine")
+
+print(sapa())
+
+output
+Halo, Nadine! Selamat datang.
+
+# contoh 5
+
+class Kubus:
+    def __init__(self, sisi):
+        self.sisi = sisi
+
+    def __call__(self):
+        return self.sisi ** 3
+
+kubus = Kubus(4)
+
+print(kubus())
+
+output
+64
 
 ### 2. Penjelasan Kode
 
@@ -208,6 +274,18 @@ Materi sumber tidak membahas aspek keamanan dan privasi secara khusus. Oleh kare
 ## Compability
 
 Materi sumber tidak mencantumkan versi Python atau informasi kompatibilitas secara khusus. Dengan demikian, versi kompatibilitas tidak ditentukan dalam dokumen ini.
+
+| Aspek | Keterangan |
+|---|---|
+| Bahasa pemrograman | Python |
+| Fitur | Magic Method `__call__()` |
+| Kompatibilitas | Python 2 dan Python 3 |
+| Jenis pemanggilan | Pemanggilan objek menggunakan tanda kurung `()` |
+| Dukungan OOP | Mendukung konsep Object-Oriented Programming (OOP) |
+| Ketergantungan | Tidak memerlukan library tambahan |
+| Implementasi | Dapat digunakan pada class yang mendefinisikan method `__call__()` |
+| Platform | Windows, Linux, dan macOS |
+| Interpreter | CPython dan implementasi Python lainnya |
 
 ## Reference (APA Style)
 
