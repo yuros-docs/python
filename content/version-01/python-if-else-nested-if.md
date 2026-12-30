@@ -12,11 +12,9 @@ description: "details on python nested if"
 Sebuah blok kode dapat memiliki pernyataan if di dalam pernyataan if. Ini disebut pernyataan if bersarang. Setiap tingkat penestingan menciptakan tingkat pengambilan keputusan yang lebih dalam. Kode tersebut mengevaluasi kondisi dari yang terluar ke dalam. Blok kode dapat dibuat dalam struktur bertingkat sedalam yang dibutuhkan, tetapi perlu diingat bahwa terlalu banyak tingkatan dapat membuat kode lebih sulit dibaca. Terkadang, pernyataan if bersarang dapat disederhanakan menggunakan operator logika seperti and. Pilihannya tergantung pada logika tertentu.
 
 ## Attribute
--
+Catatan: Nesting yang terlalu dalam (misalnya 3 tingkat atau lebih) menyulitkan pembacaan, sehingga sering dianjurkan disederhanakan lewat guard/flattening atau pemecahan ke fungsi.
 
 ## Example
-
-Conain of example of code
 
 ###  code snipet 1
 ```
