@@ -24,8 +24,6 @@ Pernyataan if singkat dan operator ternary harus digunakan ketika:
 
 ## Example
 
-Conain of example of code
-
 ###  code snipet 1 - Pernyataan satu baris if
 ```
 a = 5
