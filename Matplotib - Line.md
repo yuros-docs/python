@@ -2,7 +2,7 @@
 date: 2026-12-30T18:04:00+07:00
 title: "Matplotlib Line"
 group: "matplotlib"
-sorts: 1
+sorts: 450
 terms: "programing"
 owner: your name
 description: "How to change line style, color, and width, and draw multiple lines with Matplotlib"
