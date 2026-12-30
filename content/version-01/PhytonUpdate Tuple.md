@@ -1,11 +1,11 @@
 ---
-date: date: 2026-12-24T09:00:00+07:00
+date: 2026-12-24T09:00:00+07:00
 title: perbarui tuple  
 group: tuple pyhton
 sorts: 1
 terms: programming
 owner: tiara sasa sabilah  
-description: membahas cara memperbarui isi tuple dalam python
+description: "membahas cara memperbarui isi tuple dalam python"
 ---
 
 ## General 
