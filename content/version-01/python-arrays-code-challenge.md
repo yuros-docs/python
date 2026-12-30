@@ -1,11 +1,11 @@
 ---
 date: 2026-12-29T09:00:00+07:00
-title: Arrays – Latihan Kode
-group: Python
+title: "Arrays–Latihan Kode"
+group: "Python"
 sorts: 13
-terms: database
-owner: Renayla Nawwaf Putri Marenda
-description: Latihan kode materi array
+terms: "programming"
+owner: "Renayla Nawwaf Putri Marenda"
+description: "Latihan kode materi array"
 ---
 
 ---
