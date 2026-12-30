@@ -1,6 +1,6 @@
 ---
 date: 2026-12-27T22:32:00+07:00
-title: "challenge: if...else basics"
+title: "python if-else-code-challenge"
 group: "python"
 sorts: 72
 terms: "programing"
@@ -26,11 +26,9 @@ print("Status:", status)
 - Shorthand if (ekspresi kondisional): Menetapkan kategori tambahan ("Senior", "Adult", atau "Minor") ke status dalam satu baris lalu mencetaknya.
 
 ## Attribute
--
+Catatan tambahan: Dalam soal berbasis rentang atau prioritas, biasanya menekankan bahwa cabang pertama yang bernilai True akan dieksekusi dan sisanya dilewati—sehingga urutan kondisi memengaruhi hasil akhir.
 
 ## Example
-
-Conain of example of code
 
 ###  code snipet 1
 ```
