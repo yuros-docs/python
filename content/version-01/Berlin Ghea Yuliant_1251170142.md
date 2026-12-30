@@ -1,29 +1,36 @@
 ---
-Date: 2026-12-27 13:04:00 +0700
-Title: Python SQLite
-Group: MySql Order By
-Sorts: 1
-Terms: programming
+date: 2026-12-27T13:04:00+07:00
+title: "python mysql order by"
+group: "python"
+sorts: 1
+terms: "programming"
 owner: Berlin Ghea Yuliant
-Description: Mempelajari cara mengurutkan data dari tabel MySQL berdasarkan kolom tertentu menggunakan perintah ORDER BY.
+description: "Mempelajari cara mengurutkan data dari tabel MySQL berdasarkan kolom tertentu menggunakan perintah ORDER BY."
 ---
-# General
-ORDER BY digunakan untuk mengurutkan data yang diambil dari tabel MySQL. Pengurutan dapat dilakukan secara menaik menggunakan ASC atau menurun menggunakan DESC. Jika tidak ditentukan, MySQL akan mengurutkan data secara menaik (ASC).
 
-# Attributes
+## General
 
-| Attributes | Pengertian | Fungsi |
+ORDER BY digunakan untuk mengurutkan data yang diambil dari tabel MySQL. Pengurutan dapat dilakukan secara menaik menggunakan ASC atau menurun menggunakan DESC. Jika arah urutan tidak ditentukan, ORDER BY mengurutkan data secara menaik (ASC).
+
+## Attribute
+
+| Attribute | Pengertian | Fungsi |
 |---|---|---|
 | ORDER BY | Perintah SQL untuk mengurutkan data berdasarkan kolom tertentu. | Mengatur urutan data yang ditampilkan. |
 | ASC | Pengurutan data secara menaik. | Mengurutkan data dari A–Z atau angka terkecil ke terbesar. |
 | DESC | Pengurutan data secara menurun. | Mengurutkan data dari Z–A atau angka terbesar ke terkecil. |
 | SELECT | Perintah untuk mengambil data dari tabel. | Menentukan data yang akan ditampilkan dan diurutkan. |
 | execute() | Metode Python untuk menjalankan perintah SQL. | Menjalankan query ORDER BY. |
-| fetchall() | Metode untuk mengambil seluruh hasil query. | Menampilkan semua data yang sudah diurutkan. |
+| fetchall() | Metode untuk mengambil seluruh hasil query. | Mengambil semua data yang sudah diurutkan. |
 | Security and Privacy | Aspek keamanan dan privasi dalam pengolahan data. | Memastikan akses data dibatasi sesuai hak pengguna. |
 
-# Urutkan Hasil
-    Contoh 1 : Mengurutkan berdasarkan nama
+## Example
+
+### Code snippet 1:
+
+#### Mengurutkan berdasarkan nama
+
+```python
 import mysql.connector
 
 mydb = mysql.connector.connect(
@@ -40,8 +47,34 @@ hasil = mycursor.fetchall()
 
 for data in hasil:
     print(data)
+```
 
-    Contoh 2 : Mengurutkan berdasarkan alamat
+#### Mengurutkan nama secara terbalik
+
+```python
+import mysql.connector
+
+mydb = mysql.connector.connect(
+    host="localhost",
+    user="yourusername",
+    password="yourpassword",
+    database="mydatabase"
+)
+
+mycursor = mydb.cursor()
+mycursor.execute("SELECT * FROM customers ORDER BY name DESC")
+
+hasil = mycursor.fetchall()
+
+for data in hasil:
+    print(data)
+```
+
+### Code snippet 2: berdasarkan alamat
+
+#### Mengurutkan berdasarkan alamat
+
+```python
 import mysql.connector
 
 mydb = mysql.connector.connect(
@@ -58,8 +91,34 @@ hasil = mycursor.fetchall()
 
 for data in hasil:
     print(data)
+```
 
-    Contoh 3 : Mengurutkan berdasarkan nama dengan ASC
+#### Mengurutkan alamat secara terbalik
+
+```python
+import mysql.connector
+
+mydb = mysql.connector.connect(
+    host="localhost",
+    user="yourusername",
+    password="yourpassword",
+    database="mydatabase"
+)
+
+mycursor = mydb.cursor()
+mycursor.execute("SELECT * FROM customers ORDER BY address DESC")
+
+hasil = mycursor.fetchall()
+
+for data in hasil:
+    print(data)
+```
+
+### Code snippet 3: nama dengan ASC dan DESC
+
+#### Mengurutkan berdasarkan nama dengan ASC
+
+```python
 import mysql.connector
 
 mydb = mysql.connector.connect(
@@ -76,9 +135,35 @@ hasil = mycursor.fetchall()
 
 for data in hasil:
     print(data)
+```
 
-        Contoh 4 : Mengurutkan berdasarkan nama dengan ASC
-    import mysql.connector
+#### Menampilkan kolom nama dengan urutan DESC
+
+```python
+import mysql.connector
+
+mydb = mysql.connector.connect(
+    host="localhost",
+    user="yourusername",
+    password="yourpassword",
+    database="mydatabase"
+)
+
+mycursor = mydb.cursor()
+mycursor.execute("SELECT name FROM customers ORDER BY name DESC")
+
+hasil = mycursor.fetchall()
+
+for data in hasil:
+    print(data)
+```
+
+### Code snippet 4: alamat dengan ASC dan DESC
+
+#### Mengurutkan berdasarkan alamat dengan ASC
+
+```python
+import mysql.connector
 
 mydb = mysql.connector.connect(
     host="localhost",
@@ -94,8 +179,34 @@ hasil = mycursor.fetchall()
 
 for data in hasil:
     print(data)
-    
-    Contoh 5 : Mengurutkan berdasarkan nama dan alamat
+```
+
+#### Menampilkan kolom alamat dengan urutan DESC
+
+```python
+import mysql.connector
+
+mydb = mysql.connector.connect(
+    host="localhost",
+    user="yourusername",
+    password="yourpassword",
+    database="mydatabase"
+)
+
+mycursor = mydb.cursor()
+mycursor.execute("SELECT address FROM customers ORDER BY address DESC")
+
+hasil = mycursor.fetchall()
+
+for data in hasil:
+    print(data)
+```
+
+### Code snippet 5: berdasarkan nama dan alamat
+
+#### Mengurutkan berdasarkan nama dan alamat
+
+```python
 import mysql.connector
 
 mydb = mysql.connector.connect(
@@ -114,81 +225,11 @@ hasil = mycursor.fetchall()
 
 for data in hasil:
     print(data)
+```
 
-# Urutkan Secara Menurum
-    Contoh 1 : Mengurutkan nama secara terbalik
-import mysql.connector
+#### Mengurutkan berdasarkan nama dan alamat secara menurun
 
-mydb = mysql.connector.connect(
-    host="localhost",
-    user="yourusername",
-    password="yourpassword",
-    database="mydatabase"
-)
-
-mycursor = mydb.cursor()
-mycursor.execute("SELECT * FROM customers ORDER BY name DESC")
-
-hasil = mycursor.fetchall()
-
-for data in hasil:
-    print(data)
-
-    Contoh 2 : Mengurutkan alamat secara terbalik
-import mysql.connector
-
-mydb = mysql.connector.connect(
-    host="localhost",
-    user="yourusername",
-    password="yourpassword",
-    database="mydatabase"
-)
-
-mycursor = mydb.cursor()
-mycursor.execute("SELECT * FROM customers ORDER BY address DESC")
-
-hasil = mycursor.fetchall()
-
-for data in hasil:
-    print(data)
-
-    Contoh 3 : Mengurutkan nama dengan DESC secara jelas
-import mysql.connector
-
-mydb = mysql.connector.connect(
-    host="localhost",
-    user="yourusername",
-    password="yourpassword",
-    database="mydatabase"
-)
-
-mycursor = mydb.cursor()
-mycursor.execute("SELECT name FROM customers ORDER BY name DESC")
-
-hasil = mycursor.fetchall()
-
-for data in hasil:
-    print(data)
-
-    Contoh 4 : Mengurutkan alamat dengan DESC secara jelas
-import mysql.connector
-
-mydb = mysql.connector.connect(
-    host="localhost",
-    user="yourusername",
-    password="yourpassword",
-    database="mydatabase"
-)
-
-mycursor = mydb.cursor()
-mycursor.execute("SELECT address FROM customers ORDER BY address DESC")
-
-hasil = mycursor.fetchall()
-
-for data in hasil:
-    print(data)
-
-    Contoh 5 : Mengurutkan berdasarkan nama dan alamat secara menurun
+```python
 import mysql.connector
 
 mydb = mysql.connector.connect(
@@ -207,12 +248,46 @@ hasil = mycursor.fetchall()
 
 for data in hasil:
     print(data)
+```
 
-# Technical Summary
+## Security and Privacy
+
+- Jangan menyimpan password database langsung di dalam kode yang dibagikan. Gunakan variabel lingkungan atau file konfigurasi terpisah.
+- Berikan pengguna database hak akses seperlunya, misalnya hanya SELECT untuk membaca data.
+- Nama kolom dan arah urutan tidak dapat diisi melalui parameter (%s). Jika berasal dari input pengguna, cocokkan dengan daftar pilihan yang diizinkan:
+
+```python
+kolom_diizinkan = {"name", "address"}
+if kolom in kolom_diizinkan:
+    mycursor.execute(f"SELECT * FROM customers ORDER BY {kolom}")
+```
+
+- Tampilkan hanya kolom yang diperlukan, terutama jika tabel berisi data pribadi.
+
+## Technical Summary
+
 Perintah ORDER BY digunakan untuk mengurutkan hasil query MySQL berdasarkan kolom tertentu. Pengurutan dapat menggunakan ASC untuk urutan menaik dan DESC untuk urutan menurun. Dalam Python, perintah dijalankan menggunakan execute() dan hasilnya dapat diambil dengan fetchall().
-# Compatibility
-ORDER BY dapat digunakan bersama Python melalui MySQL Connector. Perintah ini juga kompatibel dengan berbagai tipe data MySQL, seperti teks, angka, dan tanggal. ORDER BY dapat digabungkan dengan perintah SQL lainnya, seperti SELECT dan WHERE, untuk mengatur hasil pencarian data.
-# References
-https://www.w3schools.com/python/python_mysql_orderby.asp
 
+## Spesifications
 
+- Bahasa pemrograman: Python 3
+- Database: MySQL
+- Pustaka: MySQL Connector/Python (`pip install mysql-connector-python`)
+- Kebutuhan: server MySQL aktif, database `mydatabase`, dan tabel `customers` dengan kolom `name` dan `address`
+- Sintaks dasar: `SELECT kolom FROM nama_tabel ORDER BY kolom ASC|DESC;`
+
+## Compability
+
+| Teknologi | Kompatibilitas | Keterangan |
+|---|---|---|
+| Python | Didukung | Melalui MySQL Connector/Python. |
+| Tipe data MySQL | Didukung | Antara lain teks, angka, dan tanggal. |
+| SELECT dan WHERE | Didukung | ORDER BY ditulis setelah WHERE. |
+| SQLite | Didukung dengan penyesuaian | Klausa ORDER BY serupa, tetapi koneksinya menggunakan modul sqlite3. |
+| PostgreSQL | Didukung dengan penyesuaian | Klausa ORDER BY serupa, tetapi memerlukan driver lain. |
+
+## Reference
+
+- Oracle. (n.d.). *MySQL Connector/Python developer guide*. https://dev.mysql.com/doc/connector-python/en/
+- Oracle. (n.d.). *SELECT statement*. MySQL. https://dev.mysql.com/doc/refman/8.4/en/select.html
+- W3Schools. (n.d.). *Python MySQL order by*. https://www.w3schools.com/python/python_mysql_orderby.asp
