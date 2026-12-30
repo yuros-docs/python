@@ -1,5 +1,5 @@
 ---
-date: 2026-12-29T13:34+07:00
+date: 2026-12-29T09:00:00+07:00
 title: "python-sqlite-where"
 group: "DSA"
 sorts: 257
@@ -197,6 +197,7 @@ None
 None
 ## Compability
 |komponen|Keterangan|
+|---|---|
 |Perangkat|Basic Desktop Computer|
 |Runtime|Python 3.x (Pustaka Standar sqlite3)|
 
