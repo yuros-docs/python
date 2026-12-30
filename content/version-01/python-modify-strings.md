@@ -1,5 +1,5 @@
 ---
-date: 2026-12-28
+date: 2026-12-30T14:51:00+07:00
 title: "Modify Strings"
 group: "Python"
 sorts: 26
@@ -67,4 +67,4 @@ print(a.split(","))
 | Hapus Spasi Ujung | `.strip()` | `.trim()` | `.trim()` | Fungsi sama, cuma beda istilah nama metode |
 
 ## Reference
-- W3Schools - [Python - Modify Strings](https://www.w3schools.com/python/python_strings_modify.asp)
+- W3Schools. (n.d.). Python - Modify strings. https://www.w3schools.com/python/python_strings_modify.asp
