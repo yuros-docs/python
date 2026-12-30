@@ -155,7 +155,14 @@ none
 ## Spesifications
 none
 ## Compability
-`None` dan `NoneType` adalah fitur bawaan Python yang didukung di semua versi Python 3, serta sudah tersedia di Python 2 meskipun versi tersebut tidak lagi didukung secara resmi. Fitur ini berjalan di Windows, macOS, dan Linux sesuai interpreter Python yang terpasang.
+| Teknologi / Versi | Dukungan `None` | Dukungan `f-string` | Keterangan |
+| :--- | :---: | :---: | :--- |
+| Python 3.6 ke atas | Ya | Ya | Nilai `None`, tipe `NoneType`, pemeriksaan `is` / `is not`, serta *f-string* didukung penuh sehingga kode penyelesaian tantangan dan contoh berjalan tanpa error. |
+| Python 3.0 – 3.5 | Ya | Tidak | Nilai `None` dan pemeriksaan `is None` didukung penuh, tetapi penggunaan *f-string* menghasilkan *SyntaxError* sehingga perlu diubah ke `.format()`. |
+| Python 2 (tidak lagi didukung resmi) | Ya | Tidak | Nilai `None` dan `is None` didukung, namun *f-string* belum tersedia dan versi ini sudah tidak lagi didukung resmi. |
+| Sistem Operasi (Windows, macOS, Linux) | Ya | Ya | Bergantung pada versi interpreter Python lokal yang terpasang, atau dapat dijalankan langsung melalui editor interaktif di browser. |
+| Framework & Library Python (Django, Flask, Pandas, NumPy) | Ya | Ya | Fitur inti Python yang dapat dipakai langsung untuk menandai nilai kosong; pada Pandas dan NumPy tetap perhatikan perbedaannya dengan `NaN`. |
+
 ## Reference
 
-- https://www.w3schools.com/python/python_none.asp
+W3Schools. (n.d.). *Python None code challenge*. https://www.w3schools.com/python/python_challenges_none.asp
