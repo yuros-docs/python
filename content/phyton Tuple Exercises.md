@@ -1,17 +1,17 @@
 ---
 date: 2026-12-28 15:40:00 +0700
-title: Tuple Exercises
-group: Tuple Python
+title: latihan tuple
+group: tuple python
 sorts: 66
 terms: programming
-owner: Tiara Sasa Sabilah
-description: Latihan soal tentang tuple di Python
+owner: tiara sasa sabilah
+description: latihan soal tentang tuple di python
 ---
-# General
-## Tuple Exercises
+## General
+**Tuple Exercises**  
 Latihan ini dipakai untuk mengulang materi tuple dan mengetahui pemahaman tetang tuple sudah sampai mana, coba kerjakan dulu sebelum melihat jawabannya.
 
-# Attributes
+## Attributes
 | Materi | Pengertian |
 |---|---|
 | Akses | Mengambil item lewat indeks |
@@ -19,8 +19,8 @@ Latihan ini dipakai untuk mengulang materi tuple dan mengetahui pemahaman tetang
 | Loop | Membaca item satu per satu |
 | Join | Menggabungkan tuple |
 
-# Examples
-## Examples 1: Mengakses item
+## Examples
+**Examples 1: Mengakses item**  
 **1. Soal:** Tampilkan item kedua dari `("apel", "pisang", "ceri")`.  
 **Jawaban:**  
 buah = ("apel", "pisang", "ceri")  
@@ -51,7 +51,7 @@ print(t[1:4])
 t = ("teh", "kopi")  
 print("kopi" in t)  
 
-## Examples 2: Menghitung item
+**Examples 2: Menghitung item**  
 **1. Soal:** Tampilkan jumlah item di dalam tuple.  
 **Jawaban:**  
 angka = (4, 8, 15, 16)  
@@ -82,7 +82,7 @@ print(len(t))
 t = (70, 80, 90)  
 print(sum(t) / len(t))  
 
-## Examples 3: Mengubah nilai
+**Examples 3: Mengubah nilai**   
 **1. Soal:** Ganti `"biru"` menjadi `"kuning"`.  
 **Jawaban:**  
 warna = ("merah", "biru")  
@@ -127,7 +127,7 @@ t = (3, 1, 2)
 t = tuple(sorted(t))  
 print(t)  
 
-## Examples 4: Unpacking
+**Examples 4: Unpacking**   
 **1. Soal:** Ambil item pertama ke `awal` dan sisanya ke `sisa`.  
 **Jawaban:**  
 nilai = (90, 80, 70)  
@@ -160,7 +160,7 @@ print(tengah)
 nama, _ = ("Sari", 17)
 print(nama)  
 
-## Examples 5: Loop  
+**Examples 5: Loop**   
 **1. Soal:** Tampilkan semua nama satu per satu.  
 **Jawaban:**  
 nama = ("Andi", "Sari")  
@@ -198,7 +198,7 @@ while i < len(t):
     print(t[i])  
     i += 1  
  
-## Examples 6: Join
+**Examples 6: Join**  
 **1. Soal:** Gabungkan dua tuple.  
 **Jawaban:**  
 a = (1, 2)  
@@ -226,7 +226,7 @@ print((0,) * 4)
 t = (1, 2) + (3, 4, 5)  
 print(len(t))   
 
-## Examples 7: Method
+**Examples 7: Method**   
 **1. Soal:** Hitung berapa kali angka 5 muncul.  
 **Jawaban:**  
 angka = (5, 2, 5, 9, 5)  
@@ -252,17 +252,17 @@ print((1, 2).count(9))
 **Jawaban:**  
 print((4, 1, 4, 2).index(4, 1))  
 
-# Security and Privacy
+## Security and Privacy
 Tidak ada dampak khusus.  
 
-# Technical Summary
+## Technical Summary
 Latihan mencakup akses, pengubahan, unpacking, perulangan, penggabungan, dan method tuple.  
 
-# Specifications
+## Specifications
 Tuple adalah tipe data bawaan Python.  
 
-# Compatibility
+## Compatibility
 Semua jawaban bisa dijalankan di Python 3.  
 
-# References
+## References
 W3Schools: https://www.w3schools.com/python/python_tuples_exercises.asp 
