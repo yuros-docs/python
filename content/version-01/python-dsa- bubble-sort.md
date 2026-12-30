@@ -11,15 +11,15 @@ description: "Python DSA -- Bubble Sort Translation"
 ## General
 
 
-## DSA- Bubble Sort
+  DSA- Bubble Sort
 Bubble Sort Adalah Sebuah Algoritma Yang Menyortir Sebuah Array Dari Sebuah Nilai Terkecil Menuju Sebuah Nilai Terbesar.
-  ###
+  
   Bagamiana Itu Bekerja:
 1. Pergi Melalui Sebuah Array, Satu Data Untuk Satu Waktu.
 2. Untuk Setiap Data, Bandingkan Sebuah Data Dengan Data Selanjutnya.
 3. Jika Sebuah Data Itu Lebih Besar Daripada Selanjutnya, Tukar Sebuah Data  Menjadikan Data Terbesar Keluar Terakhir.
 4. Pergi Menuju Sebuah Array Dengan Waktu Sebanyak Data Yang Ada Di Sebuah Array.
-  ### Panduan Langkah Manual 
+    Panduan Langkah Manual 
 Sebelum Kita Mengimplementasikan Sebuah Algoritma Bubble Sort Di Sebuah Bahasa Pemograman, Mari JalankanSecara Manual Melalui Sebuah Array Pendek Untuk Sekali, Untuk Memahaminya.
 Langkah 1: Kita Mulai Dengan Array Yang Belum Disortir
 [7, 12, 9, 11, 3]
@@ -38,7 +38,7 @@ Langkah 7: Lihat Ke 12 dan 3, Apakah Kita Perlu Menukar Mereka? Ya.
 Langkah 8: Menukar 12 Dan 3 Menjadikan 3 Keluar Terlebih Dahulu.
 [7, 9, 11,3, 12]
 Ulangi Sampai Tidak Ada Penukaran Yang Dibutuhkan Dan Kamu Akan Mendapatkan Sorted Array. 
-### Implementasi Bubble Sort Di Python
+  Implementasi Bubble Sort Di Python
 Untuk Mengimplementasikan Sebuah Algoritma Bubble Sort, Kita Butuh:
 1.  Sebuah Array Dengan Data-Data untuk Disortir.
 2. Sebuah Inner Loop Yang Berjalan Melalui Sebuah Array Dna Menukar-nukar Data Jika Sebuah Data Pertama itu Lebih besar Daripada Sebuah Data Selanjutnya. Loop Ini Harus Melalui Satu nilai Setiap Kali Itu Berjalan.
@@ -53,7 +53,7 @@ for i in range(n-1):
       mylist[j], mylist[j+1] = mylist[j+1], mylist[j]
 
 print(mylist)
-  ### Peningkatan Bubble Sort
+    Peningkatan Bubble Sort
 Sebuah Algoritma Bubble Sort Dapat Ditingkatkan Sedikit.
 Bayangkan Bahwa Sebuah Array Itu Hampir Selesai Disortir, Dengan Angka Terkecil Di Awal, Seperti Contoh Berikut:
 Mylist= [7, 3, 9, 12, 11]
@@ -75,7 +75,7 @@ for i in range(n-1):
 
 print(mylist)
 ```
-  ### Kompleksitas Waktu Bubble Sort
+   Kompleksitas Waktu Bubble Sort
 Sebuah Loop Algoritma Bubble Sort Melalui Setiap Data Di dalam Array, Membandingkannya Ke Sebuah Nilai Di Sampingnya. Jadi Untuk Sebuah Array Bernilai n, Harus ada n untuk Perbandingan Di Satu Loop.
 Dan Setelah Satu Loop, Sebuah Array Akan Berjalan Memutar Lagi Dan Lagi Dengan n Waktu.
 ini Berarti  Ada Perbandingan N * N Ynag Telah Selesai Secara Keseluruhan, Jadi Sebuah kompleksitas Waktu Untuk Bubble Sort Adalah : O(n2)
@@ -88,7 +88,7 @@ Komponen | Keterangan |
 |Swapped = True | Mengubah penanda menjadi True sebagai bukti bahwa ada pertukaran data pada putaran tersebut|
 
 ## Example
-###  code snipet 1
+###  code snippet 1
 Pencarian Basic
 ```python
 produk = [
@@ -109,7 +109,7 @@ for i in range(n - 1):
 
 print(produk)
 ```
-###  code snipet 2
+###  code snippet 2
 
 ```python
 mylist = [7, 3, 9, 12, 11]
@@ -126,7 +126,7 @@ for i in range(n - 1):
         print("Sudah terurut, berhenti lebih awal!")
         break
 ```
-###  code snipet 3
+###  code snippet 3
 ```python
 def bubble_sort(arr):
     n = len(arr)
@@ -143,9 +143,9 @@ def bubble_sort(arr):
 data_nilai = [85, 70, 95, 60, 80]
 print(bubble_sort(data_nilai))  # Output: [60, 70, 80, 85, 95]
 ```
-###  code snipet 4
+###  code snippet 4
 
-```Python
+```python
 buah = ["Mangga", "Apel", "Jeruk", "Pisang", "Anggur"]
 n = len(buah)
 
@@ -160,8 +160,8 @@ for i in range(n - 1):
 
 print(buah)  # Output: ['Anggur', 'Apel', 'Jeruk', 'Mangga', 'Pisang']
 ```
-###  code snipet 5
-```Python
+###  code snippet 5
+```python
 angka = [7, 3, 9, 12, 11]
 n = len(angka)
 
