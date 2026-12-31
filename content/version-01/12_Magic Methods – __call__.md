@@ -1,43 +1,50 @@
----
-date: 2026-12-28T09:00:00+07:00
-title: "Magic Methods – __call__"
-group: Python
-sorts: 12
-terms: "Python, Magic Methods, __call__"
-owner: "Nadine Aryani Sastra"
-description: "Dokumentasi Python __call__() Method yang memungkinkan objek dipanggil seperti sebuah fungsi menggunakan sintaks object()."
----
 
-# Magic Methods – __call__
+| Item | Keterangan |
+|---|---|
+| Date | 2026-12-28T09:00:00+07:00 |
+| Title | Python Magic Methods (__call__) |
+| Group | python |
+| Sorts | 12 |
+| Terms | programing |
+| Owner | Nadine Aryani Sastra |
+| Description | Penjelasan magic method __call__() dalam Python yang memungkinkan objek dipanggil seperti fungsi menggunakan sintaks object(). |
+
+# Python Magic Methods
 
 ## General
 
-`__call__()` merupakan salah satu Magic Method dalam Python yang memungkinkan sebuah objek dipanggil seperti sebuah fungsi menggunakan sintaks `object()`.
+**Magic methods** (disebut juga *special methods* atau *dunder methods*) adalah method khusus dalam Python yang namanya diawali dan diakhiri dengan dua garis bawah (`__`). Salah satu contohnya adalah `__call__()`.
 
-Dengan mendefinisikan method `__call__()`, sebuah objek dapat menjalankan instruksi tertentu ketika dipanggil menggunakan tanda kurung `()`.
+Method `__call__()` memungkinkan sebuah objek dipanggil seperti fungsi menggunakan tanda kurung `()`.
 
-Pada contoh W3Schools, method ini digunakan untuk membuat objek `ClickCounter` yang dapat menghitung jumlah klik setiap kali objek tersebut dipanggil.
+Berbeda dengan fungsi biasa, objek yang memiliki method `__call__()` dapat menyimpan dan mempertahankan kondisi atau nilainya sendiri di antara setiap pemanggilan.
 
-Berbeda dengan fungsi biasa, objek dapat menyimpan dan mengingat kondisi atau nilainya sendiri di antara setiap pemanggilan.
+| Kode yang ditulis | Method yang dijalankan Python |
+|---|---|
+| `ClickCounter()` | `__init__()` |
+| `button_clicks()` | `__call__()` |
+| `button_clicks()` berulang kali | `__call__()` dijalankan setiap pemanggilan |
 
 ## Attribute
 
-- **Nama method:** `__call__()`
-- **Kategori:** Magic Methods atau Dunder Methods.
-- **Fungsi:** Memungkinkan objek dipanggil seperti fungsi.
-- **Sintaks:** `object()`.
-- **Parameter:** `self`, yang mengacu pada objek saat ini.
-- **Atribut contoh:** `clicks`, digunakan untuk menyimpan jumlah pemanggilan.
-- **Operasi:** Menambahkan nilai `clicks` sebanyak 1 setiap kali objek dipanggil.
-- **Hasil:** Mengembalikan jumlah pemanggilan objek.
+| Nama | Jenis | Keterangan |
+|---|---|---|
+| `ClickCounter` | Class | Cetakan untuk membuat objek penghitung klik |
+| `self` | Parameter | Merujuk pada objek itu sendiri |
+| `clicks` | Instance attribute | Menyimpan jumlah pemanggilan objek |
+| `__init__(self)` | Magic method | Menginisialisasi nilai awal objek |
+| `__call__(self)` | Magic method | Memungkinkan objek dipanggil seperti fungsi |
+| `self.clicks = 0` | Instance attribute | Mengatur nilai awal jumlah klik menjadi 0 |
+| `self.clicks += 1` | Operasi | Menambahkan jumlah klik sebanyak 1 |
+| `return self.clicks` | Return statement | Mengembalikan jumlah pemanggilan objek |
+| `button_clicks` | Object | Instance dari class `ClickCounter` |
 
 ## Example
 
-### 1. Contoh penggunaan `__call__()`
-
-Berikut contoh kode dari W3Schools untuk membuat objek `ClickCounter` yang dapat dipanggil seperti fungsi dan menghitung jumlah pemanggilan.
+Solusi lengkap untuk penggunaan Magic Method `__call__()`:
 
 ```python
+# Create the ClickCounter class
 class ClickCounter:
     def __init__(self):
         self.clicks = 0
@@ -46,8 +53,11 @@ class ClickCounter:
         self.clicks += 1
         return self.clicks
 
+
+# Create an object
 button_clicks = ClickCounter()
 
+# Call the object
 print(button_clicks())
 print(button_clicks())
 print(button_clicks())
@@ -60,8 +70,41 @@ print(button_clicks())
 2
 3
 ```
-### 2. Contoh penggunaan `__call__()`
 
+### Code Snippet 1: Membuat class `ClickCounter`
+
+```python
+class ClickCounter:
+    def __init__(self):
+        self.clicks = 0
+```
+
+### Code Snippet 2: Method `__call__()`
+
+```python
+class ClickCounter:
+    def __init__(self):
+        self.clicks = 0
+
+    def __call__(self):
+        self.clicks += 1
+        return self.clicks
+
+
+button_clicks = ClickCounter()
+
+print(button_clicks())
+```
+
+**Output:**
+
+```text
+1
+```
+
+### Code Snippet 3: Contoh class `Greeting`
+
+```python
 class Greeting:
     def __init__(self, nama):
         self.nama = nama
@@ -72,11 +115,17 @@ class Greeting:
 sapa = Greeting("Nadine")
 
 print(sapa())
+```
 
+**Output:**
+
+```text
 Halo, Nadine!
+```
 
-### 3. Contoh penggunaan `__call__()`
+### Code Snippet 4: Contoh class `Persegi`
 
+```python
 class Persegi:
     def __init__(self, sisi):
         self.sisi = sisi
@@ -84,14 +133,21 @@ class Persegi:
     def __call__(self):
         return self.sisi * self.sisi
 
+
 persegi = Persegi(5)
 
 print(persegi())
+```
 
-output:25
+**Output:**
 
-### 4. Contoh penggunaan `__call__()`
+```text
+25
+```
 
+### Code Snippet 5: Contoh class `Belanja`
+
+```python
 class Belanja:
     def __init__(self, harga, jumlah):
         self.harga = harga
@@ -99,111 +155,33 @@ class Belanja:
 
     def __call__(self):
         return self.harga * self.jumlah
+
 
 barang = Belanja(10000, 3)
 
 print(barang())
+```
 
-output: 30000
+**Output:**
 
-### 5. Contoh penggunaan `__call__()`
-
-# contoh 1
-class Nilai:
-    def __init__(self, nilai1, nilai2, nilai3):
-        self.nilai1 = nilai1
-        self.nilai2 = nilai2
-        self.nilai3 = nilai3
-
-    def __call__(self):
-        return (self.nilai1 + self.nilai2 + self.nilai3) / 3
-
-siswa = Nilai(80, 90, 85)
-
-print(siswa())
-
-output : 85.0
-
-# contoh 2
-class Persegi:
-    def __init__(self, sisi):
-        self.sisi = sisi
-
-    def __call__(self):
-        return self.sisi * self.sisi
-
-persegi = Persegi(5)
-
-print(persegi())
-
-output 
-25
-
-# contoh 3
-
-class Belanja:
-    def __init__(self, harga, jumlah):
-        self.harga = harga
-        self.jumlah = jumlah
-
-    def __call__(self):
-        return self.harga * self.jumlah
-
-barang 
-belanja(10000, 3)
-
-print(barang())
-
-ouput 
+```text
 30000
-
-# contoh 4 
-
-class Greeting:
-    def __init__(self, nama):
-        self.nama = nama
-
-    def __call__(self):
-        return f"Halo, {self.nama}! Selamat datang."
-
-sapa = Greeting("Nadine")
-
-print(sapa())
-
-output
-Halo, Nadine! Selamat datang.
-
-# contoh 5
-
-class Kubus:
-    def __init__(self, sisi):
-        self.sisi = sisi
-
-    def __call__(self):
-        return self.sisi ** 3
-
-kubus = Kubus(4)
-
-print(kubus())
-
-output
-64
-
-### 2. Penjelasan Kode
+```
+### Penjelasan Kode
 
 1. `class ClickCounter:` membuat class bernama `ClickCounter`.
 2. `def __init__(self):` merupakan method inisialisasi yang dijalankan ketika objek dibuat.
 3. `self.clicks = 0` mengatur nilai awal jumlah klik menjadi 0.
-4. `def __call__(self):` mendefinisikan Magic Method yang memungkinkan objek dipanggil seperti fungsi.
+4. `def __call__(self):` mendefinisikan magic method yang memungkinkan objek dipanggil seperti fungsi.
 5. `self.clicks += 1` menambahkan nilai `clicks` sebanyak 1 setiap kali objek dipanggil.
 6. `return self.clicks` mengembalikan jumlah klik terbaru.
 7. `button_clicks = ClickCounter()` membuat objek dari class `ClickCounter`.
 8. `print(button_clicks())` memanggil objek dan menampilkan jumlah pemanggilan.
 9. Pemanggilan berikutnya akan menambah jumlah klik menjadi 2, kemudian 3.
 
-### 3. Cara Kerja `__call__()`
+### Cara Kerja `__call__()`
 
-Ketika objek `button_clicks` dipanggil menggunakan tanda kurung `()`, Python menjalankan method `__call__()`.
+Ketika objek dipanggil menggunakan tanda kurung `()`, Python akan menjalankan method `__call__()`.
 
 Prosesnya sebagai berikut:
 
@@ -213,22 +191,19 @@ Prosesnya sebagai berikut:
 4. Pemanggilan ketiga menambah nilai `clicks` menjadi 3.
 5. Setiap pemanggilan mengembalikan nilai terbaru dari `clicks`.
 
-### 4. Catatan Penting
+### Catatan Penting
 
-Pada materi W3Schools dijelaskan bahwa:
+- `button_clicks` merupakan sebuah objek, bukan fungsi biasa.
+- Method `__call__()` memungkinkan objek digunakan dengan sintaks pemanggilan fungsi, yaitu `()`.
+- Objek dapat menyimpan kondisi atau nilainya sendiri di antara setiap pemanggilan.
+- Method `__call__()` dapat menerima parameter tambahan selain `self` jika diperlukan.
+- Nilai yang dikembalikan oleh `__call__()` bergantung pada perintah `return` yang ditentukan dalam class.
 
-- `button_clicks` merupakan sebuah objek, bukan fungsi.
-- Method `__call__()` memungkinkan objek digunakan dengan sintaks yang sama seperti pemanggilan fungsi, yaitu `()`.
-- Objek dapat mengingat kondisi atau nilainya sendiri di antara setiap pemanggilan.
-- Pada contoh, jumlah klik akan terus bertambah setiap kali objek dipanggil.
-
-### 5. Latihan
+### Latihan
 
 **Pertanyaan:** What does `__call__()` let you do?
 
-Artinya:
-
-Apa yang dapat dilakukan dengan method `__call__()`?
+Artinya: Apa yang dapat dilakukan dengan method `__call__()`?
 
 **Pilihan jawaban:**
 
@@ -244,49 +219,44 @@ Apa yang dapat dilakukan dengan method `__call__()`?
 
 ## Security and Privacy
 
-Materi sumber tidak membahas aspek keamanan dan privasi secara khusus. Oleh karena itu, tidak terdapat informasi keamanan atau privasi tambahan yang dapat dijelaskan berdasarkan materi tersebut.
+- Hindari menyimpan informasi sensitif seperti password, token, atau data pribadi dalam atribut objek yang dapat diakses melalui proses pemanggilan.
+- Lakukan validasi terhadap parameter yang diterima oleh `__call__()` untuk menghindari input yang tidak sesuai.
+- Hindari menjalankan perintah berbahaya atau input yang tidak tepercaya di dalam method `__call__()`.
+- Pastikan objek hanya menjalankan operasi sesuai dengan tujuan dan fungsi class yang dibuat.
 
 ## Technical Summary
 
-- `__call__()` merupakan salah satu Magic Method dalam Python.
-- Method ini memungkinkan objek dipanggil seperti fungsi.
-- Pemanggilan objek menggunakan sintaks `object()`.
-- Pada contoh, class `ClickCounter` digunakan untuk menghitung jumlah pemanggilan objek.
-- Atribut `clicks` menyimpan jumlah pemanggilan objek.
-- Setiap kali objek dipanggil, nilai `clicks` bertambah 1.
-- Objek dapat mempertahankan nilai atau kondisinya di antara setiap pemanggilan.
+1. `__call__()` merupakan salah satu Magic Method dalam Python.
+2. Method ini memungkinkan sebuah objek dipanggil seperti fungsi.
+3. Pemanggilan objek menggunakan sintaks `object()`.
+4. `__init__()` digunakan untuk menginisialisasi objek ketika dibuat.
+5. `__call__()` dijalankan setiap kali objek dipanggil menggunakan tanda kurung.
+6. Objek dapat mempertahankan nilai atau kondisinya di antara setiap pemanggilan.
+7. Pada contoh `ClickCounter`, atribut `clicks` bertambah 1 setiap kali objek dipanggil.
 
 ## Spesifications
 
-| Aspek | Keterangan |
+| Item | Spesifikasi |
 |---|---|
-| Nama method | `__call__()` |
-| Jenis | Magic Method / Dunder Method |
-| Fungsi utama | Memungkinkan objek dipanggil seperti fungsi |
-| Sintaks | `object()` |
-| Class contoh | `ClickCounter` |
-| Atribut | `clicks` |
-| Nilai awal | `0` |
-| Operasi | Menambahkan nilai `clicks` sebanyak 1 |
-| Nilai output | `1`, `2`, `3` |
-| Nilai yang dikembalikan | Jumlah pemanggilan objek |
+| Bahasa | Python 3 |
+| Paradigma | Object-Oriented Programming |
+| Jenis method | Magic Method / Dunder Method |
+| Method utama | `__call__()` |
+| Class contoh | `ClickCounter`, `Greeting`, `Persegi`, `Belanja`, `Nilai`, `Kubus` |
+| Versi minimum untuk contoh | Python 3.6 (karena penggunaan f-string) |
+| Dependensi eksternal | Tidak ada |
 
 ## Compability
 
-Materi sumber tidak mencantumkan versi Python atau informasi kompatibilitas secara khusus. Dengan demikian, versi kompatibilitas tidak ditentukan dalam dokumen ini.
+| Teknologi | Kompatibel | Keterangan |
+|---|---|---|
+| Python 3.6 ke atas | Ya | Semua contoh dapat dijalankan |
+| Python 3.0 sampai 3.5 | Sebagian | `__call__()` didukung, tetapi f-string belum tersedia |
+| Python 2.7 | Sebagian | Magic Method `__call__()` didukung, tetapi f-string tidak tersedia |
+| VS Code | Ya | Memerlukan Python terpasang; ekstensi Python disarankan |
+| Jupyter Notebook | Ya | Dapat dijalankan menggunakan kernel Python yang sesuai |
 
-| Aspek | Keterangan |
-|---|---|
-| Bahasa pemrograman | Python |
-| Fitur | Magic Method `__call__()` |
-| Kompatibilitas | Python 2 dan Python 3 |
-| Jenis pemanggilan | Pemanggilan objek menggunakan tanda kurung `()` |
-| Dukungan OOP | Mendukung konsep Object-Oriented Programming (OOP) |
-| Ketergantungan | Tidak memerlukan library tambahan |
-| Implementasi | Dapat digunakan pada class yang mendefinisikan method `__call__()` |
-| Platform | Windows, Linux, dan macOS |
-| Interpreter | CPython dan implementasi Python lainnya |
+## Reference
 
-## Reference (APA Style)
+- W3Schools. (n.d.). *Python magic method __call__()*. https://www.w3schools.com/python/python_magic_call.asp
 
-- W3Schools. (n.d.). Python Magic Method __call__(). https://www.w3schools.com/python/python_magic_call.asp
