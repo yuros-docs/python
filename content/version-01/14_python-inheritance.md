@@ -1,5 +1,5 @@
 ---
-date: 2026-12-24T09:00:00+0700
+date: 2026-12-24T09:00:00+07:00
 title: Python Inheritance
 group: python
 sorts: 14
@@ -142,7 +142,7 @@ Jawaban: `pass`
 3. Urutan pencarian pada banyak class disebut **MRO** (*Method Resolution Order*).
 4. `super()` memanggil method berikutnya dalam urutan MRO.
 
-## Specifications
+## Spesifications
 
 | Item | Spesifikasi |
 |---|---|
@@ -152,7 +152,7 @@ Jawaban: `pass`
 | Dukungan multiple inheritance | Ada |
 | Dependensi eksternal | Tidak ada |
 
-## Compatibility
+## Compability
 
 | Teknologi | Kompatibel | Keterangan |
 |---|---|---|
