@@ -140,7 +140,7 @@ Pada implementasi yang ditingkatkan, nilai terkecil ditukar dengan nilai pada po
 Time Complexity: O(n²)
 
 
-## Specification
+## Spesifications
 - Menggunakan list Python sebagai tempat penyimpanan data.
 - Membandingkan nilai untuk menemukan nilai terkecil.
 - Menggunakan indeks untuk menentukan posisi nilai.
