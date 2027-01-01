@@ -1,214 +1,182 @@
 ---
-date: 2026-12-28T22:20:00+07:00
-title: "python sqlite - intro"
-group: "python sqlite"
-sorts: 254
-terms: "programing"
-owner: muhammad fathir fauzan
-description: "documentation about python sqlite - intro on w3schools website."
+date: 2026-12-29T09:00:00+07:00
+title: "python-sqlite-intro"
+group: "DSA"
+sorts: 253
+terms: "Python Documentation"
+owner: Tiara Nurul Ajri
+description: "Python SQLite- Intro- Translation"
 ---
 
 ## General
-SQLite adalah sistem manajemen basis data yang digunakan untuk menyimpan dan mengelola data. SQLite menyimpan seluruh database dalam satu file dan dapat digunakan langsung melalui Python menggunakan modul sqlite3. 
+  Python SQLite
 
-Python sudah menyediakan modul sqlite3, sehingga tidak perlu memasang perangkat lunak tambahan untuk mulai menggunakan SQLite. 
+   Kenapa Menggunakan Sebuah Database?
+Saat Sebuah Program Python Berakhir, Variabelnya Hilang/Pergi. Jika Kamu Ingin Menyimpan Data Sampai Waktu Selanjutnya Program Berjalan, Seperti Skor Tinggi, Catatan Atau Sebuah To-Do List, Kamu Perlu Menyimpannya Di Suatu tempat.
+Sebuah Database Adalah Sebuah Tempat Untuk Menyimpan Data. Itu Juga Membuat muddah Untuk Ditemukan, Disusun Dan Diubah Datanya Ke Depannya.
 
-**Cara kerja:** 
-1. Impor modul sqlite3.
-2. Hubungkan Python dengan database menggunakan sqlite3.connect().
-3. Buat cursor menggunakan con.cursor().
-4. Jalankan perintah SQL menggunakan cur.execute().
-5. Simpan perubahan menggunakan con.commit().
-6. Ambil data menggunakan cur.fetchall().
+### Apa Itu SQLite?
+SQLite Adalah Database Ynag Menyimpan Seluruh Datanya Di Satu File.
+- SQLite Dibangun Di Dalam Python, Di Dalam Modul 'sqlite3', Jadi Tidak Ada Yang Di Install
+- Tidak Ada Server Database Untk Diurus
+- SQLite Digunakan Di Telepon Genggam, Berbagai Web Browser, Dan Program Lainnya
 
-## Attribute
-- SQLite: Sistem basis data yang menyimpan data dalam satu file.
-- sqlite3: Modul Python yang menyediakan antarmuka untuk menggunakan SQLite.
-- Connection: Objek yang digunakan untuk menghubungkan program Python dengan database.
-- Cursor: Objek yang digunakan untuk menjalankan perintah SQL.
-- Execute: Metode untuk menjalankan perintah SQL.
-- Commit: Metode untuk menyimpan perubahan pada database.
-- Fetchall: Metode untuk mengambil seluruh baris hasil query.
+Untuk Bekerja Dengan Database, Kmau Menggunakan SQL, Bahasa Dari Berbagai Database, Kamu tidak perlu Mengetahui SQL Dari Awal. Tutorial Ini Menjelaskan Penjelasan SQL Saat Kita Menggunakannya
+### Database Pertamamu
+Contoh Ini Membuat Database Dengan Tabel, Menambahkan Baris Ke Tabel, Dan Membaca Barisnya Kembali:
+ Contoh: 
+ ```python
+ import sqlite3
 
-## Example
-
-###  code snipet 1 - Membuat Database dan Menampilkan Data Pemain
-```
-import sqlite3
-
-con = sqlite3.connect(":memory:") 
+con = sqlite3.connect(":memory:")
 cur = con.cursor()
 
 cur.execute("""
   CREATE TABLE players
   (name TEXT, score INTEGER)
-""") 
-
+""")
 cur.execute("""
   INSERT INTO players
   VALUES ('Emil', 120)
 """)
-
 con.commit()
 
 cur.execute("SELECT * FROM players")
 print(cur.fetchall())
 ```
-**Output:**
-```
-[('Emil', 120)]
-```
-**Penjelasan:** Program membuat database sementara, membuat tabel players, memasukkan data pemain, kemudian menampilkan seluruh data menggunakan SELECT.
+    Penjelasan Contoh
+- 'import' sqlite3 Mengimport Modul sqlite3
+- sqlite3.connect() Membuka Sebuah Database, Dan Mengembalikan Sebuah Koneksi. Kita Menyimpannya Di Variabel Bernama 'con'
+- con.cursor()Membuat Sebuah Kursor, cur. Kamu Menggunakan Kursornya Unuk Menjalankan Pernyataan SQL.
+- Cur.execute() Menjalankan Satu PernyataanSQL.
+- Cur Commit() Menyimpan Perubahan Di Database.
+- Cur.fetchall() Mengembalikan Baris-Baris Dari Pernyataan 'SELECT', Sebagai Daftar.
+Sebuah Pernyataan SQL Ditulis Di Tanda Kutip Rangkap Tiga, Sebagai String Multi-Baris, Sehingga Dapat Dipisah Ke Dalam Beberapa Baris.
 
-###  code snipet 2 - Menyimpan Data Siswa 
-```
+Berikut Adalah Tiga Pernyataan Sql Dalam Contoh Tersebut:
+
+|Pernyataan | Apa Yang Dijalankan |
+|--- |--- |
+|Create Table | Menyiptakan Sebuah Tabel Bernama Pemain Dengan Sebuah Kolom Nama Dan Skor|
+|Insert Into| Menambahkan Baris Di Tabel |
+|Select| Membaca Barisan Dari Sebuah Tabel. (*) Berarti Seluruh Kolom |
+#### Memory Atau File?
+Nama Spesial " :memory:" Membuat Sebuah Database Di Memori Komputer, bukan Di Sebuah File. Setiap Kali Kmau Menjalankan Program, Kamu Mendapatkan Database Kosong Dan Baru, Dan Saat Program Berakhir, Database Tersebut Hilang.
+
+Ini Sempurna Untuk Belajar, Karena Setiap Contoh Dimulai Baru. Itulah Kenapa Kebanyakan Contoh Di Tutorial Ini Menggunakan ":memory:".
+Tapi Ini Juga Berarti Setiap Contoh Harus Dibuatkan Tabel Da Menambahkan Baris Lagi. Jadi Di Bab Selanjutnya, Contoh-Contoh Di Halaman Hanya Menampilkan Bagian Dari Kode Tentang Bab Itu. Coba"TRY it Yourself' untuk Melihat KOde Lengkap. 
+Unutk Menyimpan Data, Tulis Sebuah Nama File Daripada ":memory:". 
+## Attribute
+Komponen | Keterangan |
+|:--- |:--- |
+| con = sqlite3.connect(":memory:") | Membuka koneksi ke database. Parameter ":memory:" berarti database dibuat secara sementara di RAM (sangat cepat dan otomatis hilang saat program selesai) |
+| cur = con.cursor() |  "perantara" atau "penunjuk" yang bertugas mengirimkan perintah SQL ke database dan mengambil hasil kembaliannya|
+
+## Example
+###  code snippet 1
+```python
 import sqlite3
 
-con = sqlite3.connect(":memory:") 
+con = sqlite3.connect(":memory:")
 cur = con.cursor()
 
-cur.execute("""
-  CREATE TABLE students
-  (name TEXT, age INTEGER)
-""") 
+cur.execute("CREATE TABLE produk (nama TEXT, harga INTEGER)")
 
-cur.execute("""
-  INSERT INTO students
-  VALUES ('Andi', 17)
-""")
-
+daftar_produk = [
+    ("Buku", 15000),
+    ("Pulpen", 5000),
+    ("Penggaris", 7000)
+]
+cur.executemany("INSERT INTO produk VALUES (?, ?)", daftar_produk)
 con.commit()
 
-cur.execute("SELECT * FROM students")
+cur.execute("SELECT * FROM produk")
 print(cur.fetchall())
-```
-**Output:**
-```
-[('Andi', 17)]
-```
-**Penjelasan:** Program membuat tabel students, menyimpan nama dan usia siswa, kemudian mengambil data yang telah dimasukkan.
+# Output: [('Buku', 15000), ('Pulpen', 5000), ('Penggaris', 7000)]
 
-###  code snipet 3 - Menyimpan Data Buku
 ```
+###  code snippet 2
+
+```python
 import sqlite3
 
-con = sqlite3.connect(":memory:") 
+con = sqlite3.connect(":memory:")
 cur = con.cursor()
 
-cur.execute("""
-  CREATE TABLE books
-  (title TEXT, year INTEGER)
-""") 
-
-cur.execute("""
-  INSERT INTO books
-  VALUES ('Python Dasar', 2025)
-""")
-
+cur.execute("CREATE TABLE siswa (nama TEXT, nilai INTEGER)")
+cur.execute("INSERT INTO siswa VALUES ('Andi', 85), ('Budi', 92), ('Citra', 78)")
 con.commit()
 
-cur.execute("SELECT * FROM books")
-print(cur.fetchall())
-```
-**Output:**
-```
-[('Python Dasar', 2025)]
-```
-**Penjelasan:** Program membuat tabel books untuk menyimpan judul dan tahun terbit buki, kemudian menampilkan data tersebut.
+cur.execute("SELECT * FROM siswa WHERE nilai > ?", (80,))
+print(cur.fetchone())
+# Output: ('Andi', 85)
 
-###  code snipet 4 - Menyimpan Data Barang
 ```
+###  code snippet 3
+```python
 import sqlite3
 
-con = sqlite3.connect(":memory:") 
+con = sqlite3.connect(":memory:")
 cur = con.cursor()
 
-cur.execute("""
-  CREATE TABLE products
-  (name TEXT, price INTEGER)
-""") 
+cur.execute("CREATE TABLE tugas (judul TEXT, status TEXT)")
+cur.execute("INSERT INTO tugas VALUES ('Belajar Python', 'Belum'), ('Olahraga', 'Belum')")
 
-cur.execute("""
-  INSERT INTO products
-  VALUES ('Keyboard', 150000)
-""")
-
+# Ubah status dan hapus salah satu data
+cur.execute("UPDATE tugas SET status = 'Selesai' WHERE judul = 'Belajar Python'")
+cur.execute("DELETE FROM tugas WHERE judul = 'Olahraga'")
 con.commit()
 
-cur.execute("SELECT * FROM products")
+cur.execute("SELECT * FROM tugas")
 print(cur.fetchall())
-```
-**Output:**
-```
-[('Keyboard', 150000)]
-```
-**Penjelasan:** Program menyimpan nama dan harga baranv ke dalam tabel products, kemudian mengambil seluruh data dari tabel.
+# Output: [('Belajar Python', 'Selesai')]
 
-###  code snipet 5 - Menyimpan Data Karyawan
 ```
+###  code snippet 4
+
+```python
 import sqlite3
 
-con = sqlite3.connect(":memory:") 
+with sqlite3.connect("skor_game.db") as con:
+    cur = con.cursor()
+    cur.execute("CREATE TABLE IF NOT EXISTS leaderboard (username TEXT, poin INTEGER)")
+    cur.execute("INSERT INTO leaderboard VALUES (?, ?)", ("Rina", 450))
+
+    cur.execute("SELECT * FROM leaderboard")
+    print(cur.fetchall())
+# Output: [('Rina', 450)] (File skor_game.db otomatis dibuat di folder kerja)
+
+```
+###  code snippet 5
+```python
+import sqlite3
+
+con = sqlite3.connect(":memory:")
+con.row_factory = sqlite3.Row  # Mengaktifkan akses berdasarkan nama kolom
 cur = con.cursor()
 
-cur.execute("""
-  CREATE TABLE employees
-  (name TEXT, salary INTEGER)
-""") 
-
-cur.execute("""
-  INSERT INTO employees
-  VALUES ('Budi', 5000000)
-""")
-
+cur.execute("CREATE TABLE kontak (nama TEXT, telepon TEXT)")
+cur.execute("INSERT INTO kontak VALUES ('Deni', '08123456789')")
 con.commit()
 
-cur.execute("SELECT * FROM employees")
-print(cur.fetchall())
+cur.execute("SELECT * FROM kontak")
+for baris in cur.fetchall():
+    print(f"Nama: {baris['nama']} | HP: {baris['telepon']}")
+# Output: Nama: Deni | HP: 08123456789
+
 ```
-**Output:**
-```
-[('Budi', 5000000)]
-```
-**Penjelasan:** Program membuat tabel employees, memasukkan nama dan gaki karyawan, kemudian menampilkan data yang tersimpan.
 
 ## Security and Privacy
-
-Tidak ada.
-
+None
 ## Technical Summary
-SQLite dapat digunakan melalui modul sqlite3 pada Python. 
-
-Beberapa fungsi dan metode yang digunakan: 
-- import sqlite3 mengimpor modul SQLite.
-- sqlite3.connect() membuka koneksi ke database.
-- con.cursor() membuat objek cursor untuk menjalankan perintah SQL.
-- cur.execute() menjalankan perintah SQL.
-- con.commit() menyimpan perubahan pada database.
-- cur.fetchall() mengambil seluruh baris hasil query.
-
-SQLite juga menyediakan database sementara menggunakan ":memory:". Database tersebut disimpan di memori dan akan hilang ketika program berakhir.
-
-Jika ingin menyimpan data secara permanen, gunakan nama file database, misalnya game.db.
-
-
+None
 ## Spesifications
-
-- Menggunakan modul Python sqlite3.
-- Tidak memerlukan database server terpisah.
-- Menyimpan database dalam satu file.
-- Mendukung perintah SQL untuk mengelola data.
-- Dapat menggunakan database sementara dengan ":memory:".
-- Mendukung penyimpanan database ke file.
-
+None
 ## Compability
-
-Dapat digunakan pada Python yang menyediakan modul bawaan sqlite3. Tidak memerlukan instalasi modul tambahan untuk penggunaan dasar.
+|Komponen|Keterangan|
+|---|---|
+|perangkat|Basic Desktop Computer (Windows, macOS, Linux)|
+|runtime|python 3.x|
 
 ## Reference
-
-- W3Schools - Python SQLite Intro
-  https://www.w3schools.com/python/python_sqlite.asp
-- Python sqlite3 Module Reference
-  https://www.w3schools.com/python/ref_module_sqlite3.asp
-  
+- W3Schools. (n.d.). Python -SQLite Intro part. https://www.w3schools.com/python/python_sqlite.asp  (Diakses pada 29 Desember 2026).
