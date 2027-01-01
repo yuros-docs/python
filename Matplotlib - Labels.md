@@ -125,7 +125,7 @@ plt.show()
 - Pada antarmuka berorientasi objek, gunakan `ax.set_title()`, `ax.set_xlabel()`, dan `ax.set_ylabel()`.
 - Jika keluarga font yang diminta tidak tersedia, Matplotlib memakai font bawaan.
 
-## Specifications
+## Specification
 
 | Item | Keterangan |
 |---|---|
@@ -134,7 +134,7 @@ plt.show()
 | Modul utama | `matplotlib.pyplot` |
 | Satuan ukuran font | Point |
 
-## Compatibility
+## Compability
 
 | Teknologi | Kompatibilitas | Catatan |
 |---|---|---|
